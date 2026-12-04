@@ -28,25 +28,53 @@ const pecas = [
   <div class="container grid items-center gap-6 py-8 sm:py-12 lg:grid-cols-[0.8fr_1.35fr] lg:gap-9">
     <div class="max-w-xl">
       <h1 id="abertura" class="text-balance font-display text-[clamp(2.35rem,4.5vw,4rem)] font-semibold leading-[1.06] text-primary-900">Um app gratuito de viagens e rolês só para mulheres</h1>
-      <p class="mt-4 text-lg leading-relaxed">Vai viajar pelo Brasil e queria companhia para um passeio? Procure mulheres que vão ao mesmo destino nas suas datas. Mesmo sem viagem marcada, você pode propor um café na sua cidade. Os encontros da equipe começam em Goiânia.</p>
+      <p class="mt-4 text-lg leading-relaxed">Encontre outras mulheres para planejar uma viagem juntas. Já chegou ao destino? Combine um passeio com quem também está por lá. Na sua cidade, faça novas amigas para ir a um show, conhecer uma feira ou tomar um café.</p>
       <div class="mt-6" data-cta="home_abertura"><AppStoreBadges class="lojas" imgClass="block w-full h-full object-cover" /></div>
     </div>
     <figure class="album">
       <div class="mosaico">
-        {pecas.map(({ id, src, alt, nome }, i) => nome ? (
-          <a class="amostra" style={`grid-area:${id}`} href={src.src} aria-label={`Ampliar tela de demonstração: ${nome}`}>
-            <span class="legenda">{nome}<span aria-hidden="true">↗</span></span>
-            <div class="recorte"><Image src={src} alt="" widths={[260, 440]} sizes="220px" loading="eager" /></div>
-          </a>
-        ) : (
-          <Image src={src} alt={alt ?? ''} widths={[280, 480, 720]} sizes="(min-width: 640px) 320px, 78vw"
-            class="foto" style={`grid-area:${id}`} loading="eager" fetchpriority={i === 0 ? 'high' : 'auto'} />
+        {pecas.map(({ id, src, alt, nome }, i) => (
+          <div class:list={['quadro', { amostra: nome }]} style={`grid-area:${id}`}>
+            {nome ? (
+              <>
+                <span class="legenda">{nome}</span>
+                <div class="recorte"><Image src={src} alt="" widths={[260, 440]} sizes="220px" loading="eager" draggable="false" /></div>
+              </>
+            ) : (
+              <Image src={src} alt={alt ?? ''} widths={[280, 480, 720]} sizes="(min-width: 640px) 320px, 78vw"
+                class="foto" loading="eager" fetchpriority={i === 0 ? 'high' : 'auto'} draggable="false" />
+            )}
+          </div>
         ))}
       </div>
       <figcaption class="mt-2 text-[0.6875rem] leading-relaxed text-neutral-600 sm:text-right">A partir dos 18 anos. A equipe verifica sua selfie antes de liberar o acesso à comunidade. <a href="/ajuda/#entrada" data-action="verificacao" class="font-semibold text-primary-800 underline underline-offset-4">Entenda a entrada</a>.</figcaption>
     </figure>
   </div>
 </section>
+
+<script>
+  const mosaico = document.querySelector<HTMLElement>('.mosaico');
+  if (mosaico) {
+    let ativo: Element | null = null;
+    const destacar = (quadro: Element | null) => {
+      if (ativo === quadro) return;
+      ativo?.classList.remove('tocando');
+      quadro?.classList.add('tocando');
+      ativo = quadro;
+    };
+    const seguirToque = (evento: TouchEvent) => {
+      const toque = evento.touches[0];
+      const quadro = evento.touches.length === 1
+        ? document.elementFromPoint(toque.clientX, toque.clientY)?.closest('.quadro')
+        : null;
+      destacar(quadro && mosaico.contains(quadro) ? quadro : null);
+    };
+    mosaico.addEventListener('touchstart', seguirToque, { passive: true });
+    mosaico.addEventListener('touchmove', seguirToque, { passive: true });
+    mosaico.addEventListener('touchend', () => destacar(null));
+    mosaico.addEventListener('touchcancel', () => destacar(null));
+  }
+</script>
 
 <style>
   [data-cta="home_abertura"] :global(.lojas) {
@@ -77,15 +105,21 @@ const pecas = [
       "chapada chapada chapada comunidades comunidades comunidades comunidades feira feira feira feira feira"
       "jovens jovens jovens jovens jovens olinda olinda olinda encontro encontro encontro encontro";
   }
-  .foto { width: 100%; height: 100%; object-fit: cover; object-position: center 36%; border-radius: .45rem; }
-  .amostra { display: flex; flex-direction: column; overflow: hidden; padding: 5% 6% 0; border-radius: .45rem; background: var(--color-primary-100); color: var(--color-primary-900); }
+  .quadro { overflow: hidden; min-width: 0; min-height: 0; border-radius: .45rem; -webkit-touch-callout: none; }
+  .foto { width: 100%; height: 100%; object-fit: cover; object-position: center 36%; }
+  .amostra { display: flex; flex-direction: column; padding: 5% 6% 0; background: var(--color-primary-100); color: var(--color-primary-900); }
   .amostra:nth-child(5) { background: var(--color-teal-100); color: var(--color-teal-900); }
   .amostra:last-child { background: var(--color-lavender-100); color: var(--color-lavender-900); }
-  .legenda { display: flex; align-items: center; justify-content: space-between; gap: .15rem; padding-bottom: .25rem; font-size: clamp(.74rem,2.1cqw,1rem); font-weight: 700; }
+  .legenda { padding-bottom: .25rem; font-size: clamp(.74rem,2.1cqw,1rem); font-weight: 700; }
   .recorte { border-radius: .5rem .5rem 0 0; overflow: hidden; }
   .recorte img { width: 100%; height: auto; margin-top: -13%; }
-  .amostra:hover .legenda { text-decoration: underline; }
-  .amostra:focus-visible { outline: 3px solid var(--color-primary-700); outline-offset: -3px; }
+  @media (prefers-reduced-motion: no-preference) {
+    .quadro img { transition: transform 180ms ease-out; }
+    .quadro.tocando img { transform: scale(1.045); }
+    @media (hover: hover) and (pointer: fine) {
+      .quadro:hover img { transform: scale(1.045); }
+    }
+  }
   @container (max-width: 32rem) {
     .mosaico { grid-template-columns: repeat(6, minmax(0,1fr)); grid-auto-rows: 30cqw; grid-template-areas:
       "barco barco barco barco planos planos"
