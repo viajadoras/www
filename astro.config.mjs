@@ -36,7 +36,7 @@ export default defineConfig({
         if (postDates[path]) {
           item.lastmod = new Date(`${postDates[path]}T00:00:00-03:00`);
         } else if (['/', '/blog/'].includes(path)) {
-          item.lastmod = new Date('2026-11-17T00:00:00-03:00');
+          item.lastmod = new Date('2026-12-04T00:00:00-03:00');
         } else if (path === '/companhia-para-viajar/') {
           item.lastmod = new Date('2026-11-16T00:00:00-03:00');
         } else if (

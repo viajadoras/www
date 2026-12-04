@@ -41,6 +41,7 @@ test('sitemap preserva só páginas públicas, com canonical único e metadados'
     expect(page.match(/<h1\b/g)?.length).toBe(1);
     expect(page).toContain(`rel="canonical" href="${url}"`);
     expect(page).toContain('name="description"');
+    expect(page).not.toContain('href="/?origem=');
     expect(page).not.toContain('noindex');
     // Termos que atraem busca por acompanhante (Search Console, out/2026).
     expect(page).not.toMatch(

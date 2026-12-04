@@ -19,7 +19,7 @@ export function inviteAppLink(search: string): string | null {
   return `viajadoras:///convite?${params}`;
 }
 
-export function storeClick(href: string, pathname: string, search = '') {
+export function storeClick(href: string, page: URL, referrer = '') {
   let url: URL;
   try {
     url = new URL(href);
@@ -42,10 +42,16 @@ export function storeClick(href: string, pathname: string, search = '') {
   } else {
     return null;
   }
-  let source = pathname.replace(/\/$/, '') || '/';
-  if (source === '/') {
-    const params = new URLSearchParams(search);
-    const origin = params.get('origem')?.replace(/\/$/, '');
+  let source = page.pathname.replace(/\/$/, '') || '/';
+  if (source === '/' && page.hash === '#baixar') {
+    const params = page.searchParams;
+    let origin =
+      params.getAll('origem').length === 1 ? params.get('origem') : null;
+    if (referrer) {
+      const previous = new URL(referrer);
+      origin = previous.origin === page.origin ? previous.pathname : null;
+    }
+    origin = origin?.replace(/\/$/, '') ?? null;
     const publicPages = new Set([
       '/blog',
       '/convite',
@@ -62,7 +68,6 @@ export function storeClick(href: string, pathname: string, search = '') {
       '/parcerias',
     ]);
     if (
-      params.getAll('origem').length === 1 &&
       origin &&
       (publicPages.has(origin) || /^\/blog\/[a-z0-9-]{1,150}$/.test(origin))
     ) {

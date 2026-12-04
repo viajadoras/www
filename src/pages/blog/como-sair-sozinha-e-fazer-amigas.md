@@ -1,24 +1,22 @@
 ---
 layout: ../../layouts/BlogPost.astro
 title: 'Como sair sozinha e fazer amigas: lugares e jeitos de puxar assunto'
-description: 'Quer sair sozinha e voltar com amigas novas? Lugares que facilitam a conversa, jeitos de puxar assunto sem forçar e como virar o papo em um rolê marcado.'
+description: 'Quer fazer amigas, mas dá vergonha de chegar sozinha? Veja onde encontrar um grupo na sua cidade, o que perguntar antes de ir e como combinar um segundo encontro.'
 category: Rolês na cidade
 date: '2026-10-09'
 seoTitle: 'Como sair sozinha e fazer novas amigas'
-updated: '2026-10-21'
+updated: '2026-12-04'
 image: '/images/blog/cenas/como-sair-sozinha-e-fazer-amigas.jpg'
 imageAlt: 'Duas mulheres conversam enquanto escolhem livros num sebo de bairro.'
 ---
 
-Às vezes o que falta é bem simples: alguém para dividir um café, uma exposição ou um fim de tarde. Amizade, conversa e programa. Se é isso que você procura, uma estratégia que funciona é sair sozinha, de propósito, para lugares onde conhecer gente é natural.
+Se você quer fazer amigas e sente vergonha de chegar sozinha, procure uma atividade em que alguém receba quem chega. Em um clube de leitura da biblioteca ou numa aula aberta de dança, você já sabe com quem falar e tem um motivo para voltar na semana seguinte.
 
-Parece contraditório, mas sair sozinha costuma abrir mais portas do que esperar alguém ficar livre.
+## Como chegar quando você ainda não conhece ninguém
 
-## Por que ir sozinha ajuda
+Escolha uma atividade de que você goste mesmo se acabar passando a tarde na sua. Confira a agenda da biblioteca municipal, do centro cultural ou de um grupo de caminhada da sua cidade. Antes de sair, pergunte à organização: “É a minha primeira vez e vou sozinha. Preciso me inscrever? Quem eu procuro quando chegar?”
 
-Quando você está com uma amiga, as duas ficam conversando entre si. Sozinha, você fica mais aberta a trocar uma frase com quem está ao lado. Também não precisa adaptar o horário a ninguém, então sai mais vezes. E repetir o mesmo lugar faz você virar rosto conhecido.
-
-Não precisa ser corajosa o tempo todo. Comece com programas de duas horas. Se falta ideia de aonde ir, o guia de [lugares para ir sozinha](/blog/lugares-para-ir-sozinha/) separa programas por tipo.
+Se estiver com pouca disposição para conversar, vale ir só para ouvir. No fim, perguntar “vocês se encontram aqui toda semana?” já deixa uma próxima visita encaminhada. Se hoje você prefere um programa por conta própria, escolha entre estes [lugares para ir sozinha](/blog/lugares-para-ir-sozinha/).
 
 ## Lugares onde puxar assunto é fácil
 
@@ -95,4 +93,6 @@ Não é uma regra, e você pode ir mais devagar. A ideia é transformar a vontad
 
 ## Achar amigas que também querem sair
 
-Se você prefere chegar ao rolê já sabendo que a outra pessoa também quer conhecer gente, o Viajadoras ajuda. O app é gratuito, as participantes são só mulheres e passam por selfie verificada pela equipe, com rolês com data e lugar em Goiânia. Veja o guia de [rolês com outras mulheres em Goiânia](/companhia-para-sair-goiania/) e baixe o app para marcar o primeiro café.
+No Viajadoras, mulheres a partir de 18 anos podem propor um rolê na própria cidade. Um convite como “Vou à feira no sábado às 10h. Alguém topa tomar um café por lá?” dá à outra mulher informação para decidir. Conversem pelo app e combinem o primeiro encontro em um ponto público. A participação varia conforme a cidade e a data.
+
+Se você está em Goiânia, veja [como combinar um rolê com outras mulheres da cidade](/companhia-para-sair-goiania/). Se vai viajar, dá para [procurar companhia no destino](/blog/como-conhecer-viajantes-no-destino/) só para a parte do passeio que quiser dividir.

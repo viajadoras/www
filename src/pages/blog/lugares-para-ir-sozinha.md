@@ -1,11 +1,11 @@
 ---
 layout: ../../layouts/BlogPost.astro
 title: 'Lugares para ir sozinha: ideias de programa e como se sentir à vontade'
-seoTitle: 'Lugares para ir sozinha: ideias de programa'
-description: 'Lugares para ir sozinha: ideias de programa por tipo, como se sentir à vontade, quando vale levar companhia e como achar rolês com data e lugar.'
+seoTitle: 'Lugares para ir sozinha: do cinema ao clube de leitura'
+description: 'Cinema para ficar na sua, oficina para conversar ou uma feira para dar uma volta curta. Compare programas para fazer sozinha por tempo, gasto e companhia.'
 category: Rolês na cidade
 date: '2026-10-19'
-updated: '2026-10-19'
+updated: '2026-12-04'
 image: '/images/blog/cenas/lugares-para-ir-sozinha.jpg'
 imageAlt: 'Uma mulher de cabelos brancos aprecia quadros em uma galeria de arte brasileira.'
 summary:
@@ -14,9 +14,9 @@ summary:
   - 'Sozinha por escolha ou com companhia combinada, os dois formatos valem.'
 ---
 
-"Para onde eu vou sozinha?" é uma pergunta mais comum do que parece. Quase todo mundo já ficou com a tarde livre, vontade de sair e nenhuma amiga disponível. A boa notícia: a lista de lugares para ir sozinha é enorme, e a maioria dos programas fica melhor do que você imagina.
+Num dia em que bate a solidão, você pode querer estar perto de gente e ainda assim preferir ficar quieta. Uma sessão de cinema ou uma visita curta a uma exposição cabem nesse dia. Se o que faz falta é conversar, procure uma oficina com turma ou um clube de leitura que receba visitantes.
 
-Aqui você vai ver ideias organizadas pelo tipo de programa, uma tabela para comparar tempo, gasto e quanto você interage com os outros, um kit para sair, um modelo de saída de três horas, mensagens prontas para convidar alguém e como o app ajuda a achar rolê com data e lugar. Não vou listar endereço, horário nem preço, porque isso muda de cidade para cidade e de semana para semana. Quando algo depende de confirmação, eu aviso.
+Para encontrar algo perto, consulte a programação da biblioteca, do cinema de rua ou do centro cultural da sua cidade. Confira se precisa reservar e como você vai voltar. Se o difícil é entrar num lugar em que ninguém te conhece, veja [como chegar a um grupo pela primeira vez](/blog/como-sair-sozinha-e-fazer-amigas/).
 
 ## Como escolher o primeiro programa
 

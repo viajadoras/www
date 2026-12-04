@@ -7,6 +7,8 @@ import {
   storeClick,
 } from '../src/scripts/product-links.ts';
 
+const page = (path) => new URL(path, 'https://viajadoras.com');
+
 const originalFetch = globalThis.fetch;
 const originalWarn = console.warn;
 afterEach(() => {
@@ -39,13 +41,13 @@ test('mede apenas links para este aplicativo nas lojas oficiais', () => {
   expect(
     storeClick(
       'https://apps.apple.com/br/app/viajadoras/id6755790482',
-      '/ajuda/',
+      page('/ajuda/'),
     ),
   ).toEqual({ platform: 'ios', source: '/ajuda' });
   expect(
     storeClick(
       'https://play.google.com/store/apps/details?id=com.viajadoras.app',
-      '/',
+      page('/'),
     ),
   ).toEqual({ platform: 'android', source: '/' });
   for (const href of [
@@ -54,7 +56,7 @@ test('mede apenas links para este aplicativo nas lojas oficiais', () => {
     'https://play.google.com/store/apps/details?id=com.other.app',
     'http://apps.apple.com/br/app/viajadoras/id6755790482',
   ]) {
-    expect(storeClick(href, '/')).toBeNull();
+    expect(storeClick(href, page('/'))).toBeNull();
   }
 });
 
@@ -85,8 +87,9 @@ test('preserva a origem pública no caminho até a home sem coletar parâmetros 
   expect(
     storeClick(
       href,
-      '/',
-      '?origem=%2Fblog%2Fcomo-fazer-amigas-em-uma-cidade-nova%2F&utm_source=instagram',
+      page(
+        '/?origem=%2Fblog%2Fcomo-fazer-amigas-em-uma-cidade-nova%2F&utm_source=instagram#baixar',
+      ),
     ),
   ).toEqual({
     platform: 'ios',
@@ -97,13 +100,27 @@ test('preserva a origem pública no caminho até a home sem coletar parâmetros 
     .filter((f) => f.endsWith('.astro'))
     .map((f) => `/${f.replace('.astro', '')}`)
     .filter((p) => !['/index', '/404', '/convite', '/acompanhar'].includes(p));
-  for (const page of landings) {
-    expect(storeClick(href, '/', `?origem=${page}/`)?.source).toBe(page);
+  for (const path of landings) {
+    expect(
+      storeClick(href, page('/#baixar'), `https://viajadoras.com${path}/`)
+        ?.source,
+    ).toBe(path);
   }
-  expect(storeClick(href, '/blog/artigo/', '?origem=/ajuda')).toEqual({
+  expect(storeClick(href, page('/blog/artigo/?origem=/ajuda'))).toEqual({
     platform: 'ios',
     source: '/blog/artigo',
   });
+  expect(
+    storeClick(href, page('/?origem=/sobre'), 'https://chatgpt.com/')?.source,
+  ).toBe('/');
+  expect(
+    storeClick(href, page('/?origem=/sobre#baixar'), 'https://chatgpt.com/')
+      ?.source,
+  ).toBe('/');
+  expect(
+    storeClick(href, page('/#baixar'), 'https://viajadoras.com/users/abc')
+      ?.source,
+  ).toBe('/');
   for (const search of [
     '?origem=https://evil.example',
     '?origem=/blog/private?email=a',
@@ -111,7 +128,7 @@ test('preserva a origem pública no caminho até a home sem coletar parâmetros 
     '?origem=/ajuda&origem=/blog',
     '?origem=/users/abc',
   ]) {
-    expect(storeClick(href, '/', search)).toEqual({
+    expect(storeClick(href, page('/' + search + '#baixar'))).toEqual({
       platform: 'ios',
       source: '/',
     });

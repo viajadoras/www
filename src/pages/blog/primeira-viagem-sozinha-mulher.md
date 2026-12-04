@@ -4,7 +4,7 @@ title: 'Primeira viagem sozinha: como se preparar e reduzir a insegurança'
 description: 'Primeira viagem sozinha: escolha destino e hospedagem, planeje chegada e transporte, saiba quem avisar e guarde os canais oficiais. Com dados do MTur.'
 category: Viajar sozinha
 date: '2026-10-04'
-updated: '2026-10-04'
+updated: '2026-12-04'
 seoTitle: 'Primeira viagem sozinha: guia passo a passo'
 image: '/images/blog/cenas/primeira-viagem-sozinha-mulher.jpg'
 imageAlt: 'Uma jovem adulta com uma mala pequena observa pela janela a paisagem durante uma viagem de ônibus.'
@@ -12,7 +12,11 @@ imageAlt: 'Uma jovem adulta com uma mala pequena observa pela janela a paisagem 
 
 Se a ideia de fazer a primeira viagem sozinha te dá um frio na barriga, você está em boa companhia. Em pesquisa do Ministério do Turismo com a Unesco, 62% das 2.712 mulheres ouvidas disseram já ter deixado de viajar sozinhas por questões de segurança ([Agência Brasil](https://agenciabrasil.ebc.com.br/geral/noticia/2026-03/inseguranca-e-barreira-para-62-das-mulheres-viajarem-sozinhas)). A mesma pesquisa mostra que 41,8% já viajaram sozinhas, e entre as que nunca foram, 59% querem tentar nos próximos dois anos ([Ministério do Turismo](https://www.gov.br/turismo/pt-br/assuntos/noticias/ministerio-do-turismo-lanca-guia-inedito-para-mulheres-que-viajam-sozinhas-e-revela-o-perfil-das-viajantes-brasileiras)).
 
-O medo existe, e dá para tratar com informação e preparo. Nada aqui elimina risco. A ideia é você chegar ao embarque sabendo o que decidiu e com quem falar se precisar.
+## Quero viajar, mas tenho medo de ir sozinha. Por onde começo?
+
+Pense em qual momento te preocupa. Se é chegar à noite numa cidade desconhecida, compare os horários de chegada antes de comprar a passagem e confirme até que horas a hospedagem recebe hóspedes. Se é passar o fim de semana sem conversar com ninguém, escolha um passeio em grupo para a primeira manhã e deixe o restante do dia livre.
+
+Você também pode fazer um bate-volta perto de casa para descobrir como se sente. Escolha a volta antes de embarcar. Se já tem destino e só quer companhia para uma parte da viagem, veja [como combinar um passeio com outra viajadora](/blog/como-conhecer-viajantes-no-destino/).
 
 ## Escolha um destino que ajude na primeira vez
 

@@ -45,11 +45,7 @@ const robotsContent = noindex
   ? 'noindex, nofollow, noarchive'
   : 'index, follow, max-image-preview:large';
 
-const downloadHref =
-  props.downloadHref ??
-  (isHomepage
-    ? '/#baixar'
-    : `/?origem=${encodeURIComponent(Astro.url.pathname)}#baixar`);
+const downloadHref = props.downloadHref ?? '/#baixar';
 const OG_VERSION = '20251002';
 const ogPath = props.ogImage ?? `/og_1200x630.jpg?v=${OG_VERSION}`;
 const ogImage = new URL(ogPath, canonicalBase).toString();
@@ -233,6 +229,7 @@ import '../styles/global.css';
         }
       }
 
+      const entryPage = new URL(location.href);
       const storeUrl = deviceStoreUrl(navigator.userAgent, navigator.maxTouchPoints);
       if (storeUrl) {
         document.querySelectorAll<HTMLAnchorElement>('a[data-download]').forEach((link) => {
@@ -261,7 +258,7 @@ import '../styles/global.css';
             local: link.closest('footer') ? 'rodape' : section || 'conteudo',
           });
         }
-        const click = storeClick(link.href, window.location.pathname, window.location.search);
+        const click = storeClick(link.href, entryPage, document.referrer);
         if (!click) return;
         if (production) {
           void recordStoreClick(click).then((falha) => {

@@ -5,6 +5,7 @@ seoTitle: 'Viajar sozinha no Réveillon e férias de verão'
 description: 'Quer viajar no Réveillon ou nas férias de janeiro e ninguém tem a mesma data? Veja 3 formatos possíveis, cuidados antes do Pix na reserva e como achar companhia.'
 category: Companhia para viajar
 date: '2026-11-17'
+updated: '2026-12-04'
 image: '/images/blog/cenas/viajar-sozinha-no-reveillon-e-verao.jpg'
 imageAlt: 'Uma viajadora adulta contempla os fogos de réveillon na orla brasileira junto de outras pessoas.'
 summary:
@@ -28,6 +29,12 @@ Antes de abrir abas de passagem, escolha qual formato faz mais sentido para o se
 </ul>
 
 Se você tende ao primeiro formato, o guia sobre [como encontrar outras viajadoras no destino](/blog/como-conhecer-viajantes-no-destino/) traz exemplos práticos para combinar um passeio sem abrir mão do seu roteiro. Se prefere dividir a viagem desde o embarque, passe antes pelo [checklist para alinhar expectativas com outra mulher](/blog/checklist-antes-de-viajar-com-outra-mulher/).
+
+## Quanto posso gastar se a outra viajadora desistir?
+
+Faça a conta primeiro para você. Some a passagem de ida e volta, o quarto que conseguiria pagar sozinha, a alimentação e a volta da festa. O que sobrar do seu limite é o que cabe nos passeios. Compare duas datas com a mesma conta: uma diária mais barata pode perder a vantagem se o ônibus de volta custar mais naquele dia.
+
+Imagine que sobrem R$ 120 do seu orçamento. Um passeio de R$ 80 por pessoa ainda cabe se a outra mulher desistir. Já um traslado de R$ 180 pelo carro cabe dividido entre duas, mas passa do seu limite se você tiver de pagar sozinha. Antes de reservar, perguntem ao prestador quem pode cancelar, até quando e quanto cada uma recupera. Se as duas confirmarem, a [calculadora de gastos entre amigas](/blog/como-dividir-gastos-viagem-entre-amigas/#ferramenta) ajuda a anotar quem pagou o quê.
 
 ## E a noite do dia 31 sozinha?
 
