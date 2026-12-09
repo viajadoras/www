@@ -1,11 +1,11 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: 'Rolês em Goiânia para fazer amigas: ideias e como montar'
-seoTitle: 'Rolês em Goiânia: ideias para sair e fazer amigas'
-description: 'Ideias de rolês e hobbies em grupo em Goiânia para fazer amigas, e como montar um encontro com data, lugar e horário que as pessoas topem.'
+title: 'Rolês em Goiânia para ir sozinha e conhecer gente'
+seoTitle: 'Rolês em Goiânia para ir sozinha e conhecer gente'
+description: 'Cinco lugares em Goiânia para caminhar, passear na feira e conhecer gente. Escolha pelo bairro, pelo gasto e pelo tipo de encontro.'
 category: Rolês na cidade
 date: '2026-10-09'
-updated: '2026-11-16'
+updated: '2026-12-09'
 image: '/images/blog/cenas/roles-em-goiania-para-fazer-amigas.jpg'
 imageAlt: 'Um grupo de amigas faz um piquenique sob as árvores de um parque em Goiânia.'
 summary:
@@ -14,34 +14,17 @@ summary:
   - 'Comece com um grupo de 3 a 5 pessoas e um lugar público e movimentado.'
 ---
 
-Uma caminhada no parque, uma exposição ou um café podem ser o primeiro rolê com novas amigas em Goiânia. Escolha uma atividade curta, que você tenha vontade de repetir, e combine data, lugar e duração.
+## Cinco lugares para um primeiro rolê em Goiânia
 
-Aqui você encontra ideias de programas e um passo a passo para combinar. Se falta alguém para ir, veja [como funcionam os rolês no Viajadoras](/companhia-para-sair-goiania/), app gratuito de amizade e viagens só para mulheres. Para preparar a mensagem, o guia de [amigas para sair em Goiânia](/blog/amigas-para-sair-goiania/) inclui um convite para preencher.
+- **Parque Vaca Brava, Setor Bueno.** A caminhada em volta do lago é gratuita. Combine uma volta curta com outra mulher e deixe o café como opção para quem quiser ficar.
+- **Parque Flamboyant, Jardim Goiás.** Leve uma canga e um lanche de casa para um piquenique sem ingresso. Compartilhar a sombra dá tempo de conversar. Mandem uma referência do ponto onde vão sentar, porque o parque tem várias entradas.
+- **Feira da Lua, Praça Tamandaré, Setor Oeste.** No sábado, dá para passear sem comprar nada. Para um encontro curto, escolham juntas uma barraca para lanchar e cada uma paga o que pedir.
+- **Feira do Sol, Praça do Sol, Setor Oeste.** No domingo, marque junto ao letreiro Eu Amo Goiânia antes de entrar na feira. Dar uma volta pelas bancas rende assunto mesmo quando vocês acabaram de se conhecer. O gasto depende do que comprar.
+- **Mercado Central, Setor Central.** Bom para quem prefere conversar à mesa. Combinem um lanche, olhem os preços no balcão e confirmem o horário de fechamento antes de marcar no fim da tarde.
 
-## Ideias de rolê para fazer amigas
+Os parques e feiras aparecem no [guia da Goiás Turismo](https://goiasturismo.go.gov.br/ebooks/material-promocional/ebooks/regiao_negocios_e_tradicoes.pdf). Veja [três trajetos sem carro](/blog/como-se-locomover-em-goiania-sem-carro/) para planejar a volta.
 
-### Para quem gosta de se mexer
-
-- **Caminhada ou corrida no parque.** O Parque Vaca Brava, no Setor Bueno, tem pista de corrida e caminhada ao redor do lago, e o Parque Flamboyant, no Jardim Goiás, tem pistas de caminhada e de bicicleta, segundo guias de turismo da cidade. Chame uma ou duas pessoas e combine o ritmo: "caminhada leve, sem cronômetro".
-- **Aula experimental em grupo.** Escolha algo que nenhuma de vocês fez. Quando todo mundo é iniciante, ninguém sente que está sendo avaliada. Eu não vou indicar estúdios, porque não consegui verificar nenhum: pesquise no Instagram e pergunte pelo horário e pela aula experimental.
-
-### Para quem gosta de cultura
-
-- **Exposição ou passeio num espaço cultural.** Consulte o [Centro Cultural Oscar Niemeyer no Mapa Goiano](https://mapagoiano.cultura.go.gov.br/espaco/729/) e escolha uma atividade. Confira horário e condições de entrada no canal do evento antes de convidar o grupo.
-- **Museu na Praça Cívica.** Na consulta de 16/11/2026, a [Secretaria de Cultura de Goiás](https://goias.gov.br/cultura/telefones-enderecos-e-horarios-de-atendimento/) informa que o Museu Zoroastro Artiaga funciona de terça a sexta, das 8h às 18h, e aos sábados, domingos e feriados, das 9h às 15h. Confirme pelo (62) 3201-4675 e combine um café depois da visita.
-
-### Para quem gosta de mesa e conversa
-
-- **Mercado Popular da 74 e Mercado Central.** Dois lugares tradicionais no Setor Central para um programa de comida e conversa. Os horários que encontrei divergem entre os sites, então confirme antes (o Mercado Central divulga o telefone (62) 3524-1324).
-- **Café ou happy hour perto de um parque.** O Vaca Brava é cercado de bares e restaurantes, o que facilita encerrar o rolê num lugar com mesa.
-
-### Para quem gosta de feira e de garimpar
-
-- **Feira Hippie.** Dá para ir em grupo e combinar de se separar e se reencontrar numa hora e num ponto. Uma notícia da Câmara Municipal informa que a lei autoriza sábados e domingos ([Câmara Municipal de Goiânia](https://www.goiania.go.leg.br/sala-de-imprensa/TV-Camara/Direto-da-Camara/noticias/feira-hippie-podera-ser-realizada-definitivamente-de-sexta-a-domingo)); confirme o horário do dia.
-
-### Hobbies que unem
-
-Clube de leitura, oficina de artesanato, grupo de caminhada, jogo de tabuleiro e culinária são tipos de rolê que funcionam bem para criar rotina. Eu não vou indicar locais específicos, pois não consegui verificar. A busca por "grupo" ou "oficina" mais o nome do seu bairro, em redes sociais, costuma achar opções.
+Já escolheu o lugar? No [Viajadoras dá para combinar um rolê em Goiânia](/companhia-para-sair-goiania/) com data, ponto de encontro e duração. Se travou na mensagem, use o [modelo de convite](/blog/amigas-para-sair-goiania/).
 
 ## Qual rolê combina com você
 

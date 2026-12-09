@@ -5,7 +5,7 @@ seoTitle: 'O que fazer em Goiânia sozinha'
 description: 'O que fazer em Goiânia sozinha? Roteiro por perfil, com parques, museus, mercados e comida goiana, dicas de cuidado e como achar companhia.'
 category: Rolês na cidade
 date: '2026-10-09'
-updated: '2026-11-16'
+updated: '2026-12-09'
 image: '/images/blog/cenas/o-que-fazer-em-goiania-sozinha.jpg'
 imageAlt: 'Uma mulher passeia pelo lago arborizado de um parque urbano em Goiânia.'
 summary:
@@ -17,6 +17,8 @@ summary:
 Para sair sozinha em Goiânia, você pode começar por uma caminhada no parque, uma visita ao museu ou um café. Escolha uma região e um programa que caibam no seu tempo, já com a volta pensada. Abaixo, as ideias estão separadas por tipo de passeio.
 
 Quer dividir um desses passeios com outras mulheres? Veja [como procurar companhia para sair em Goiânia no Viajadoras](/companhia-para-sair-goiania/). Você também pode manter o passeio por sua conta e começar pela opção que mais combina com o seu dia. Confirme horários e programação nos canais de cada lugar antes de ir.
+
+Vai de ônibus ou a pé? Confira [como ir do parque à feira e voltar sem carro](/blog/como-se-locomover-em-goiania-sem-carro/).
 
 ## Se você está com vontade de cultura
 

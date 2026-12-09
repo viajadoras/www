@@ -1,11 +1,11 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: 'Lugares para ir sozinha: ideias de programa e como se sentir à vontade'
-seoTitle: 'Lugares para ir sozinha: do cinema ao clube de leitura'
+title: 'Programas para fazer sozinha quando dá vontade de sair'
+seoTitle: 'Programas para fazer sozinha perto de casa'
 description: 'Cinema para ficar na sua, oficina para conversar ou uma feira para dar uma volta curta. Compare programas para fazer sozinha por tempo, gasto e companhia.'
 category: Rolês na cidade
 date: '2026-10-19'
-updated: '2026-12-04'
+updated: '2026-12-09'
 image: '/images/blog/cenas/lugares-para-ir-sozinha.jpg'
 imageAlt: 'Uma mulher de cabelos brancos aprecia quadros em uma galeria de arte brasileira.'
 summary:
@@ -14,7 +14,11 @@ summary:
   - 'Sozinha por escolha ou com companhia combinada, os dois formatos valem.'
 ---
 
-Num dia em que bate a solidão, você pode querer estar perto de gente e ainda assim preferir ficar quieta. Uma sessão de cinema ou uma visita curta a uma exposição cabem nesse dia. Se o que faz falta é conversar, procure uma oficina com turma ou um clube de leitura que receba visitantes.
+Quer sair hoje? Escolha pelo que está com vontade de fazer:
+
+- **Ficar na sua por uma ou duas horas.** Escolha um filme, compre só o seu ingresso e marque a volta pelo horário em que a sessão termina.
+- **Dar uma volta sem gastar.** Vá a uma feira de bairro ou a uma exposição com entrada gratuita. Dá para ficar vinte minutos e seguir o dia.
+- **Conversar com alguém.** Confira se a biblioteca recebe visitantes no clube de leitura. Pergunte qual é o livro e se dá para participar só ouvindo no primeiro encontro.
 
 Para encontrar algo perto, consulte a programação da biblioteca, do cinema de rua ou do centro cultural da sua cidade. Confira se precisa reservar e como você vai voltar. Se o difícil é entrar num lugar em que ninguém te conhece, veja [como chegar a um grupo pela primeira vez](/blog/como-sair-sozinha-e-fazer-amigas/).
 

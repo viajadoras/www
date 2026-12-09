@@ -1,16 +1,16 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: 'Como sair sozinha e fazer amigas: lugares e jeitos de puxar assunto'
+title: 'Como sair sozinha e fazer amigas no primeiro rolê'
 description: 'Quer fazer amigas, mas dá vergonha de chegar sozinha? Veja onde encontrar um grupo na sua cidade, o que perguntar antes de ir e como combinar um segundo encontro.'
 category: Rolês na cidade
 date: '2026-10-09'
-seoTitle: 'Como sair sozinha e fazer novas amigas'
-updated: '2026-12-04'
+seoTitle: 'Como sair sozinha e puxar conversa para fazer amigas'
+updated: '2026-12-09'
 image: '/images/blog/cenas/como-sair-sozinha-e-fazer-amigas.jpg'
 imageAlt: 'Duas mulheres conversam enquanto escolhem livros num sebo de bairro.'
 ---
 
-Se você quer fazer amigas e sente vergonha de chegar sozinha, procure uma atividade em que alguém receba quem chega. Em um clube de leitura da biblioteca ou numa aula aberta de dança, você já sabe com quem falar e tem um motivo para voltar na semana seguinte.
+Na primeira vez num clube de leitura, procure quem organiza e diga que chegou sozinha. Para puxar assunto com quem sentou ao lado, vale começar pelo livro: “Foi você que escolheu essa edição? Gostou da tradução?” Se a conversa fluir, aproveite a despedida para combinar algo concreto: “Você vem no próximo? Podemos tomar um café antes”.
 
 ## Como chegar quando você ainda não conhece ninguém
 

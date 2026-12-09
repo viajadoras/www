@@ -1,11 +1,11 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: 'Viajar sozinha no Réveillon ou nas férias: como planejar ou achar companhia'
-seoTitle: 'Viajar sozinha no Réveillon e férias de verão'
-description: 'Quer viajar no Réveillon ou nas férias de janeiro e ninguém tem a mesma data? Veja 3 formatos possíveis, cuidados antes do Pix na reserva e como achar companhia.'
+title: 'Onde passar o Réveillon sozinha em 2027'
+seoTitle: 'Onde passar o Réveillon sozinha em 2027'
+description: 'Copacabana para a festa, Pirenópolis para uma ceia tranquila ou Fortaleza para encontrar companhia no show. Veja como escolher e organizar a volta.'
 category: Companhia para viajar
 date: '2026-11-17'
-updated: '2026-12-04'
+updated: '2026-12-09'
 image: '/images/blog/cenas/viajar-sozinha-no-reveillon-e-verao.jpg'
 imageAlt: 'Uma viajadora adulta contempla os fogos de réveillon na orla brasileira junto de outras pessoas.'
 summary:
@@ -14,9 +14,19 @@ summary:
   - 'Dá para manter sua reserva individual e combinar apenas a ceia, uma praia ou um passeio pelo Viajadoras.'
 ---
 
-Chega o fim do ano, suas férias saem no calendário e aparece o impasse clássico: uma amiga vai passar com a família, outra não conseguiu emendar o recesso e outra já gastou o orçamento. Muita mulher deixa de viajar em dezembro ou janeiro não por falta de vontade, mas por achar que só existem dois jeitos de ir — um pacote fechado caro ou passar a noite da virada inteira sem ter com quem conversar.
+Se você quer passar a meia-noite na praia com uma multidão, comece por Copacabana. Prefere jantar e acordar cedo para passear? Procure uma pousada com ceia em Pirenópolis. Em Fortaleza, dá para combinar só um show com outra viajadora e manter o restante da viagem por sua conta.
 
-Existe um meio-termo bem mais simples. Você pode organizar sua viagem com autonomia e decidir exatamente qual pedaço quer compartilhar: um almoço de praia, uma trilha pela manhã ou a ceia do dia 31.
+## Rio de Janeiro para quem quer a festa na praia
+
+Em Copacabana, escolha primeiro como vai voltar para a hospedagem. Para a virada de 31 de dezembro de 2026, o MetrôRio anuncia passaporte especial das 19h à meia-noite e da meia-noite às 5h. A ida tem faixa de embarque e a volta exige pulseira. Se for encontrar alguém, combinem a saída da estação e um horário antes de chegar à areia. [Festa em Copacabana, pela Riotur](https://riotur.rio/wp-content/uploads/2026/11/REVEILLON-EM-DADOS_2026-2027.pdf) · [Compra e retirada da pulseira no MetrôRio](https://www.metrorio.com.br/reveillon/)
+
+## Pirenópolis para jantar e dormir na mesma pousada
+
+Se o que você quer é sossego, pergunte se a pousada terá música até tarde, se serve ceia para uma pessoa e quanto cobra além da diária. Jantar onde você dorme resolve a volta da madrugada. Para o dia seguinte, reserve a manhã para caminhar pelo centro histórico e confirme o funcionamento do restaurante onde pretende almoçar. [Guia de Pirenópolis da Goiás Turismo](https://goias.gov.br/turismo/pirenopolis/)
+
+## Fortaleza para combinar só o show
+
+A prefeitura anunciou shows gratuitos em três locais. Quem vai pela primeira vez pode combinar o encontro no Aterro da Praia de Iracema e escolher hospedagem a partir dele. Antes de sair, confirmem o palco, um ponto de encontro fora da multidão e até onde cada uma vai na volta. Se precisar de carro, pergunte à hospedagem onde será possível embarcar com os bloqueios do dia. [Programação da Prefeitura de Fortaleza](https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-anuncia-atracoes-do-reveillon-2027-e-projeta-movimentacao-economica-de-r-6-8-bilhoes-para-o-periodo)
 
 ## Três jeitos de tirar a viagem de fim de ano do papel
 

@@ -1,4 +1,6 @@
 ---
+import { Image } from 'astro:assets';
+import planos from '../assets/images/abertura/app-planos.webp';
 import Base from '../layouts/Base.astro';
 import GuideLinks from '../components/GuideLinks.astro';
 import AppStoreBadges from '../components/AppStoreBadges.astro';
@@ -11,61 +13,31 @@ const description =
 <Base {title} {description} lang="pt-BR">
   <section class="bg-neutral-50 py-16 lg:py-24">
     <div class="container mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
-      <div class="max-w-3xl">
+      <div class="grid items-center gap-8 md:grid-cols-[1fr_15rem]">
+      <div>
         <p class="text-sm font-semibold uppercase tracking-[0.2em] text-primary">
           App gratuito só para mulheres
         </p>
         <h1 class="mt-4 text-4xl font-bold tracking-tight text-neutral-900 sm:text-5xl">
-          Companhia para viajar começa com uma conversa.
+          Encontre companhia para viajar nas suas datas.
         </h1>
         <p class="mt-6 text-lg leading-relaxed text-neutral-600">
-          Vai viajar sozinha e quer dividir um passeio com outra mulher? No
-          Viajadoras, você encontra uma comunidade para trocar dicas, apresentar
-          seu plano e procurar companhia para viajar pelo Brasil. Converse sobre
-          destino, datas, ritmo e orçamento antes de combinar.
+          Abra Planos de viagem, busque seu destino e escolha o período. Toque em um plano para ver os detalhes. Se as datas combinarem, converse com a viajadora. Você também pode tocar no botão + e criar seu próprio plano.
         </p>
+        <blockquote class="mt-5 border-l-2 border-primary pl-4 text-neutral-700">“Vou a Pirenópolis de 15 a 17 de janeiro. Quero passear pelo centro no sábado de manhã. Alguém topa um café depois?”</blockquote>
         <p class="mt-4 text-neutral-700">Gratuito para Android e iPhone. Só para mulheres maiores de 18 anos, com selfie verificada pela equipe.</p>
         <div data-cta="landing_viagem">
           <AppStoreBadges class="mt-6 flex flex-wrap gap-4" imgClass="h-auto w-36" />
         </div>
       </div>
 
-      <div class="mt-12 grid gap-8 lg:grid-cols-[0.95fr_1.05fr]">
-        <aside class="rounded-[2rem] bg-white p-8 shadow-xs ring-1 ring-neutral-200">
-          <h2 class="text-2xl font-bold text-neutral-900">
-            O que vale observar antes de viajar com alguém
-          </h2>
-          <ul class="mt-6 space-y-4 text-neutral-700">
-            <li>Objetivo da viagem: descanso, trabalho, turismo, socialização ou combinação dos dois.</li>
-            <li>Estilo: planejamento, orçamento, horários, ritmo e tipo de passeio.</li>
-            <li>Combinações mínimas: hospedagem, deslocamento, privacidade e limites pessoais.</li>
-            <li>Como a conversa funciona quando algo foge do esperado.</li>
-            <li>Se existe conversa suficiente para sustentar a convivência no destino.</li>
-          </ul>
-        </aside>
-
-        <article class="rounded-[2rem] bg-white p-8 shadow-xs ring-1 ring-neutral-200">
-          <h2 class="text-2xl font-bold text-neutral-900">
-            Como o Viajadoras ajuda a encontrar companhia para viajar
-          </h2>
-          <div class="mt-6 space-y-5 leading-relaxed text-neutral-700">
-            <p>No Viajadoras, só mulheres entram, com selfie verificada pela equipe. Comece pelos grupos ligados a um interesse ou à sua cidade. Veja se há conversas recentes e apresente a ideia da viagem sem divulgar documentos, reservas ou dados financeiros.</p>
-            <p>Em vez de perguntar apenas “quem quer viajar?”, diga o destino ou tipo de passeio, o período aproximado e o que procura compartilhar. A disponibilidade de companhia depende das participantes; entrar no app não garante encontrar alguém para a mesma data.</p>
-            <p>Por exemplo: “Estou pensando em um fim de semana na Chapada dos Veadeiros e gostaria de conversar com quem gosta de caminhadas. Podemos trocar ideias sobre datas, ritmo e orçamento antes de decidir?”. Adapte a proposta ao seu plano real.</p>
-            <p>Antes de assumir gastos, vocês podem conversar por vídeo ou combinar uma atividade curta em local público. Isso ajuda a alinhar expectativas, mas não comprova identidade nem elimina riscos. Mantenha autonomia para chegar, sair e decidir suas próprias reservas.</p>
-          </div>
-
-          <div class="mt-10 rounded-3xl bg-secondary-100 p-6">
-            <h3 class="text-lg font-semibold text-neutral-900">
-              Companhia boa não nasce do nada
-            </h3>
-            <p class="mt-3 text-sm leading-6 text-neutral-700">
-              Quanto melhor a conversa antes do embarque, maior a chance de a companhia fazer sentido e não virar só logística.
-            </p>
-          </div>
-        </article>
+      <figure class="mx-auto w-full max-w-52">
+        <Image src={planos} alt="Tela Planos de viagem do Viajadoras com busca por destino, filtro de período e botão para criar um plano." width={256} class="w-full rounded-2xl shadow-sm" />
+        <figcaption class="mt-2 text-sm text-neutral-600">Tela do app com planos de exemplo.</figcaption>
+      </figure>
       </div>
 
+      <p class="mt-8 text-neutral-700">Já encontrou alguém? Veja <a href="/blog/como-achar-companhia-para-viajar-mulher/" class="text-primary-700 underline underline-offset-4">como conversar sobre orçamento, ritmo e hospedagem antes de reservar</a>.</p>
       <p class="mt-10 text-neutral-700">Vai manter a viagem independente e quer companhia só para parte dela? Veja <a href="/blog/como-conhecer-viajantes-no-destino/" class="text-primary-700 underline underline-offset-4">como encontrar outras viajadoras no destino</a>. Para se preparar, leia o roteiro de <a href="/blog/primeira-viagem-sozinha-mulher/" class="text-primary-700 underline underline-offset-4">primeira viagem sozinha</a>. Já encontrou uma possível companhia? Use o <a href="/blog/checklist-antes-de-viajar-com-outra-mulher/" class="text-primary-700 underline underline-offset-4">checklist para conversar antes de reservar a viagem</a>.</p>
 
       <section class="mt-12">

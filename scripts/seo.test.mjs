@@ -32,7 +32,7 @@ const posts1117 = [
 test('sitemap preserva só páginas públicas, com canonical único e metadados', async () => {
   const sitemap = await html('sitemap-0.xml');
   const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
-  expect(urls.length).toBe(39);
+  expect(urls.length).toBe(40);
   expect(urls).toContain('https://viajadoras.com/parcerias/');
   expect(new Set(urls).size).toBe(urls.length);
   expect(urls.some((u) => /convite|404|obrigada/.test(u))).toBe(false);
@@ -51,7 +51,7 @@ test('sitemap preserva só páginas públicas, com canonical único e metadados'
   const blogLastmod = [
     ...sitemap.matchAll(/<loc>[^<]+\/blog\/([^<]+)\/<\/loc><lastmod>([\d-]+)/g),
   ];
-  expect(blogLastmod.length).toBe(26);
+  expect(blogLastmod.length).toBe(27);
   for (const [, slug, lastmod] of blogLastmod) {
     const post = await readFile(
       new URL(`../src/pages/blog/${slug}.md`, import.meta.url),
@@ -96,7 +96,7 @@ test('cada artigo tem capa própria, breadcrumb e acesso direto às duas lojas',
     ].map((m) => JSON.parse(m[1]));
     const article = schemas.find((s) => s['@type'] === 'BlogPosting');
     expect(article.datePublished).toBe(
-      posts1117.includes(folder.name)
+      folder.name === 'como-se-locomover-em-goiania-sem-carro' ? '2026-12-09' : posts1117.includes(folder.name)
         ? '2026-11-17'
         : folder.name === 'como-conhecer-viajantes-no-destino'
           ? '2026-11-16'
