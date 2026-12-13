@@ -79,8 +79,9 @@ import '../styles/global.css';
     <Font cssVariable="--face-manrope" preload />
 
     <!-- Favicons -->
-    <link rel="icon" type="image/png" href="/logo.png" />
-    <link rel="apple-touch-icon" href="/logo.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png" />
+    <link rel="icon" type="image/svg+xml" sizes="any" href="/logo.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png" />
     <link rel="manifest" href="/manifest.json" />
 
     <link rel="canonical" href={canonicalUrl} />
@@ -139,9 +140,8 @@ import '../styles/global.css';
     <a href="#conteudo" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-white focus:px-4 focus:py-2 focus:font-semibold focus:text-neutral-900 focus:shadow-lg">Pular para o conteúdo</a>
     <header class="site-header sticky top-0 z-50 border-b border-secondary-200 bg-secondary-50">
       <div class="container header-layout">
-        <a href="/" class="flex items-center gap-1.5 sm:gap-2" aria-label="Viajadoras, página inicial">
-          <img src="/images/logo-fundo-claro.webp" alt="" width="105" height="144" class="h-9 w-auto sm:h-10" />
-          <span class="font-display text-lg font-semibold tracking-tight text-primary-900 sm:text-2xl">Viajadoras</span>
+        <a href="/" class="flex min-w-0 items-center" aria-label="Viajadoras, página inicial">
+          <img src="/images/viajadoras.svg" alt="Viajadoras" width="183" height="52" class="h-auto w-full max-w-[176px] md:max-w-[196px]" />
         </a>
         <nav aria-label="Principal" class="header-links">
           {primaryLinks.map(([label, href]) => <a href={href} aria-current={current(href)}>{label}</a>)}
@@ -167,7 +167,7 @@ import '../styles/global.css';
       <div class="container relative z-10 mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex flex-wrap items-center justify-between gap-x-8 gap-y-3">
           <div>
-            <p class="font-display text-2xl font-semibold text-primary-900">Viajadoras</p>
+            <img src="/images/viajadoras.svg" alt="Viajadoras" width="176" height="50" class="h-auto w-44" />
             <a class="text-sm text-primary-800 underline-offset-4 hover:underline" href={`mailto:${contactEmail}`}>{contactEmail}</a>
           </div>
           <nav aria-label="Contato e informações" class="flex flex-wrap gap-x-5 text-sm font-semibold text-primary-800 [&_a]:py-1 [&_a:hover]:underline">
