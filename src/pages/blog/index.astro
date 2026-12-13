@@ -2,12 +2,12 @@
 import ArticleCards from '../../components/ArticleCards.astro';
 import Base from '../../layouts/Base.astro';
 import { frontmatter as rioGuide } from './rio-de-janeiro-sozinha-mulher.md';
-import { frontmatter as cidade } from './amigas-para-sair-goiania.md';
+import { frontmatter as cidade } from './como-fazer-amigas-em-uma-cidade-nova.md';
 import { frontmatter as gastos } from './como-dividir-gastos-viagem-entre-amigas.md';
 
 const destaques = [
   { guia: rioGuide, href: '/blog/rio-de-janeiro-sozinha-mulher/', titulo: 'Um roteiro para curtir o Rio sozinha' },
-  { guia: cidade, href: '/blog/amigas-para-sair-goiania/', titulo: 'Onde fazer amigas em Goiânia' },
+  { guia: cidade, href: '/blog/como-fazer-amigas-em-uma-cidade-nova/', titulo: 'Como fazer amigas em uma cidade nova' },
   { guia: gastos, href: '/blog/como-dividir-gastos-viagem-entre-amigas/', titulo: 'Como dividir os gastos da viagem' },
 ];
 const temas = [...new Set(Object.values(import.meta.glob<{frontmatter:{category:string}}>('./*.md',{ eager:true })).map(p => p.frontmatter.category))].sort();

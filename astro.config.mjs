@@ -35,14 +35,13 @@ export default defineConfig({
         const path = new URL(item.url).pathname;
         if (postDates[path]) {
           item.lastmod = new Date(`${postDates[path]}T00:00:00-03:00`);
-        } else if (path === '/') {
-          item.lastmod = new Date('2026-12-04T00:00:00-03:00');
-        } else if (['/blog/', '/companhia-para-viajar/'].includes(path)) {
+        } else if (['/', '/blog/', '/companhia-para-sair-goiania/'].includes(path)) {
+          item.lastmod = new Date('2026-12-13T00:00:00-03:00');
+        } else if (path === '/companhia-para-viajar/') {
           item.lastmod = new Date('2026-12-09T00:00:00-03:00');
         } else if (
           [
             '/viagens-para-mulheres/',
-            '/companhia-para-sair-goiania/',
             '/viajar-sozinha-mulher/',
             '/grupo-para-viajar/',
             '/viagem-em-grupo-mulheres-seguranca/',

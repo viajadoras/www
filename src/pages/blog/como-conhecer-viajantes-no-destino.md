@@ -28,7 +28,7 @@ Se a intenção for dividir a viagem desde a saída, o guia de [como achar uma p
 
 ## Como usar o Viajadoras para começar a conversa
 
-O Viajadoras é um app gratuito de amizade e viagens só para mulheres maiores de 18 anos, disponível para Android e iPhone. A equipe analisa a selfie de entrada. No app, você pode participar de grupos e apresentar um plano em aberto para procurar interessadas.
+O Viajadoras é um app gratuito de amizade e viagens só para mulheres, disponível para Android e iPhone. A equipe analisa a selfie de entrada. No app, você pode participar de grupos e apresentar um plano em aberto para procurar interessadas.
 
 Comece por uma comunidade ligada à cidade ou a um interesse em comum. Veja se há conversas recentes e apresente sua ideia. Ter o mesmo destino é um ponto de partida; datas, disponibilidade e vontade de fazer aquele passeio precisam ser confirmadas na conversa.
 

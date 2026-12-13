@@ -4,7 +4,10 @@ title: 'Como fazer amigas em uma cidade nova: do interesse em comum ao convite'
 description: 'Chegou em uma cidade nova e quer sair com alguém? Roteiro com rolês recorrentes, perguntas para puxar conversa e um convite simples.'
 category: Rolês na cidade
 date: '2026-09-06'
-updated: '2026-09-07'
+updated: '2026-12-13'
+cta:
+  - 'Acabou de se mudar?'
+  - 'No Viajadoras, procure uma comunidade e faça um convite simples. “Sou nova na cidade e quero conhecer a feira no domingo. Quem topa ir comigo?”'
 seoTitle: 'Como fazer amigas em uma cidade nova'
 image: '/images/blog/cenas/como-fazer-amigas-em-uma-cidade-nova.jpg'
 imageAlt: 'Uma mulher recém-chegada conversa com outra participante em uma oficina de cerâmica.'
@@ -58,10 +61,10 @@ Avise se precisar cancelar ou se atrasar. Se a outra pessoa não responder à co
 
 Se o encontro foi agradável, diga o que gostaria de repetir. Por exemplo: “Gostei do passeio. Se você quiser, podemos combinar outra exposição no mês que vem”. Observe se o interesse em manter contato é recíproco.
 
-Para explorar formas de começar, veja o guia de [rolês com outras mulheres em Goiânia](/companhia-para-sair-goiania/). Se a ideia virar uma atividade com mais pessoas, use o roteiro para [organizar o primeiro encontro de um grupo](/blog/como-organizar-primeiro-encontro-de-grupo/).
+Se várias mulheres toparem o passeio, use o roteiro para [organizar o primeiro encontro de um grupo](/blog/como-organizar-primeiro-encontro-de-grupo/).
 
 Quando os horários não coincidem, veja [como combinar passeios com amigas de rotinas diferentes](/blog/combinar-passeios-amigas-rotinas-diferentes/) e monte um convite para adaptar.
 
 ## Do rolê na cidade à viagem
 
-Quem já tem com quem sair costuma ter mais facilidade para combinar um fim de semana fora. Se a vontade é viajar, veja o guia para [viajar sozinha sendo mulher](/viajar-sozinha-mulher/) e o roteiro da [primeira viagem sozinha](/blog/primeira-viagem-sozinha-mulher/). Para achar rolês com data e lugar em Goiânia, comece por [rolês com outras mulheres em Goiânia](/companhia-para-sair-goiania/).
+Se vocês gostaram de sair juntas, que tal um bate-volta? Escolham um lugar perto da cidade e combinem quanto cada uma quer gastar e a hora de voltar. Para uma viagem mais longa, vale [conversar sobre orçamento, hospedagem e ritmo](/blog/checklist-antes-de-viajar-com-outra-mulher/) antes de fazer as reservas.

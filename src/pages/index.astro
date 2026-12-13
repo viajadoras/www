@@ -7,14 +7,13 @@ import Hero from '../components/hero-section.astro';
 import HowItWorks from '../components/how-it-works.astro';
 import Roles from '../components/Roles.astro';
 import Trust from '../components/Trust.astro';
+import { appDescription } from '../data/site';
 import Base from '../layouts/Base.astro';
 
 const title = 'Viajadoras | Companhia para viajar e rolês só com mulheres';
-const description =
-  'App gratuito só para mulheres. Procure companhia para viajar pelo Brasil, combine um passeio no destino ou um rolê em Goiânia. Selfie verificada pela equipe.';
 ---
 
-<Base {title} {description} lang="pt-BR">
+<Base {title} description={appDescription} lang="pt-BR">
   <Hero />
 
   <Roles />

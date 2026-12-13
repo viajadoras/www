@@ -51,8 +51,12 @@ def activation():
         AND account_type='traveler' AND NOT is_test AND deleted_at IS NULL
       ), observed AS (
         SELECT c.*, approved_at BETWEEN created_at AND created_at + interval '7 days' approved,
+        -- Planos antigos e atuais. EXISTS conta cada conta uma vez, inclusive após migração.
         EXISTS (
           SELECT 1 FROM travel_intents t WHERE t.account_id=c.id
+          AND t.created_at BETWEEN c.approved_at AND c.created_at + interval '7 days'
+          UNION ALL
+          SELECT 1 FROM trips t WHERE t.account_id=c.id
           AND t.created_at BETWEEN c.approved_at AND c.created_at + interval '7 days'
           UNION ALL
           SELECT 1 FROM community_event_attendees a WHERE a.account_id=c.id AND a.rsvp='GOING'
@@ -83,6 +87,18 @@ def table(rows, columns):
 def render_report(data):
     rows = data["sessoes_por_entrada_e_referencia"]
     cohort = data["coorte_app_independente"]
+    highlights = []
+    for label, selected in [
+        ("Site", rows),
+        ("Entrada pelo blog", [r for r in rows if (r["entrada"] or "").startswith("/blog/")]),
+        ("Companhia para sair em Goiânia", [r for r in rows if r["entrada"] == "/companhia-para-sair-goiania/"]),
+        ("Bio do Instagram · link anterior", [r for r in rows if r["campanha"] == "link_in_bio"]),
+        ("Bio do Instagram · baixar o app", [r for r in rows if r["campanha"] == "bio_app"]),
+    ]:
+        visits = sum(r["sessoes"] for r in selected)
+        clicks = sum(r["com_clique_na_loja"] for r in selected)
+        rate = f"{clicks / visits:.1%}".replace(".", ",") if visits else "—"
+        highlights.append(dict(recorte=label, sessoes=visits, cliques=clicks, taxa=rate))
     return f"""<!doctype html><html lang="pt-BR"><meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1"><title>Aquisição do Viajadoras</title>
     <style>body{{font:1rem/1.5 system-ui;color:#33251f;background:#fcf8f5;margin:auto;max-width:70rem;padding:2rem 1rem}}
@@ -90,8 +106,10 @@ def render_report(data):
     td,th{{padding:.55rem;text-align:left;border-bottom:1px solid #d8bdaa;overflow-wrap:anywhere}}th{{background:#f7f0ea}}
     @media(max-width:600px){{td,th{{padding:.25rem;font-size:.8rem}}}}</style><main>
     <h1>Aquisição do Viajadoras</h1><p>{START:%d/%m/%Y} a {END-timedelta(days=1):%d/%m/%Y} · 28 dias completos</p>
-    <h2>Do site às lojas</h2><p>{sum(x['sessoes'] for x in rows)} sessões elegíveis.
-    Em {sum(x['com_clique_na_loja'] for x in rows)}, houve clique para uma loja.</p>
+    <h2>Do site às lojas</h2>
+    {table(highlights, [('recorte','Recorte'),('sessoes','Sessões'),('cliques','Com clique na loja'),('taxa','Taxa')])}
+    <p>Uma sessão pode aparecer em mais de um recorte. O clique indica intenção de baixar. A instalação só pode ser confirmada com dados das lojas.</p>
+    <h2>Detalhes por página de entrada</h2>
     {table(rows, [('entrada','Entrada'),('referencia','Referência'),('campanha','Campanha'),('sessoes','Sessões'),('com_clique_na_loja','Com clique')])}
     <h2>Encontro, parcerias e verificação</h2><p>Contagem de cliques nos caminhos do site. Inscrições e propostas recebidas são conferidas com a organização.</p>
     {table(data['interacoes_site'], [('acao','Ação'),('pagina','Página'),('local','Seção'),('cliques','Cliques')])}
@@ -113,8 +131,10 @@ def main():
       FROM (SELECT properties.$session_id AS sessao,
         argMinIf(properties.$pathname,timestamp,event='$pageview') AS entrada,
         argMinIf(properties.$referring_domain,timestamp,event='$pageview') AS referencia,
-        argMinIf(if(properties.utm_campaign IN ('brunch_goiania','piloto_parcerias'),
-          properties.utm_campaign,''),timestamp,event='$pageview') AS campanha,
+        argMinIf(if(properties.utm_campaign IN (
+          'brunch_goiania','piloto_parcerias','bio_app','virada_2027','roles_brasil'),
+          properties.utm_campaign,if(properties.utm_source IN ('ig','instagram')
+          AND properties.utm_content='link_in_bio','link_in_bio','')),timestamp,event='$pageview') AS campanha,
         countIf(event='store_click') AS loja FROM events
         WHERE {period} AND properties.$session_id IS NOT NULL
         AND event IN ('$pageview','store_click') GROUP BY sessao HAVING countIf(event='$pageview')>0)

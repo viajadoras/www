@@ -45,14 +45,16 @@ const minutes = Math.max(
 const url = new URL(Astro.url.pathname, Astro.site).toString();
 const guides = {
   'Rolês na cidade': [
-    ['/companhia-para-sair-goiania/', 'rolês com outras mulheres em Goiânia'],
+    Astro.url.pathname.includes('goiania')
+      ? ['/companhia-para-sair-goiania/', 'rolês com outras mulheres em Goiânia']
+      : ['/blog/como-sair-sozinha-e-fazer-amigas/', 'como fazer amigas no primeiro rolê'],
     ['/companhia-para-viajar/', 'companhia para viajar'],
   ],
   'Viajar sozinha': [
     ['/viajar-sozinha-mulher/', 'viajar sozinha sendo mulher'],
     ['/companhia-para-viajar/', 'companhia para viajar'],
   ],
-}[category] ?? [
+}[category]?.filter(([href]) => href !== Astro.url.pathname) ?? [
   ['/companhia-para-viajar/', 'companhia para viajar'],
   ['/viagens-para-mulheres/', 'viagens para mulheres'],
 ];
@@ -61,7 +63,7 @@ const [ctaTitle, ctaBody] =
   (category === 'Rolês na cidade'
     ? [
         'Gostou da ideia e quer companhia para ir?',
-        'Conheça o Viajadoras, uma comunidade de amizade e viagens. Em Goiânia, procure grupos e combine um rolê com data e lugar.',
+        'No Viajadoras, procure uma comunidade e sugira um programa na sua cidade. Diga onde e quando você quer ir para ver quem topa.',
       ]
     : [
         'Quer companhia nessa viagem?',

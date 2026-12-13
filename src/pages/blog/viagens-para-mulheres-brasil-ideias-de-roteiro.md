@@ -113,4 +113,4 @@ Escolhido o formato, siga uma ordem simples. Primeiro, liste duas ou três regi�
 
 ## Viaje com companhia que combina com o seu motivo
 
-O Viajadoras é um app gratuito para mulheres acharem companhia para viagens pelo Brasil e para rolês em Goiânia. As participantes são só mulheres, com selfie verificada pela equipe. Veja o guia de [viagens para mulheres](/viagens-para-mulheres/) e baixe o app para encontrar quem tem o mesmo motivo de viagem que você.
+O Viajadoras é um app gratuito para mulheres acharem companhia para viajar pelo Brasil ou sair na própria cidade. As participantes são só mulheres, com selfie verificada pela equipe. Veja o guia de [viagens para mulheres](/viagens-para-mulheres/) e baixe o app para encontrar quem tem o mesmo motivo de viagem que você.

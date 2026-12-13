@@ -46,7 +46,7 @@ Existem caminhos que funcionam e que não exigem nada além de aparecer:
 - **Atividades recorrentes:** aulas, grupos de corrida, clubes de leitura e oficinas reúnem as mesmas pessoas toda semana, o que facilita a segunda conversa.
 - **Amigas de amigas:** pergunte quem conhece alguém que também curte o mesmo programa.
 - **Grupos de interesse:** quem quer o mesmo rolê que você já chega com um assunto em comum.
-- **Apps pensados para isso:** o Viajadoras é um app gratuito para mulheres que querem achar companhia para rolês e viagens, com foco em Goiânia. As participantes são só mulheres e passam por selfie verificada pela equipe. Isso é um filtro de entrada, não uma garantia de como cada encontro vai ser.
+- **Apps pensados para isso:** o Viajadoras é um app gratuito para mulheres que querem achar companhia para sair na cidade ou viajar pelo Brasil. As participantes são só mulheres e passam por selfie verificada pela equipe. Isso é um filtro de entrada, não uma garantia de como cada encontro vai ser.
 
 ## Segurança prática, sem paranoia
 

@@ -161,10 +161,28 @@ test('site identifica a empresa oficial sem expor endereço residencial', async 
 
 test('home comunica rolês, viagem e confiança com FAQ estruturado', async () => {
   const home = await html('index.html');
-  expect(home).toMatch(/<h1[^>]*>[\s\S]*espírito viajante/);
+  expect(home).toMatch(/<h1[^>]*>Faça amigas para viajar pelo Brasil e sair na sua cidade<\/h1>/);
+  expect(home).toContain('App gratuito só para mulheres');
   for (const id of ['como-funciona', 'roles', 'confianca', 'faq', 'baixar']) {
     expect(home).toContain(`id="${id}"`);
   }
   expect(home).toContain('Selfie verificada pela equipe');
   expect(home).toContain('"@type":"FAQPage"');
+});
+
+test('rolês e guia de Goiânia levam às lojas sem passar por inscrição vencida', async () => {
+  const home = await html('index.html');
+  expect(home).not.toContain('inscricao-brunch');
+  expect(home).toContain('href="/blog/como-sair-sozinha-e-fazer-amigas/"');
+  expect(home).not.toMatch(/rolês em Goiânia|18 anos|18\+|\+18/i);
+  expect(await html('ajuda/index.html')).toContain('pelo menos 18 anos');
+  const blog = await html('blog/index.html');
+  expect(blog).toContain('href="/companhia-para-sair-goiania/"');
+  const guide = await html('companhia-para-sair-goiania/index.html');
+  for (const [page, cta] of [[home, 'home_roles'], [guide, 'goiania_inicio']]) {
+    expect(page).toContain(`href="#baixar" data-download data-cta="${cta}"`);
+    const stores = page.split('id="baixar"')[1];
+    expect(stores).toContain('apps.apple.com/br/app/viajadoras/id6755790482');
+    expect(stores).toContain('play.google.com/store/apps/details?id=com.viajadoras.app');
+  }
 });

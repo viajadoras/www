@@ -2,7 +2,7 @@
 import { Font } from 'astro:assets';
 import FAQSchema from '../components/FAQSchema.astro';
 import StructuredData from '../components/StructuredData.astro';
-import { company, contactEmail, funding, instagramUrl } from '../data/site';
+import { appDescription, company, contactEmail, funding, instagramUrl } from '../data/site';
 
 interface BaseProps {
   title?: string;
@@ -20,9 +20,7 @@ interface BaseProps {
 const props = Astro.props as BaseProps;
 const pageTitle =
   props.title ?? 'Viajadoras | Companhia para viajar e rolês só com mulheres';
-const pageDescription =
-  props.description ??
-  'App gratuito só para mulheres: encontre rolês com data e lugar na sua cidade, converse antes e ache companhia para viajar. Selfie verificada pela equipe.';
+const pageDescription = props.description ?? appDescription;
 const lang = props.lang ?? 'pt-BR';
 const noindex = props.noindex ?? false;
 const noTracking = props.noTracking ?? false;

@@ -64,6 +64,6 @@ Se esta será sua estreia viajando sem ninguém conhecido desde o embarque, vale
 
 ## Quer companhia para um passeio ou fim de tarde no Rio?
 
-Muita mulher adora escolher o próprio horário de acordar, mas sente falta de alguém para dividir uma mesa de almoço, tirar foto num mirante ou conversar na praia. Pelo Viajadoras — app gratuito só para mulheres maiores de 18 anos, com selfie verificada pela equipe — você consegue publicar os dias em que estará no Rio e conversar com outras viajadoras que vão na mesma época ou que já moram na cidade.
+Muita mulher adora escolher o próprio horário de acordar, mas sente falta de alguém para dividir uma mesa de almoço, tirar foto num mirante ou conversar na praia. Pelo Viajadoras — app gratuito só para mulheres, com selfie verificada pela equipe — você consegue publicar os dias em que estará no Rio e conversar com outras viajadoras que vão na mesma época ou que já moram na cidade.
 
 Veja o passo a passo completo em [como encontrar outras viajadoras no destino](/blog/como-conhecer-viajantes-no-destino/) e na página de [companhia para viajar](/companhia-para-viajar/). Vai no verão ou na virada do ano? Leia também o guia para [viajar no Réveillon e nas férias de verão](/blog/viajar-sozinha-no-reveillon-e-verao/). Lembre sempre que a selfie verificada é uma etapa de entrada no app, não uma garantia sobre outra pessoa nem certeza de agenda disponível na sua data: marque o primeiro encontro num café ou ponto cultural movimentado durante o dia e mantenha seu transporte independente.

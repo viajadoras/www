@@ -1,6 +1,6 @@
 # Viajadoras
 
-> App gratuito de amizade e viagens só para mulheres, para Android e iPhone. Reúne companhia para viajar pelo Brasil, grupos para trocar dicas e rolês com data e lugar, com destaque para Goiânia. A entrada passa por selfie verificada pela equipe.
+> App gratuito de amizade e viagens só para mulheres, para Android e iPhone. Mulheres de todo o Brasil podem procurar companhia para viajar, combinar passeios no destino ou fazer amigas na própria cidade. A equipe verifica as selfies no cadastro.
 
 ## Fatos
 
@@ -21,6 +21,7 @@
 - [Viajar sozinha no Réveillon ou nas férias](https://viajadoras.com/blog/viajar-sozinha-no-reveillon-e-verao/): formatos para o verão, cuidados antes do Pix em reserva de temporada e como achar companhia
 - [Rio de Janeiro sozinha](https://viajadoras.com/blog/rio-de-janeiro-sozinha-mulher/): roteiro diurno, metrô, cuidados práticos e companhia para passeio
 - [Pirenópolis e viagens curtas saindo de Goiânia](https://viajadoras.com/blog/pirenopolis-e-bate-voltas-perto-de-goiania/): bate-voltas e fins de semana em Goiás, sozinha ou com amigas
+- [Como sair sozinha e fazer amigas na sua cidade](https://viajadoras.com/blog/como-sair-sozinha-e-fazer-amigas/)
 - [Rolês com outras mulheres em Goiânia](https://viajadoras.com/companhia-para-sair-goiania/)
 - [Grupo para viajar](https://viajadoras.com/grupo-para-viajar/)
 - [Viagem em grupo, mulheres e segurança](https://viajadoras.com/viagem-em-grupo-mulheres-seguranca/)

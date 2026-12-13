@@ -29,7 +29,7 @@ Prefira lugares em que existe um tema compartilhado:
 - **Cafés com mesa coletiva ou eventos culturais:** o assunto vem do que está acontecendo.
 - **Encontros combinados entre mulheres:** a vantagem é que todas chegam querendo conhecer gente.
 
-Em Goiânia, olhe a agenda de parques, feiras e espaços culturais da sua região. Vá ao mesmo lugar mais de uma vez.
+Confira a agenda de parques, feiras e espaços culturais da sua região. Vá ao mesmo lugar mais de uma vez.
 
 ## Como puxar assunto sem esforço
 
@@ -93,6 +93,6 @@ Não é uma regra, e você pode ir mais devagar. A ideia é transformar a vontad
 
 ## Achar amigas que também querem sair
 
-No Viajadoras, mulheres a partir de 18 anos podem propor um rolê na própria cidade. Um convite como “Vou à feira no sábado às 10h. Alguém topa tomar um café por lá?” dá à outra mulher informação para decidir. Conversem pelo app e combinem o primeiro encontro em um ponto público. A participação varia conforme a cidade e a data.
+No Viajadoras, você pode propor um rolê na sua cidade. Um convite como “Vou à feira no sábado às 10h. Alguém topa tomar um café por lá?” dá à outra mulher informação para decidir. Conversem pelo app e combinem o primeiro encontro em um ponto público. A participação varia conforme a cidade e a data.
 
 Se você está em Goiânia, veja [como combinar um rolê com outras mulheres da cidade](/companhia-para-sair-goiania/). Se vai viajar, dá para [procurar companhia no destino](/blog/como-conhecer-viajantes-no-destino/) só para a parte do passeio que quiser dividir.

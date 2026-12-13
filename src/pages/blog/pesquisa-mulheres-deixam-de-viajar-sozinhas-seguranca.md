@@ -66,7 +66,7 @@ Saber que tanta gente já passou pela mesma dúvida tira um peso: a hesitação 
 
 ## Onde o Viajadoras entra
 
-O Viajadoras existe porque essa insegurança é real. É um app gratuito, só para mulheres, em que as participantes passam por selfie verificada pela equipe, e você acha companhia para viagens pelo Brasil e para rolês com data e lugar em Goiânia.
+O Viajadoras existe porque essa insegurança é real. É um app gratuito, só para mulheres, em que as participantes passam por selfie verificada pela equipe, e você acha companhia para viajar pelo Brasil ou sair na sua cidade.
 
 Isso é uma característica do app, não uma promessa de que nada vai dar errado: a verificação filtra quem entra, mas cada encontro e cada viagem continuam pedindo os cuidados de sempre. Converse antes, combine tudo e confie no seu incômodo.
 

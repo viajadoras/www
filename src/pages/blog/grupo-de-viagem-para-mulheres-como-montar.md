@@ -81,8 +81,8 @@ Boas práticas: confirme a reserva diretamente com o hotel ou a companhia, pague
 
 - **Amigas e amigas de amigas:** é o caminho mais seguro, porque alguém já conhece cada uma.
 - **Atividades em comum:** trilha, corrida e fotografia reúnem pessoas com o mesmo ritmo.
-- **Apps para mulheres:** o Viajadoras é gratuito, tem só mulheres e selfie verificada pela equipe, e permite achar gente para viajar pelo Brasil e para sair em Goiânia. A verificação é uma camada de entrada, não garantia de como será a convivência. Por isso, converse antes.
-- **Rolês na cidade antes da viagem:** conviver um dia mostra muita coisa. Veja [rolês com outras mulheres em Goiânia](/companhia-para-sair-goiania/).
+- **Apps para mulheres:** o Viajadoras é gratuito, tem só mulheres e selfie verificada pela equipe, e permite procurar companhia para viajar pelo Brasil ou sair na sua cidade. A verificação é uma camada de entrada, não garantia de como será a convivência. Por isso, converse antes.
+- **Rolês na cidade antes da viagem:** conviver um dia mostra muita coisa. Veja [como organizar o primeiro encontro do grupo](/blog/como-organizar-primeiro-encontro-de-grupo/).
 
 ## Faça um teste antes de uma viagem longa
 

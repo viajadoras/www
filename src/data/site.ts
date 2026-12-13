@@ -1,4 +1,6 @@
 export const siteName = 'Viajadoras';
+export const appDescription =
+  'App gratuito só para mulheres. Faça amigas para viajar pelo Brasil, combinar um passeio no destino ou sair na sua cidade. Selfie verificada pela equipe.';
 export const siteOrigin = 'https://viajadoras.com';
 export const instagramUrl = 'https://instagram.com/viajadorasbr';
 export const playStoreUrl =

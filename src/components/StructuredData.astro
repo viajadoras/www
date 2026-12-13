@@ -1,5 +1,6 @@
 ---
 import {
+  appDescription,
   appStoreUrl,
   company,
   contactEmail,
@@ -36,8 +37,7 @@ const organizationSchema = {
     height: 259,
   },
   image: `${origin}/og_1200x630.jpg`,
-  description:
-    'App gratuito de amizade e viagens só para mulheres: companhia para viajar pelo Brasil, grupos e rolês em Goiânia, com selfie verificada pela equipe.',
+  description: appDescription,
   taxID: company.taxID,
   foundingDate: company.foundingDate,
   email: contactEmail,
@@ -67,8 +67,7 @@ const websiteSchema = {
   '@id': `${origin}/#website`,
   url: siteUrl,
   name: siteName,
-  description:
-    'App gratuito de amizade e viagens só para mulheres: companhia para viajar pelo Brasil, grupos e rolês em Goiânia, com selfie verificada pela equipe.',
+  description: appDescription,
   publisher: {
     '@id': `${origin}/#organization`,
   },
@@ -87,8 +86,7 @@ const mobileAppSchemas = [
       price: '0',
       priceCurrency: 'BRL',
     },
-    description:
-      'App gratuito só para mulheres: rolês com data e lugar na sua cidade e companhia para viajar, com selfie verificada pela equipe.',
+    description: appDescription,
     image: `${origin}/logo.png`,
     screenshot: `${origin}/og_1200x630.jpg`,
     url: playStoreUrl,
@@ -104,8 +102,7 @@ const mobileAppSchemas = [
       price: '0',
       priceCurrency: 'BRL',
     },
-    description:
-      'App gratuito só para mulheres: rolês com data e lugar na sua cidade e companhia para viajar, com selfie verificada pela equipe.',
+    description: appDescription,
     image: `${origin}/logo.png`,
     screenshot: `${origin}/og_1200x630.jpg`,
     url: appStoreUrl,

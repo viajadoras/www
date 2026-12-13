@@ -1,44 +1,31 @@
 ---
+import { Image } from 'astro:assets';
+import encontro from '../assets/images/abertura/app-evento.webp';
+import AppStoreBadges from '../components/AppStoreBadges.astro';
 import Base from '../layouts/Base.astro';
 import GuideLinks from '../components/GuideLinks.astro';
 
 const title = 'Companhia para sair em Goiânia: rolês só com mulheres';
 const description =
-  'Quer sair em Goiânia e não tem com quem? Veja como achar companhia para sair, ideias de rolê, como chegar sem graça e o que combinar antes do encontro.';
-const eyebrow = 'Rolês em Goiânia';
-const h1 = 'Companhia para sair em Goiânia: como achar gente para topar o rolê';
-const intro =
-  'Tem fim de semana que a cidade está cheia de coisa acontecendo e você fica em casa porque ninguém topou. Em Goiânia, isso é mais comum do que parece: gente que mudou para estudar ou trabalhar, amigas com agendas diferentes, vontade de conhecer lugar novo sem ir sozinha. Este guia mostra como transformar a vontade de sair em programa marcado, com quem tem a mesma vontade.';
-const ctaTitle = 'Ache rolês com data e lugar em Goiânia';
+  'Quer companhia para sair em Goiânia? Veja como combinar um café, uma caminhada ou um passeio na feira com outras mulheres pelo app gratuito Viajadoras.';
 
 const sections = [
   {
-    h: 'Por que é difícil achar companhia para sair',
+    h: 'Três convites para fazer no grupo',
     p: [
-      `O problema raramente é falta de vontade. É falta de alguém no mesmo horário, com o mesmo interesse e a mesma disposição de combinar de verdade. "A gente marca" vira "fica para outro dia", e o outro dia não chega.`,
-      `Rolê com data e lugar resolve boa parte disso. Quando já existe um dia, um horário e um endereço, a decisão de ir passa a ser simples: topo ou não topo. Sem negociar agenda de cinco pessoas e sem depender de uma única amiga para tudo.`,
-    ],
-  },
-  {
-    h: 'Ideias de rolê em Goiânia para chamar alguém',
-    p: [
-      `Não vamos listar endereços nem horários, porque eles mudam. O que vale é pensar em tipos de programa e escolher o que combina com seu humor naquela semana.`,
+      'Escolha um lugar que você já queria conhecer e diga quanto tempo pretende ficar. Aqui vão três mensagens para adaptar.',
     ],
     list: [
-      `<strong>Café ou lanche em uma tarde livre:</strong> é o programa mais leve para conhecer alguém, porque termina quando a conversa terminar.`,
-      `<strong>Parque e caminhada:</strong> bom para quem gosta de conversar andando e não quer ficar sentada o tempo todo.`,
-      `<strong>Feira, mercado e comida de rua:</strong> tem movimento, assunto de sobra e dá para sair quando quiser.`,
-      `<strong>Show, teatro ou cinema:</strong> o programa tem hora marcada, o que ajuda quem tem dificuldade de combinar. Só confirme data e ingresso direto nos canais oficiais.`,
-      `<strong>Bar ou restaurante com a turma:</strong> melhor depois de já ter trocado algumas mensagens com o grupo.`,
-      `<strong>Atividade em grupo:</strong> oficina, aula aberta, clube de leitura ou esporte. Ter algo para fazer tira a pressão de ficar só conversando.`,
+      '<strong>Setor Bueno</strong> · “Vou dar uma volta no Parque Vaca Brava no sábado às 9h. Alguém anima caminhar comigo por meia hora?”',
+      '<strong>Setor Oeste</strong> · “Quero passar na Feira da Lua no sábado às 18h. Quem topa escolher uma barraca e lanchar por lá?”',
+      '<strong>Jardim Goiás</strong> · “Domingo às 16h vou levar uma canga pro Parque Flamboyant. Quem quer fazer um piquenique até as 17h?”',
     ],
   },
   {
-    h: 'Como chamar alguém sem pressão',
+    h: 'Como combinar o primeiro encontro',
     p: [
-      `Convite curto e concreto costuma funcionar melhor do que um aberto demais. Em vez de "vamos sair qualquer dia?", tente algo como: "Vou tomar um café no sábado à tarde, no centro. Quer ir? Se não der, sem problema."`,
-      `Deixar a saída fácil também ajuda: ofereça um programa com começo e fim, sem obrigar a ficar a noite toda. E se a pessoa disser não, tudo bem. Convite recusado quase nunca é recusa de você, é agenda mesmo.`,
-      `Se você ainda não conhece ninguém na cidade, vale ler como <a href="/blog/como-fazer-amigas-em-uma-cidade-nova/" class="text-primary-700 underline underline-offset-4">fazer amigas em uma cidade nova</a>, com perguntas para puxar conversa e um roteiro de convite.`,
+      'Quando alguém topar, escolham um ponto fácil de reconhecer, como a entrada do café. Confirmem o horário no dia e avisem no grupo se os planos mudarem.',
+      'Prefere outro programa? Veja <a href="/blog/roles-em-goiania-para-fazer-amigas/" class="text-primary-700 underline underline-offset-4">cinco lugares para sair em Goiânia</a> ou <a href="/blog/combinar-passeios-amigas-rotinas-diferentes/#ferramenta" class="text-primary-700 underline underline-offset-4">monte seu convite</a> com lugar, horário e duração.',
     ],
   },
   {
@@ -58,7 +45,7 @@ const sections = [
   {
     h: 'Como o Viajadoras ajuda quem quer sair em Goiânia',
     p: [
-      `O Viajadoras é um aplicativo gratuito, só para mulheres, com selfie verificada pela equipe. Goiânia é onde estamos começando, então é aqui que a ideia de rolê com data e lugar aparece primeiro. Você vê o que está marcado, entra na conversa do grupo antes do dia e chega já conhecendo quem vai. Se não houver nada que te interesse, dá para abrir um grupo e chamar outras mulheres.`,
+      `O Viajadoras é um aplicativo gratuito, só para mulheres, com selfie verificada pela equipe. Você vê o que está marcado, entra na conversa do grupo antes do dia e chega já conhecendo quem vai. Se não houver nada que te interesse, dá para abrir um grupo e chamar outras mulheres.`,
       `A quantidade de rolês e de pessoas depende de quem está no app em cada momento, e não dá para prometer que sempre haverá algo na data que você quer. O que o app oferece é um espaço com filtro de entrada para as conversas, não uma garantia sobre cada pessoa.`,
       `O <a href="/blog/amigas-para-sair-goiania/" class="text-primary-700 underline underline-offset-4">guia de amigas para sair em Goiânia</a> traz tipos de rolê, como combinar e cuidados práticos.`,
     ],
@@ -85,7 +72,7 @@ const faqs = [
   {
     question: 'O Viajadoras funciona só em Goiânia?',
     answer:
-      'Goiânia é onde estamos em destaque, e o app também serve para quem quer viajar para qualquer lugar do Brasil. Em outras cidades, os rolês dependem das mulheres que estão no app, e você pode abrir um grupo para chamar outras.',
+      'Não. Você pode procurar companhia para viajar pelo Brasil ou propor um rolê na sua cidade. Os encontros variam conforme o lugar e a data.',
   },
   {
     question: 'É seguro sair com pessoas que conheci pela internet?',
@@ -109,22 +96,26 @@ const faqSchema = {
 };
 ---
 
-<Base {title} {description} lang="pt-BR">
+<Base {title} {description} lang="pt-BR" downloadHref="#baixar">
   <script
     is:inline
     type="application/ld+json"
     set:html={JSON.stringify(faqSchema)}
   />
-  <section class="bg-neutral-50 py-16 lg:py-24">
+  <section class="bg-neutral-50 pt-8 pb-16 lg:pt-12">
     <div class="container mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
-      <div class="max-w-3xl">
-        <p class="text-sm font-semibold uppercase tracking-[0.2em] text-primary">
-          {eyebrow}
-        </p>
-        <h1 class="mt-4 text-4xl font-bold tracking-tight text-neutral-900 sm:text-5xl">
-          {h1}
-        </h1>
-        <p class="mt-6 text-lg leading-relaxed text-neutral-600">{intro}</p>
+      <div class="grid items-center gap-8 md:grid-cols-[1fr_15rem]">
+        <div>
+          <p class="text-sm font-semibold text-primary-700">Amizades e rolês só para mulheres</p>
+          <h1 class="mt-3 text-balance font-display text-4xl font-semibold leading-tight text-primary-900 sm:text-5xl">Quer companhia para sair em Goiânia?</h1>
+          <p class="mt-4 text-lg leading-relaxed text-neutral-700">Entre em uma comunidade no Viajadoras e veja se tem algum encontro marcado. Quer ir à Feira da Lua ou tomar um café? Convide outras mulheres no grupo e conversem antes de ir.</p>
+          <a href="#baixar" data-download data-cta="goiania_inicio" class="mt-5 inline-flex rounded-full bg-primary-700 px-6 py-3 font-semibold text-white hover:bg-primary-800">Baixar o Viajadoras grátis</a>
+          <p class="mt-3 text-sm text-neutral-700">A equipe verifica sua selfie antes de liberar o acesso à comunidade.</p>
+        </div>
+        <figure class="mx-auto w-full max-w-52">
+          <Image src={encontro} alt="Tela de um encontro no app com data, local e opções para confirmar presença." width={256} class="w-full rounded-2xl shadow-sm" />
+          <figcaption class="mt-2 text-sm text-neutral-600">Exemplo de encontro no app.</figcaption>
+        </figure>
       </div>
 
       <div class="mt-12 space-y-8">
@@ -160,23 +151,10 @@ const faqSchema = {
         <GuideLinks categories={['Rolês na cidade']} class="mt-6" />
       </section>
 
-      <div class="mt-12 rounded-[2rem] border border-neutral-200 bg-white p-8">
-        <h2 class="text-2xl font-bold text-neutral-900">{ctaTitle}</h2>
-        <p class="mt-3 text-neutral-700">O app é gratuito para usuárias. Só mulheres entram, com selfie verificada pela equipe.</p>
-        <div class="mt-6 flex flex-col gap-3 sm:flex-row">
-          <a
-            href="https://play.google.com/store/apps/details?id=com.viajadoras.app&pcampaignid=web_share"
-            class="rounded-full bg-primary px-6 py-3 text-center text-sm font-semibold text-white transition hover:bg-primary-600"
-          >
-            Baixar no Google Play
-          </a>
-          <a
-            href="https://apps.apple.com/br/app/viajadoras/id6755790482"
-            class="rounded-full border border-neutral-300 px-6 py-3 text-center text-sm font-semibold text-neutral-900 transition hover:bg-neutral-50"
-          >
-            Baixar na App Store
-          </a>
-        </div>
+      <div id="baixar" data-cta="goiania_fim" class="mt-12 rounded-[2rem] border border-neutral-200 bg-white p-8">
+        <h2 class="text-2xl font-bold text-neutral-900">Baixe o Viajadoras e faça seu convite</h2>
+        <p class="mt-3 text-neutral-700">Grátis para Android e iPhone.</p>
+        <AppStoreBadges class="mt-6 flex flex-wrap gap-4" imgClass="h-auto w-36" />
       </div>
     </div>
   </section>

@@ -53,7 +53,7 @@ Se alguma resposta incomodar, melhor saber agora.
 
 ## 5. Teste a convivência antes
 
-Antes de uma viagem longa, combine algo curto: um dia de passeio, uma trilha de meio período, um fim de semana na região. Dá para perceber como a outra pessoa lida com atraso, fila, cansaço e dúvida. Em Goiânia, por exemplo, um passeio de um dia perto da cidade já mostra bastante. Para começar por rolês na cidade, veja [rolês com outras mulheres em Goiânia](/companhia-para-sair-goiania/).
+Antes de uma viagem longa, combine algo curto: um dia de passeio, uma trilha de meio período, um fim de semana na região. Dá para perceber como a outra pessoa lida com atraso, fila, cansaço e dúvida. Para começar, [monte um convite para um passeio na sua cidade](/blog/combinar-passeios-amigas-rotinas-diferentes/#ferramenta).
 
 ## 6. Combine o essencial por escrito
 

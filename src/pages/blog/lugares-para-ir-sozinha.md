@@ -171,11 +171,11 @@ Para a pessoa de confiança, antes de sair:
 
 ## Como o Viajadoras ajuda
 
-O Viajadoras é um app gratuito, só para mulheres, com selfie verificada pela equipe no cadastro. Ele tem rolês com data e lugar, com destaque para Goiânia, e serve também para achar companhia para viajar pelo Brasil. Você vê o quê, quando e onde antes de decidir, e conversa com a mulher antes de combinar.
+O Viajadoras é um app gratuito, só para mulheres, com selfie verificada pela equipe no cadastro. Você pode propor um passeio na sua cidade ou procurar companhia para viajar pelo Brasil. Antes de decidir, converse com o grupo e combine o dia e o lugar.
 
 A verificação é um filtro de entrada, não garantia de como cada encontro vai ser. Por isso os cuidados acima continuam valendo: primeiro encontro em lugar público e alguém avisado.
 
-Para ver como funciona, veja [rolês com outras mulheres em Goiânia](/companhia-para-sair-goiania/). Se você mora em Goiânia, o post [o que fazer em Goiânia sozinha](/blog/o-que-fazer-em-goiania-sozinha/) traz um roteiro por humor do dia, com exemplos de parque, museu, feira e comida.
+Quer chamar alguém? [Monte um convite com lugar e horário](/blog/combinar-passeios-amigas-rotinas-diferentes/#ferramenta). Se você mora em Goiânia, o post [o que fazer em Goiânia sozinha](/blog/o-que-fazer-em-goiania-sozinha/) traz um roteiro por humor do dia, com exemplos de parque, museu, feira e comida.
 
 ## Por onde começar esta semana
 

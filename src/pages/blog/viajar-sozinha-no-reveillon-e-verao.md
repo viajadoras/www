@@ -5,9 +5,12 @@ seoTitle: 'Onde passar o Réveillon sozinha em 2027'
 description: 'Copacabana para a festa, Pirenópolis para uma ceia tranquila ou Fortaleza para encontrar companhia no show. Veja como escolher e organizar a volta.'
 category: Companhia para viajar
 date: '2026-11-17'
-updated: '2026-12-09'
+updated: '2026-12-13'
 image: '/images/blog/cenas/viajar-sozinha-no-reveillon-e-verao.jpg'
 imageAlt: 'Uma viajadora adulta contempla os fogos de réveillon na orla brasileira junto de outras pessoas.'
+cta:
+  - 'Quer companhia só para a ceia?'
+  - 'Publique o destino e as datas no Viajadoras. Convide outra viajadora para jantar no dia 31 e siga com o seu roteiro no dia seguinte.'
 summary:
   - 'Você não precisa desistir das férias porque as amigas não têm a mesma folga: escolha o formato antes do destino.'
   - 'Alta temporada concentra golpes de hospedagem falsa: confira CNPJ no Pix e o Cadastur antes de transferir.'
@@ -72,7 +75,7 @@ Entre novembro e janeiro aumentam os anúncios falsos de casas de temporada e po
 
 ## Como procurar companhia para as férias pelo Viajadoras
 
-No Viajadoras, o acesso é gratuito e exclusivo para mulheres maiores de 18 anos, com selfie verificada pela equipe na entrada. Você pode publicar um plano de viagem com destino e período aproximado — como janeiro no Nordeste, alguns dias no [Rio de Janeiro](/blog/rio-de-janeiro-sozinha-mulher/) ou um feriado perto da sua cidade — e conversar nos grupos antes de decidir.
+No Viajadoras, o acesso é gratuito e exclusivo para mulheres, com selfie verificada pela equipe na entrada. Você pode publicar um plano de viagem com destino e período aproximado — como janeiro no Nordeste, alguns dias no [Rio de Janeiro](/blog/rio-de-janeiro-sozinha-mulher/) ou um feriado perto da sua cidade — e conversar nos grupos antes de decidir.
 
 Para facilitar respostas reais, evite convites vagos. Adapte um texto curto como este:
 

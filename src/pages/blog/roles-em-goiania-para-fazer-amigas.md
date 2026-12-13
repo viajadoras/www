@@ -5,9 +5,12 @@ seoTitle: 'Rolês em Goiânia para ir sozinha e conhecer gente'
 description: 'Cinco lugares em Goiânia para caminhar, passear na feira e conhecer gente. Escolha pelo bairro, pelo gasto e pelo tipo de encontro.'
 category: Rolês na cidade
 date: '2026-10-09'
-updated: '2026-12-09'
+updated: '2026-12-13'
 image: '/images/blog/cenas/roles-em-goiania-para-fazer-amigas.jpg'
 imageAlt: 'Um grupo de amigas faz um piquenique sob as árvores de um parque em Goiânia.'
+cta:
+  - 'Quem topa uma volta no Vaca Brava?'
+  - 'Entre em uma comunidade no Viajadoras e sugira uma caminhada de meia hora. Combine o ponto de encontro pelo grupo.'
 summary:
   - 'Amizade nasce da repetição: o mesmo rolê, com as mesmas pessoas, mais de uma vez.'
   - 'Um convite bom diz o quê, onde, quando e quanto dura.'
