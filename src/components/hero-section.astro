@@ -1,81 +1,30 @@
 ---
 import { Image } from 'astro:assets';
-import feira from '../assets/images/abertura/feira.webp';
-import chapada from '../assets/images/abertura/chapada.webp';
-import olinda from '../assets/images/abertura/olinda.webp';
-import encontro from '../assets/images/abertura/app-evento.webp';
-import comunidades from '../assets/images/abertura/app-comunidades.webp';
-import planos from '../assets/images/abertura/app-planos.webp';
+import grupo from '../assets/images/encontro/grupo.jpg';
 import AppStoreBadges from './AppStoreBadges.astro';
-
-import jovens from '../assets/images/abertura/jovens.webp';
-import cafe from '../assets/images/abertura/cafe.webp';
-import barco from '../assets/images/abertura/rio-negro.webp';
-
-const pecas = [
-  { id: 'barco', src: barco, alt: 'Cinco mulheres de diferentes gerações passeiam de barco no Rio Negro.' },
-  { id: 'planos', src: planos, nome: 'Planos de viagem' },
-  { id: 'cafe', src: cafe, alt: 'Uma viajadora de cabelos brancos toma café em São Luís.' },
-  { id: 'chapada', src: chapada, alt: 'Duas amigas observam a paisagem da Chapada dos Veadeiros.' },
-  { id: 'comunidades', src: comunidades, nome: 'Comunidades' },
-  { id: 'feira', src: feira, alt: 'Três amigas conversam em uma feira de Goiânia.' },
-  { id: 'jovens', src: jovens, alt: 'Quatro jovens adultas visitam uma banca de livros e discos em São Paulo.' },
-  { id: 'olinda', src: olinda, alt: 'Uma viajadora passeia pelas ruas de Olinda.' },
-  { id: 'encontro', src: encontro, nome: 'Encontros' },
-];
 ---
 <section id="para-quem" class="bg-secondary-50">
-  <div class="container grid items-center gap-6 py-8 sm:py-12 lg:grid-cols-[0.8fr_1.35fr] lg:gap-9">
-    <div class="max-w-xl">
+  <div class="container grid gap-y-4 py-5 sm:py-10 md:grid-cols-[.9fr_1.25fr] md:gap-x-6 lg:gap-x-10">
+    <div class="max-w-xl md:self-end">
       <p class="mb-3 text-sm font-semibold text-primary-700">App gratuito só para mulheres</p>
-      <h1 id="abertura" class="text-balance font-display text-[clamp(2.35rem,4.5vw,4rem)] font-semibold leading-[1.06] text-primary-900">Faça amigas para viajar pelo Brasil e sair na sua cidade</h1>
-      <p class="mt-4 text-lg leading-relaxed">Veja quem vai para o mesmo destino nas suas datas. Combine a viagem inteira ou só um passeio. E, perto de casa, chame alguém para um café ou um show.</p>
-      <div class="mt-6" data-cta="home_abertura"><AppStoreBadges class="lojas" imgClass="block w-full h-full object-cover" /></div>
+      <h1 id="abertura" class="text-balance font-display text-[clamp(2.2rem,4.35vw,3.75rem)] font-semibold leading-[1.06] text-primary-900">Faça amigas para viajar pelo Brasil e sair na sua cidade</h1>
     </div>
-    <figure class="album">
-      <div class="mosaico">
-        {pecas.map(({ id, src, alt, nome }, i) => (
-          <div class:list={['quadro', { amostra: nome }]} style={`grid-area:${id}`}>
-            {nome ? (
-              <>
-                <span class="legenda">{nome}</span>
-                <div class="recorte"><Image src={src} alt="" widths={[260, 440]} sizes="220px" loading="eager" draggable="false" /></div>
-              </>
-            ) : (
-              <Image src={src} alt={alt ?? ''} widths={[280, 480, 720]} sizes="(min-width: 640px) 320px, 78vw"
-                class="foto" loading="eager" fetchpriority={i === 0 ? 'high' : 'auto'} draggable="false" />
-            )}
-          </div>
-        ))}
-      </div>
-      <figcaption class="mt-2 text-[0.6875rem] leading-relaxed text-neutral-600 sm:text-right">A equipe verifica sua selfie antes de liberar o acesso à comunidade. <a href="/ajuda/#entrada" data-action="verificacao" class="font-semibold text-primary-800 underline underline-offset-4">Como funciona o cadastro</a>.</figcaption>
+    <figure class="md:col-start-2 md:row-span-2 md:row-start-1 md:self-center">
+      <Image src={grupo} alt="Viajadoras reunidas em frente à Casa Pomar, em Goiânia, no primeiro encontro da comunidade."
+        width={1080} widths={[420, 640, 800, 1080, 1440, 1920]} sizes="(min-width: 1280px) 703px, (min-width: 768px) 55vw, 100vw"
+        loading="eager" fetchpriority="high" quality={82} class="h-auto w-full rounded-3xl" />
+      <figcaption class="mt-2 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-0.5 text-xs text-neutral-600">
+        <span class="font-semibold text-primary-900">1º encontro das Viajadoras · Goiânia, GO</span>
+        <span>Foto de Cristina Dourado</span>
+      </figcaption>
     </figure>
+    <div class="max-w-xl md:self-start">
+      <p class="text-base leading-relaxed lg:text-lg">Veja quem vai para o mesmo destino nas suas datas. Combine a viagem inteira, só um passeio ou um café perto de casa.</p>
+      <div class="mt-5" data-cta="home_abertura"><AppStoreBadges class="lojas" imgClass="block w-full h-full object-cover" /></div>
+      <a href="/ajuda/#entrada" data-action="verificacao" class="mt-3 inline-block text-sm font-semibold text-primary-800 underline underline-offset-4">Como a equipe verifica sua selfie</a>
+    </div>
   </div>
 </section>
-
-<script>
-  const mosaico = document.querySelector<HTMLElement>('.mosaico');
-  if (mosaico) {
-    let ativo: Element | null = null;
-    const destacar = (quadro: Element | null) => {
-      if (ativo === quadro) return;
-      ativo?.classList.remove('tocando');
-      quadro?.classList.add('tocando');
-      ativo = quadro;
-    };
-    const seguirToque = (evento: TouchEvent) => {
-      const toque = evento.touches[0];
-      const quadro = evento.touches.length === 1
-        ? document.elementFromPoint(toque.clientX, toque.clientY)?.closest('.quadro')
-        : null;
-      destacar(quadro && mosaico.contains(quadro) ? quadro : null);
-    };
-    mosaico.addEventListener('touchstart', seguirToque, { passive: true });
-    mosaico.addEventListener('touchmove', seguirToque, { passive: true });
-    mosaico.addEventListener('touchend', () => destacar(null));
-    mosaico.addEventListener('touchcancel', () => destacar(null));
-  }
-</script>
 
 <style>
   [data-cta="home_abertura"] :global(.lojas) {
@@ -96,37 +45,5 @@ const pecas = [
   [data-cta="home_abertura"] :global(.lojas a:focus-visible) {
     outline: 3px solid var(--color-primary-700);
     outline-offset: 3px;
-  }
-  .album { width: 100%; min-width: 0; container-type: inline-size; }
-  .mosaico {
-    display: grid; gap: clamp(4px, .9cqw, 9px); grid-template-columns: repeat(12,minmax(0,1fr));
-    grid-auto-rows: 23cqw; border-radius: 1.4rem; overflow: hidden;
-    grid-template-areas:
-      "barco barco barco barco barco planos planos planos cafe cafe cafe cafe"
-      "chapada chapada chapada comunidades comunidades comunidades comunidades feira feira feira feira feira"
-      "jovens jovens jovens jovens jovens olinda olinda olinda encontro encontro encontro encontro";
-  }
-  .quadro { overflow: hidden; min-width: 0; min-height: 0; border-radius: .45rem; -webkit-touch-callout: none; }
-  .foto { width: 100%; height: 100%; object-fit: cover; object-position: center 36%; }
-  .amostra { display: flex; flex-direction: column; padding: 5% 6% 0; background: var(--color-primary-100); color: var(--color-primary-900); }
-  .amostra:nth-child(5) { background: var(--color-teal-100); color: var(--color-teal-900); }
-  .amostra:last-child { background: var(--color-lavender-100); color: var(--color-lavender-900); }
-  .legenda { padding-bottom: .25rem; font-size: clamp(.74rem,2.1cqw,1rem); font-weight: 700; }
-  .recorte { border-radius: .5rem .5rem 0 0; overflow: hidden; }
-  .recorte img { width: 100%; height: auto; margin-top: -13%; }
-  @media (prefers-reduced-motion: no-preference) {
-    .quadro img { transition: transform 180ms ease-out; }
-    .quadro.tocando img { transform: scale(1.045); }
-    @media (hover: hover) and (pointer: fine) {
-      .quadro:hover img { transform: scale(1.045); }
-    }
-  }
-  @container (max-width: 32rem) {
-    .mosaico { grid-template-columns: repeat(6, minmax(0,1fr)); grid-auto-rows: 30cqw; grid-template-areas:
-      "barco barco barco barco planos planos"
-      "cafe cafe cafe feira feira feira"
-      "comunidades comunidades chapada chapada olinda olinda"
-      "jovens jovens jovens jovens encontro encontro"; }
-    .legenda { font-size: clamp(.64rem,3cqw,.84rem); }
   }
 </style>

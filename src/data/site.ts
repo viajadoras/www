@@ -20,7 +20,7 @@ export const company = {
   addressLocality: 'Goiânia',
   addressRegion: 'GO',
   addressCountry: 'BR',
-  founders: [{ name: 'Ana Luiza', jobTitle: 'CEO' }],
+  founders: [{ name: 'Ana Luiza', jobTitle: 'Fundadora' }],
 };
 
 export const funding = {

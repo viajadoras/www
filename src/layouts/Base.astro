@@ -1,5 +1,6 @@
 ---
-import { Font } from 'astro:assets';
+import { Font, getImage } from 'astro:assets';
+import grupo from '../assets/images/encontro/grupo.jpg';
 import FAQSchema from '../components/FAQSchema.astro';
 import StructuredData from '../components/StructuredData.astro';
 import { appDescription, company, contactEmail, funding, instagramUrl } from '../data/site';
@@ -44,11 +45,13 @@ const robotsContent = noindex
   : 'index, follow, max-image-preview:large';
 
 const downloadHref = props.downloadHref ?? '/#baixar';
-const OG_VERSION = '20251002';
-const ogPath = props.ogImage ?? `/og_1200x630.jpg?v=${OG_VERSION}`;
+// O nome gerado pelo Astro muda com a foto, inclusive nos links com parâmetros de campanha.
+const ogPath = props.ogImage ?? (await getImage({
+  src: grupo, width: 1200, height: 630, fit: 'cover', format: 'jpg', quality: 82,
+})).src;
 const ogImage = new URL(ogPath, canonicalBase).toString();
 const ogImageType = /\.png(\?|$)/.test(ogPath) ? 'image/png' : 'image/jpeg';
-const ogAlt = props.ogImageAlt ?? 'Amigas juntas em um rolê, Viajadoras';
+const ogAlt = props.ogImageAlt ?? 'Primeiro encontro das Viajadoras na Casa Pomar, em Goiânia. Foto de Cristina Dourado.';
 
 import '../styles/global.css';
 ---
@@ -105,7 +108,7 @@ import '../styles/global.css';
     <meta name="twitter:description" content={pageDescription} />
     <meta name="twitter:image" content={ogImage} />
     <meta name="twitter:image:alt" content={ogAlt} />
-    <meta name="twitter:site" content="@viajadorasbr" />
+    <meta name="twitter:site" content="@viajadoras" />
 
     {!noTracking && (
       <Fragment>
@@ -127,6 +130,7 @@ import '../styles/global.css';
 
     <!-- Structured Data (Schema.org) -->
     <StructuredData
+      image={ogImage}
       type={structuredDataType}
       title={pageTitle}
       description={pageDescription}

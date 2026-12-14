@@ -24,12 +24,5 @@
   "categories": ["travel", "lifestyle", "social"],
   "lang": "pt-BR",
   "dir": "ltr",
-  "scope": "/",
-  "screenshots": [
-    {
-      "src": "/og_1200x630.jpg",
-      "sizes": "1200x630",
-      "type": "image/jpeg"
-    }
-  ]
+  "scope": "/"
 }
