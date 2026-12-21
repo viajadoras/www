@@ -1,0 +1,24 @@
+---
+import { siteOrigin } from '../data/site';
+interface Props { kind: 'goiania' | 'cafe' | 'guia'; escolhas?: string[] }
+const { kind } = Astro.props;
+const [label, message] = Astro.props.escolhas ? [
+  "Mandar as duas ideias pelo WhatsApp",
+  "Qual desses passeios você topa fazer comigo? 💜\n" + Astro.props.escolhas.map((local,i)=> (i+1)+". "+local).join("\n") + "\nMe diz qual você prefere e um dia que funciona pra você."
+] : {
+  goiania: ['Chamar uma amiga pelo WhatsApp', 'Qual desses rolês em Goiânia você topa fazer comigo? 💜'],
+  cafe: ['Convidar uma amiga pelo WhatsApp', 'Bora tomar um café e conhecer outras mulheres da nossa cidade? Achei esse app gratuito pra gente combinar um rolê 💜'],
+  guia: ['Mandar este guia pelo WhatsApp', 'Li esse guia do Viajadoras e lembrei de você 💜'],
+}[kind];
+const url = new URL(Astro.url.pathname, siteOrigin);
+url.search = new URLSearchParams({utm_source: 'whatsapp', utm_medium: 'referral', utm_campaign: 'amiga_' + kind}).toString();
+if (kind === 'goiania') url.hash = 'convites';
+const href = 'https://wa.me/?text=' + encodeURIComponent(message + '\n\n' + url.href);
+---
+<a {href} target="_blank" rel="noopener noreferrer" data-action={'whatsapp_' + kind}
+  class:list={['inline-flex min-h-11 items-center gap-2 py-2 font-semibold underline underline-offset-4',kind === 'cafe' ? 'text-white' : 'text-teal-900']}>
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+    <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m9 10 6-4M9 14l6 4"/>
+  </svg>
+  {label}
+</a>

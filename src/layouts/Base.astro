@@ -13,6 +13,8 @@ interface BaseProps {
   noTracking?: boolean;
   structuredDataType?: 'homepage' | 'about' | 'page';
   ogImage?: string;
+  ogWidth?: number;
+  ogHeight?: number;
   ogType?: 'website' | 'article';
   ogImageAlt?: string;
   downloadHref?: string;
@@ -50,10 +52,14 @@ const ogPath = props.ogImage ?? (await getImage({
   src: grupo, width: 1200, height: 630, fit: 'cover', format: 'jpg', quality: 82,
 })).src;
 const ogImage = new URL(ogPath, canonicalBase).toString();
-const ogImageType = /\.png(\?|$)/.test(ogPath) ? 'image/png' : 'image/jpeg';
+const ogImageType = ogPath.endsWith('.webp') ? 'image/webp' : /\.png(\?|$)/.test(ogPath) ? 'image/png' : 'image/jpeg';
 const ogAlt = props.ogImageAlt ?? 'Primeiro encontro das Viajadoras na Casa Pomar, em Goiânia. Foto de Cristina Dourado.';
 
+import homeAssignment from '../scripts/home-assignment.js?raw';
+import homeRender from '../scripts/home-render.js?raw';
 import '../styles/global.css';
+
+const homeTest = isHomepage && !noTracking && Astro.slots.has('home-d') && process.env.HOME_AB !== 'off';
 ---
 <!DOCTYPE html>
 <html lang={lang}>
@@ -71,6 +77,13 @@ import '../styles/global.css';
     <meta name="theme-color" content="#C96949" />
     <meta name="color-scheme" content="light" />
 
+    {homeTest && (
+      <Fragment>
+        <style is:inline>html[data-home-pending] body { visibility: hidden }</style>
+        <script is:inline set:html={homeAssignment} />
+      </Fragment>
+    )}
+
     <!-- Preconnect to external domains for better performance -->
     {!noTracking && (
       <Fragment>
@@ -82,9 +95,9 @@ import '../styles/global.css';
     <Font cssVariable="--face-manrope" preload />
 
     <!-- Favicons -->
-    <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png" />
-    <link rel="icon" type="image/svg+xml" sizes="any" href="/logo.svg" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png?v=2" />
+    <link rel="icon" type="image/svg+xml" sizes="any" href="/logo.svg?v=2" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png?v=2" />
     <link rel="manifest" href="/manifest.json" />
 
     <link rel="canonical" href={canonicalUrl} />
@@ -100,8 +113,8 @@ import '../styles/global.css';
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:secure_url" content={ogImage} />
     <meta property="og:image:type" content={ogImageType} />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
+    <meta property="og:image:width" content={String(props.ogWidth ?? 1200)} />
+    <meta property="og:image:height" content={String(props.ogHeight ?? 630)} />
     <meta property="og:image:alt" content={ogAlt} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={pageTitle} />
@@ -115,13 +128,44 @@ import '../styles/global.css';
     <!-- PostHog em modo cookieless: sem cookies nem armazenamento local; visitantes únicos por hash no servidor -->
     <script is:inline>
       !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSurveysLoaded onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey canRenderSurveyAsync identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
-      if (['viajadoras.com', 'www.viajadoras.com'].includes(location.hostname)) {
+      if (!document.documentElement?.dataset.homePreview && ['viajadoras.com', 'www.viajadoras.com'].includes(location.hostname)) {
         posthog.init('phc_ySR9dHZgiEv7nQ9QHLyqGnmYpjSu9kezRWBu8b5QGhXs', {
           api_host: 'https://us.i.posthog.com',
           defaults: '2026-05-30',
-          person_profiles: 'identified_only',
+          person_profiles: 'never',
           cookieless_mode: 'always',
           capture_exceptions: true,
+          capture_pageview: true,
+          capture_pageleave: true,
+          disable_session_recording: true,
+          disable_capture_url_hashes: true,
+          mask_all_text: true,
+          mask_all_element_attributes: true,
+          mask_personal_data_properties: true,
+          custom_personal_data_properties: ['grupo', 'encontro', 'q', 't'],
+          // Não agrupar o mapa por campanha ou enviar buscas e códigos de convite.
+          // A atribuição continua nas propriedades utm_* do PostHog.
+          before_send(event) {
+            if (!event) return event;
+            const props = event.properties;
+            const assignment = document.documentElement?.dataset;
+            if (assignment?.homeTest) {
+              props.home_test = assignment.homeTest;
+              props.home_variant = assignment.homeVariant;
+            }
+            const clean = url => url.split(/[?#]/, 1)[0];
+            for (const key of ['$current_url', '$referrer', '$session_entry_url', '$session_entry_referrer']) {
+              if (typeof props[key] === 'string') props[key] = clean(props[key]);
+            }
+            if (props.$heatmap_data) {
+              const points = {};
+              for (const [url, values] of Object.entries(props.$heatmap_data)) {
+                (points[clean(url)] ??= []).push(...values);
+              }
+              props.$heatmap_data = points;
+            }
+            return event;
+          },
         });
       }
     </script>
@@ -145,7 +189,7 @@ import '../styles/global.css';
     <header class="site-header sticky top-0 z-50 border-b border-secondary-200 bg-secondary-50">
       <div class="container header-layout">
         <a href="/" class="flex min-w-0 items-center" aria-label="Viajadoras, página inicial">
-          <img src="/images/viajadoras.svg" alt="Viajadoras" width="183" height="52" class="h-auto w-full max-w-[176px] md:max-w-[196px]" />
+          <img src="/images/viajadoras.svg?v=2" alt="Viajadoras" width="183" height="52" class="h-auto w-full max-w-[176px] md:max-w-[196px]" />
         </a>
         <nav aria-label="Principal" class="header-links">
           {primaryLinks.map(([label, href]) => <a href={href} aria-current={current(href)}>{label}</a>)}
@@ -171,12 +215,13 @@ import '../styles/global.css';
       <div class="container relative z-10 mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex flex-wrap items-center justify-between gap-x-8 gap-y-3">
           <div>
-            <img src="/images/viajadoras.svg" alt="Viajadoras" width="176" height="50" class="h-auto w-44" />
+            <img src="/images/viajadoras.svg?v=2" alt="Viajadoras" width="176" height="50" class="h-auto w-44" />
             <a class="text-sm text-primary-800 underline-offset-4 hover:underline" href={`mailto:${contactEmail}`}>{contactEmail}</a>
           </div>
           <nav aria-label="Contato e informações" class="flex flex-wrap gap-x-5 text-sm font-semibold text-primary-800 [&_a]:py-1 [&_a:hover]:underline">
             <a href="/">Início</a>
             <a href="/blog/">Blog</a>
+            <a href="/blog/fazer-amigas/">Amigas na sua cidade</a>
             <a href="/#como-funciona">Como funciona</a>
             <a href="/sobre/">Sobre nós</a>
             <a href="/ajuda/">Central de ajuda</a>
@@ -188,11 +233,20 @@ import '../styles/global.css';
           <p class="max-w-sm">Projeto apoiado pelo programa {funding.program}: {funding.sponsors}.</p>
           <div class="flex flex-wrap items-center gap-x-3 gap-y-3 bg-secondary-100 sm:gap-x-6">
             <a href="/sobre/#apoio" class="rounded focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary-700">
-              <img src="/images/apoio/centelha-projeto-aprovado.webp" alt="Centelha MCTI — Projeto aprovado na 3ª edição" width="480" height="480" loading="lazy" class="h-auto w-24" />
+              <picture>
+                <source type="image/webp" srcset="/images/apoio/centelha-projeto-aprovado-rodape.webp" />
+                <img src="/images/apoio/centelha-projeto-aprovado.webp" alt="Centelha MCTI — Projeto aprovado na 3ª edição" width="480" height="480" loading="lazy" class="h-auto w-24" />
+              </picture>
             </a>
-            <img src="/images/apoio/fapeg.png" alt="FAPEG, Fundação de Amparo à Pesquisa do Estado de Goiás" width="331" height="121" loading="lazy" class="h-8 w-auto mix-blend-multiply sm:h-10" />
+            <picture>
+              <source type="image/webp" srcset="/images/apoio/fapeg-rodape.webp" />
+              <img src="/images/apoio/fapeg.png" alt="FAPEG, Fundação de Amparo à Pesquisa do Estado de Goiás" width="331" height="121" loading="lazy" class="h-8 w-auto mix-blend-multiply sm:h-10" />
+            </picture>
             <a href={funding.finepUrl} target="_blank" rel="noopener noreferrer" class="rounded focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary-700">
-              <img src="/images/apoio/finep.png" alt="Finep, Inovação e Pesquisa. Abre o portal da Finep" width="275" height="170" loading="lazy" class="h-11 w-auto sm:h-12" />
+              <picture>
+                <source type="image/webp" srcset="/images/apoio/finep-rodape.webp" />
+                <img src="/images/apoio/finep.png" alt="Finep, Inovação e Pesquisa. Abre o portal da Finep" width="275" height="170" loading="lazy" class="h-11 w-auto sm:h-12" />
+              </picture>
             </a>
           </div>
         </div>
@@ -206,8 +260,15 @@ import '../styles/global.css';
         </div>
       </div>
     </footer>
+    {homeTest && (
+      <Fragment>
+        <template id="home-d"><slot name="home-d" /></template>
+        <script is:inline set:html={homeRender} />
+      </Fragment>
+    )}
     <script>
-      import { deviceStoreUrl, recordStoreClick, storeClick } from '../scripts/product-links';
+      import { deviceStoreUrl } from '../scripts/product-links';
+      import { trackDownloads } from '../scripts/site-metrics';
 
       if (location.pathname === '/') {
         const updateHomeLink = () => {
@@ -223,15 +284,6 @@ import '../styles/global.css';
         window.addEventListener('hashchange', updateHomeLink);
       }
 
-      declare global {
-        interface Window {
-          posthog?: {
-            capture: (event: string, properties?: Record<string, string>) => void;
-          };
-        }
-      }
-
-      const entryPage = new URL(location.href);
       const storeUrl = deviceStoreUrl(navigator.userAgent, navigator.maxTouchPoints);
       if (storeUrl) {
         document.querySelectorAll<HTMLAnchorElement>('a[data-download]').forEach((link) => {
@@ -239,53 +291,7 @@ import '../styles/global.css';
         });
       }
 
-      const production = ['viajadoras.com', 'www.viajadoras.com'].includes(location.hostname);
-      const preview = ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname);
-      function capture(event: string, properties: Record<string, string>) {
-        if (production) window.posthog?.capture(event, properties);
-        else if (preview) console.info('[Medição local]', event, properties);
-      }
-
-      document.addEventListener('click', (event) => {
-        if (event.defaultPrevented || !(event.target instanceof Element)) return;
-        if (!document.body.hasAttribute('data-site-metrics') || (!production && !preview)) return;
-        const link = event.target.closest<HTMLAnchorElement>('a[href]');
-        if (!link) return;
-        const action = link.dataset.action;
-        const section = link.closest('section[id]')?.id;
-        if (action) {
-          capture('site_action', {
-            acao: action,
-            pagina: location.pathname,
-            local: link.closest('footer') ? 'rodape' : section || 'conteudo',
-          });
-        }
-        const click = storeClick(link.href, entryPage, document.referrer);
-        if (!click) return;
-        if (production) {
-          void recordStoreClick(click).then((falha) => {
-            if (falha) capture('store_click_error', { motivo: falha, loja: click.platform });
-          });
-        }
-        // Onde estava o botão: dobra inicial, meio ou fim da página (sem marcar cada CTA à mão).
-        const top = link.getBoundingClientRect().top + window.scrollY;
-        const posicao = link.closest('header')
-          ? 'cabecalho'
-          : link.closest('footer')
-            ? 'rodape'
-            : top < window.innerHeight
-              ? 'topo'
-              : top < document.documentElement.scrollHeight * 0.66
-                ? 'meio'
-                : 'fim';
-        // PostHog, sem cookies nem dados pessoais.
-        capture('store_click', {
-          store: click.platform === 'ios' ? 'app' : 'play',
-          origem: click.source,
-          posicao,
-          cta: link.closest<HTMLElement>('[data-cta]')?.dataset.cta ?? 'outro',
-        });
-      });
+      trackDownloads();
 
       // Global Scroll Reveal Observer (unified — handles .scroll-reveal + optional data-delay)
       function initScrollReveal() {

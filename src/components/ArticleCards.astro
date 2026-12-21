@@ -1,4 +1,5 @@
 ---
+import { coverSrcset, coverUrl } from '../data/covers';
 import type { MarkdownInstance } from 'astro';
 const {
   heading = 'h2',
@@ -54,10 +55,10 @@ const posts = [
 ---
 {compact ? (
   <div class="mt-4 grid gap-x-8 md:grid-cols-2">
-    {posts.map(({ frontmatter: f, url }) => (
+    {posts.map(async ({ frontmatter: f, url }) => (
       <article data-blog-card data-category={f.category} data-search={f.description} class="border-t border-secondary-300">
         <a href={`${normalized(url)}/`} class="group flex items-center gap-4 py-4">
-          <img src={f.image} alt="" width="1200" height="630" loading="lazy" class="h-20 w-24 shrink-0 rounded-xl object-cover sm:w-32" />
+          <img src={coverUrl(f.image)} srcset={await coverSrcset(f.image, true)} sizes="(min-width:640px) 128px, 96px" alt="" width="1200" height="630" loading="lazy" class="h-20 w-24 shrink-0 rounded-xl object-cover sm:w-32" />
           <div><p class="text-xs font-semibold text-primary-700">{f.category}</p><Heading class="mt-1 font-display text-lg leading-tight group-hover:underline">{f.title}</Heading></div>
         </a>
       </article>
@@ -65,16 +66,16 @@ const posts = [
   </div>
 ) : (
 <div class:list={["article-grid mt-8 grid gap-6 md:grid-cols-2", limit !== 2 && "lg:grid-cols-3"]}>
-  {posts.map(({ frontmatter, url }) => (
+  {posts.map(async ({ frontmatter, url }) => (
     <article class="flex flex-col overflow-hidden rounded-3xl border border-neutral-200 bg-white">
-      <img src={frontmatter.image} alt={frontmatter.imageAlt} width="1200" height="630" loading="lazy" class="h-auto w-full" />
+      <img src={coverUrl(frontmatter.image)} srcset={await coverSrcset(frontmatter.image)} sizes="auto, (min-width:1024px) 400px, (min-width:768px) 48vw, calc(100vw - 40px)" alt={frontmatter.imageAlt} width="1200" height="630" loading="lazy" class="h-auto w-full" />
       <div class="flex grow flex-col p-6">
         <p class="text-sm font-semibold text-primary-700">{frontmatter.category}</p>
         <Heading class="mt-4 font-display text-2xl font-semibold leading-snug">
           <a href={`${url?.replace(/\/$/, '')}/`} class="underline-offset-4 hover:underline">{frontmatter.title}</a>
         </Heading>
         <p class="mt-4 grow text-neutral-600">{frontmatter.description}</p>
-        {frontmatter.tool && <p class="mt-5 text-sm font-semibold text-lavender-700">{frontmatter.tool === 'split' ? 'Caderno de despesas ↗' : 'Convite para preencher ↗'}</p>}
+        {frontmatter.tool && <p class="mt-5 text-sm font-semibold text-lavender-700">{frontmatter.tool === 'packing' ? 'Checklist da mala ↗' : frontmatter.tool === 'split' ? 'Caderno de despesas ↗' : 'Convite para preencher ↗'}</p>}
         <p class="mt-6 text-sm text-neutral-600">Equipe Viajadoras</p>
       </div>
     </article>

@@ -1,0 +1,69 @@
+---
+import { Image } from 'astro:assets';
+import roda from '../assets/images/encontro/roda.jpg';
+import AppStoreBadges from '../components/AppStoreBadges.astro';
+import BlogTool from '../components/BlogTool.astro';
+import DownloadQR from '../components/DownloadQR.astro';
+import Base from './Base.astro';
+import BlogMetadata from '../components/BlogMetadata.astro';
+import InviteFriend from '../components/InviteFriend.astro';
+import { coverUrl } from '../data/covers';
+import '../styles/blog.css';
+
+const { title, description, date, imageAlt, image: cover } = Astro.props.frontmatter;
+const image = coverUrl(cover);
+const ideias = [
+  ['Café', 'Vou conhecer o café em frente à livraria sábado às 15h. Alguém topa? Tenho uma hora livre e cada uma paga o que pedir.', '/blog/como-fazer-amigas-depois-dos-30/', 'Fazer amigas depois dos 30'],
+  ['Caminhada', 'Cheguei há pouco na cidade. Quem anima dar uma volta de meia hora no parque domingo de manhã? Vou em ritmo de passeio.', '/blog/como-fazer-amigas-em-uma-cidade-nova/', 'Conhecer gente na cidade nova'],
+  ['Show', 'Vou de pista e queria companhia na fila. Alguém vai chegar às 17h pelo portão principal? Na volta já combinei de ir com minha irmã.', '/blog/companhia-para-shows-e-festivais/', 'Combinar a ida ao show'],
+];
+---
+<Base title={`${title} | Viajadoras`} {description} downloadHref="#baixar" ogImage={image} ogImageAlt={imageAlt} ogType="article">
+  <BlogMetadata slot="head" {title} {description} {image} {date} />
+  <section class="container grid items-center gap-8 py-9 lg:grid-cols-2 lg:py-16">
+    <div>
+      <p class="text-sm font-bold text-teal-800">Viajadoras · Android e iPhone</p>
+      <h1 class="mt-3 font-display text-4xl leading-tight text-primary-900 sm:text-5xl">{title}</h1>
+      <div class="mt-4 text-lg"><slot /></div>
+      <div id="baixar" data-cta="amigas_inicio" class="mt-5 scroll-mt-24">
+        <p>Grátis para mulheres a partir de 18 anos. A equipe confere sua selfie antes de liberar o acesso à comunidade.</p>
+        <AppStoreBadges class="mt-4" />
+        <a class="mt-3 inline-block py-2 font-semibold text-primary-800 underline underline-offset-4" href="#ferramenta" data-action="montar_convite_amigas">Montar um convite sem cadastro</a>
+      </div>
+    </div>
+    <figure>
+      <Image src={roda} alt="Mulheres em roda na calçada da Casa Pomar, em Goiânia." widths={[420,720,1120]} sizes="(min-width:1024px) 50vw, 100vw" class="w-full rounded-3xl" />
+      <figcaption class="mt-2 text-sm text-neutral-600">Nosso primeiro encontro foi na Casa Pomar, em Goiânia, em 5 de dezembro de 2026. Foto de Cristina Dourado.</figcaption>
+    </figure>
+  </section>
+  <section class="bg-secondary-100 py-10">
+    <div class="container">
+      <h2 class="font-display text-3xl text-primary-900">Como encontrar companhia para sair</h2>
+      <p class="mt-3 max-w-3xl">Depois da aprovação, procure <strong>Comunidades na região</strong> na tela inicial do app. Toque em <strong>Ver todas</strong> e veja o que estão combinando. Se a conversa estiver parada, sugira um programa que você já quer fazer. Aqui vão três exemplos para adaptar.</p>
+      <div class="mt-6 grid gap-4 md:grid-cols-3">
+        {ideias.map(([nome, texto, href, link]) => (
+          <div class="flex flex-col rounded-2xl bg-white p-6">
+            <h3 class="font-display text-2xl text-teal-900">{nome}</h3>
+            <blockquote class="my-3 grow">“{texto}”</blockquote>
+            <a {href} class="font-semibold text-primary-800 underline underline-offset-4">{link}</a>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+  <div class="mx-auto max-w-3xl px-5 py-10">
+    <BlogTool />
+    <section class="mt-10 space-y-4 [&_a]:text-primary-800 [&_a]:underline [&_a]:underline-offset-4">
+      <h2 class="font-display text-3xl text-primary-900">E se ninguém tiver marcado nada?</h2>
+      <p>Os encontros dependem de quem está na cidade e das datas. Se a lista estiver vazia, toque em <strong>Criar comunidade</strong>. Use a cidade e a atividade no nome, como “Caminhadas em Recife”. Copie o convite acima e cole na conversa quando quiser.</p>
+      <p>Se alguém topar, escolham um ponto de encontro em local público e combinem a volta. A selfie faz parte do cadastro. Ela não garante como será o encontro.</p>
+      <p>Quer repetir o encontro? Experimente um destes <a href="/blog/hobbies-para-fazer-amigas/">8 hobbies para fazer amigas</a>, de uma troca de livros a uma aula de forró.</p>
+      <p>Escolha um <a href="/blog/fazer-amigas/">convite na sua cidade</a> ou veja <a href="/blog/passeios-sozinha-capitais/">ideias em São Paulo, BH, Recife e Florianópolis</a>, <a href="/companhia-para-sair-goiania/">convites para sair em Goiânia</a> ou <a href="/companhia-para-viajar/">procure companhia para viajar</a>.</p>
+    </section>
+    <div class="mt-7" data-cta="amigas_final">
+      <a href="#baixar" data-download class="inline-block rounded-full bg-primary-800 px-6 py-3 font-bold text-white">Baixar o Viajadoras grátis</a>
+      <div class="mt-5"><DownloadQR /></div>
+      <div class="mt-4"><InviteFriend kind="guia" /></div>
+    </div>
+  </div>
+</Base>

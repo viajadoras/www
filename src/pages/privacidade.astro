@@ -2,7 +2,7 @@
 import { company, contactEmail } from '../data/site';
 import Base from '../layouts/Base.astro';
 
-const updatedAt = '4 de dezembro de 2026';
+const updatedAt = '21 de dezembro de 2026';
 const contactHref = `mailto:${contactEmail}`;
 ---
 <Base
@@ -41,7 +41,7 @@ const contactHref = `mailto:${contactEmail}`;
               </li>
               <li>
                 <strong>Contato:</strong>{' '}
-                <a href={contactHref} class="text-primary hover:underline">
+                <a href={contactHref} class="text-primary-700 underline underline-offset-2">
                   {contactEmail}
                 </a>
               </li>
@@ -139,6 +139,51 @@ const contactHref = `mailto:${contactEmail}`;
                 <li>contagem própria de cliques nos links das lojas, com a página de origem e a loja escolhida, sem vincular esse registro à conta do app ou ao conteúdo de um convite; esse clique não comprova instalação.</li>
               </ul>
             </div>
+
+            <div class="rounded-2xl border border-neutral-200 bg-white p-6">
+              <h3 class="text-xl font-semibold text-neutral-900">3.7 Uso e diagnóstico no app</h3>
+              <p class="mt-4">
+                A partir da versão 1.5.2, você pode escolher o que enviar em
+                <strong>Perfil → Configurações → Uso e diagnóstico</strong>.
+                As duas opções começam desligadas e você pode mudar cada uma a qualquer momento, por aparelho.
+              </p>
+              <ul class="mt-4 ml-6 list-disc space-y-2">
+                <li>Se você ativar <strong>Ajudar a melhorar o app</strong>, o PostHog recebe um identificador aleatório, as áreas visitadas, ações no app e a região dos toques na tela inicial. Usamos esses dados para entender a navegação e comparar versões de um recurso.</li>
+                <li>Se você ativar <strong>Compartilhar diagnósticos</strong>, o Firebase Crashlytics e o Firebase Performance recebem informações sobre falhas, versão do app, aparelho e tempos de carregamento para identificar erros e lentidão. Algumas mudanças só passam a valer quando você reinicia o app.</li>
+              </ul>
+              <p class="mt-4">
+                Essas medições não gravam a tela nem incluem fotos, conteúdo de mensagens ou localização precisa.
+                Mesmo com as duas opções desligadas, nossos servidores continuam registrando ações associadas à sua conta,
+                como abrir um perfil ou iniciar uma conversa, para acompanhar o funcionamento e o uso do serviço.
+              </p>
+            </div>
+
+            <div class="rounded-2xl border border-neutral-200 bg-white p-6">
+              <h3 class="text-xl font-semibold text-neutral-900">3.8 Conversas com a Vivi</h3>
+              <p class="mt-4">
+                A Vivi é a assistente de inteligência artificial do app e usa a tecnologia da OpenAI. Para ela responder, enviamos à OpenAI:
+              </p>
+              <ul class="mt-4 ml-6 list-disc space-y-2">
+                <li>o que você escreve para ela e o histórico daquela conversa;</li>
+                <li>seu primeiro nome, cidade e estado do perfil, interesses, estilo de viagem, o que você procura e viagens registradas;</li>
+                <li>o que ela consulta no app para te ajudar, como grupos, encontros, planos e dados que outras viajadoras já mostram no perfil;</li>
+                <li>pedidos de companhia que você escreve em grupos gerais, quando os Avisos da Vivi estão ligados, para ela te procurar com ideias.</li>
+              </ul>
+              <p class="mt-4">
+                Não enviamos nome civil, data de nascimento, e-mail, selfie, documentos nem localização precisa do seu cadastro.
+                Suas conversas privadas com outras viajadoras também não são enviadas.
+              </p>
+              <p class="mt-4">
+                A partir da versão 1.5.3, o app pede sua autorização antes do primeiro envio. Você pode retirá-la em
+                <strong>Perfil → Configurações → Vivi</strong>, e apagar uma conversa na própria tela da Vivi.
+                Em versões anteriores, você pode desligar os Avisos da Vivi em Configurações e não usar a conversa.
+              </p>
+              <p class="mt-4">
+                Segundo a OpenAI, os dados recebidos por esse serviço não são usados para treinar modelos, por padrão, e podem ficar guardados
+                por até 30 dias para identificar abuso, ou por mais tempo quando a lei exigir.
+                <a href="https://developers.openai.com/api/docs/guides/your-data" class="font-medium text-primary-700 underline underline-offset-2">Veja como a OpenAI trata esses dados.</a>
+              </p>
+            </div>
           </div>
         </section>
 
@@ -207,6 +252,7 @@ const contactHref = `mailto:${contactEmail}`;
           <h2 class="mb-4 text-2xl font-bold text-neutral-900">6. Com quem podemos compartilhar</h2>
           <ul class="space-y-2 ml-6 list-disc">
             <li>provedores de infraestrutura, armazenamento, autenticação e envio de notificações necessários para operar o serviço;</li>
+            <li>a OpenAI, para a Vivi responder, nas condições descritas na seção 3.8;</li>
             <li>ferramentas de medição e analytics usadas no site e em campanhas;</li>
             <li>quem receber o link de compartilhamento de localização que você criar, nas condições descritas na seção 5;</li>
             <li>autoridades públicas, quando houver obrigação legal, ordem judicial ou necessidade de defesa de direitos.</li>
@@ -279,34 +325,34 @@ const contactHref = `mailto:${contactEmail}`;
           </p>
           <div class="grid gap-4 sm:grid-cols-2">
             <div class="rounded-xl border border-neutral-200 bg-white p-4">
-              <h4 class="mb-1 font-semibold text-neutral-900">Acesso</h4>
+              <h3 class="mb-1 font-semibold text-neutral-900">Acesso</h3>
               <p class="text-sm">Confirmar se tratamos dados e receber informações sobre eles.</p>
             </div>
             <div class="rounded-xl border border-neutral-200 bg-white p-4">
-              <h4 class="mb-1 font-semibold text-neutral-900">Correção</h4>
+              <h3 class="mb-1 font-semibold text-neutral-900">Correção</h3>
               <p class="text-sm">Corrigir dados incompletos, inexatos ou desatualizados.</p>
             </div>
             <div class="rounded-xl border border-neutral-200 bg-white p-4">
-              <h4 class="mb-1 font-semibold text-neutral-900">Exclusão</h4>
+              <h3 class="mb-1 font-semibold text-neutral-900">Exclusão</h3>
               <p class="text-sm">Excluir a conta pelo app ou solicitar eliminação quando cabível. <a href="/ajuda/#excluir-conta" class="font-semibold text-primary-700 underline">Veja como pedir a exclusão.</a></p>
             </div>
             <div class="rounded-xl border border-neutral-200 bg-white p-4">
-              <h4 class="mb-1 font-semibold text-neutral-900">Portabilidade</h4>
+              <h3 class="mb-1 font-semibold text-neutral-900">Portabilidade</h3>
               <p class="text-sm">Pedir portabilidade, quando aplicável.</p>
             </div>
             <div class="rounded-xl border border-neutral-200 bg-white p-4">
-              <h4 class="mb-1 font-semibold text-neutral-900">Revogação</h4>
+              <h3 class="mb-1 font-semibold text-neutral-900">Revogação</h3>
               <p class="text-sm">Retirar consentimentos e permissões concedidos a qualquer tempo.</p>
             </div>
             <div class="rounded-xl border border-neutral-200 bg-white p-4">
-              <h4 class="mb-1 font-semibold text-neutral-900">Informação</h4>
+              <h3 class="mb-1 font-semibold text-neutral-900">Informação</h3>
               <p class="text-sm">Saber com quem compartilhamos dados e para quê.</p>
             </div>
           </div>
           <p class="mt-4">
             Para exercer direitos ou fazer perguntas sobre privacidade, escreva
             para{' '}
-            <a href={contactHref} class="text-primary font-medium hover:underline">
+            <a href={contactHref} class="font-medium text-primary-700 underline underline-offset-2">
               {contactEmail}
             </a>
             . Podemos pedir informações adicionais para confirmar sua identidade
@@ -337,7 +383,7 @@ const contactHref = `mailto:${contactEmail}`;
           <p>
             Para dúvidas ou solicitações relacionadas a esta política, escreva
             para{' '}
-            <a href={contactHref} class="text-primary font-medium hover:underline">
+            <a href={contactHref} class="font-medium text-primary-700 underline underline-offset-2">
               {contactEmail}
             </a>
             .

@@ -1,31 +1,44 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: 'Rolês em Goiânia para ir sozinha e conhecer gente'
-seoTitle: 'Rolês em Goiânia para ir sozinha e conhecer gente'
-description: 'Cinco lugares em Goiânia para caminhar, passear na feira e conhecer gente. Escolha pelo bairro, pelo gasto e pelo tipo de encontro.'
+title: '6 rolês em Goiânia para o fim de semana'
+seoTitle: '6 rolês em Goiânia de graça ou gastando pouco'
+description: 'Veja onde ir sábado e domingo em Goiânia. Compare horários das feiras, parques para caminhar e um lanche no Centro. Dá para ir sozinha ou chamar uma amiga.'
 category: Rolês na cidade
 date: '2026-10-09'
-updated: '2026-12-13'
+updated: '2026-12-17'
 image: '/images/blog/cenas/roles-em-goiania-para-fazer-amigas.jpg'
 imageAlt: 'Um grupo de amigas faz um piquenique sob as árvores de um parque em Goiânia.'
 cta:
   - 'Quem topa uma volta no Vaca Brava?'
   - 'Entre em uma comunidade no Viajadoras e sugira uma caminhada de meia hora. Combine o ponto de encontro pelo grupo.'
-summary:
-  - 'Amizade nasce da repetição: o mesmo rolê, com as mesmas pessoas, mais de uma vez.'
-  - 'Um convite bom diz o quê, onde, quando e quanto dura.'
-  - 'Comece com um grupo de 3 a 5 pessoas e um lugar público e movimentado.'
 ---
 
-## Cinco lugares para um primeiro rolê em Goiânia
+## Onde ir no sábado e no domingo
 
+**Sábado de manhã**, se quiser gastar pouco, escolha entre a volta no Vaca Brava e um lanche no Mercado Central. **Sábado à tarde**, a Feira da Lua começa às 15h. **Domingo**, dá para ver artesanato na Feira do Cerrado de manhã e passear na Feira do Sol à tarde.
+
+| Feira | Quando ir | Onde encontrar uma amiga |
+| --- | --- | --- |
+| Lua | Sábado, 15h às 22h | Praça Tamandaré, Setor Oeste |
+| Cerrado | Domingo, 9h às 13h | Parque da Criança, Jardim Goiás |
+| Sol | Domingo, 15h às 22h | Praça do Sol, Setor Oeste |
+
+Quer companhia? [Escolha um dos três convites de Goiânia e copie a mensagem para o grupo](/companhia-para-sair-goiania/#convites).
+
+Os horários são os da [Prefeitura de Goiânia](https://www.goiania.go.gov.br/agora/feiras-e-mercados-municipais-movimentam-turismo-cultura-e-economia-de-goiania-aos-fins-de-semana). Confira mudanças em feriados antes de sair. Dá para circular pelas feiras sem comprar nada. Reserve à parte o valor da ida e da volta.
+
+**Vai sem carro?** Veja [três trajetos a pé e de ônibus](/blog/como-se-locomover-em-goiania-sem-carro/). Para chamar alguém, use os [convites prontos para sair em Goiânia](/companhia-para-sair-goiania/#convites).
+
+## Qual dos seis lugares combina com seu dia?
+
+- **Feira do Cerrado, Jardim Goiás.** Se sua manhã está livre só até o almoço, combine de chegar às 10h. Cada uma escolhe uma peça de artesanato que daria de presente e conta para quem seria.
 - **Parque Vaca Brava, Setor Bueno.** A caminhada em volta do lago é gratuita. Combine uma volta curta com outra mulher e deixe o café como opção para quem quiser ficar.
 - **Parque Flamboyant, Jardim Goiás.** Leve uma canga e um lanche de casa para um piquenique sem ingresso. Compartilhar a sombra dá tempo de conversar. Mandem uma referência do ponto onde vão sentar, porque o parque tem várias entradas.
 - **Feira da Lua, Praça Tamandaré, Setor Oeste.** No sábado, dá para passear sem comprar nada. Para um encontro curto, escolham juntas uma barraca para lanchar e cada uma paga o que pedir.
 - **Feira do Sol, Praça do Sol, Setor Oeste.** No domingo, marque junto ao letreiro Eu Amo Goiânia antes de entrar na feira. Dar uma volta pelas bancas rende assunto mesmo quando vocês acabaram de se conhecer. O gasto depende do que comprar.
 - **Mercado Central, Setor Central.** Bom para quem prefere conversar à mesa. Combinem um lanche, olhem os preços no balcão e confirmem o horário de fechamento antes de marcar no fim da tarde.
 
-Os parques e feiras aparecem no [guia da Goiás Turismo](https://goiasturismo.go.gov.br/ebooks/material-promocional/ebooks/regiao_negocios_e_tradicoes.pdf). Veja [três trajetos sem carro](/blog/como-se-locomover-em-goiania-sem-carro/) para planejar a volta.
+Os parques e feiras aparecem no [guia da Goiás Turismo](https://goiasturismo.go.gov.br/ebooks/material-promocional/ebooks/regiao_negocios_e_tradicoes.pdf).
 
 Já escolheu o lugar? No [Viajadoras dá para combinar um rolê em Goiânia](/companhia-para-sair-goiania/) com data, ponto de encontro e duração. Se travou na mensagem, use o [modelo de convite](/blog/amigas-para-sair-goiania/).
 
@@ -65,7 +78,7 @@ Nenhum cuidado elimina todos os riscos, mas ajudam: avisar alguém de confiança
 
 ## Onde achar quem vá com você
 
-Se ninguém da sua lista está livre, o Viajadoras é um app gratuito só para mulheres, em que as participantes passam por selfie verificada pela equipe. Tem rolês com data e lugar em Goiânia. A verificação é uma etapa de entrada, não garantia de como cada encontro vai ser.
+Se ninguém da sua lista está livre, o Viajadoras é um app gratuito só para mulheres, em que as participantes passam por selfie verificada pela equipe. Você pode propor um encontro com data e lugar em Goiânia. A agenda depende de quem está por perto. A verificação é uma etapa de entrada, não garantia de como cada encontro vai ser.
 
 Veja como funciona em [companhia para sair em Goiânia](/companhia-para-sair-goiania/). Se o rolê virar viagem, [companhia para viajar](/companhia-para-viajar/) é o próximo passo, e a [Chapada dos Veadeiros](/blog/chapada-dos-veadeiros-sozinha-ou-em-grupo/) é um bom primeiro destino em grupo saindo de Goiânia.
 

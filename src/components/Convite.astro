@@ -1,0 +1,37 @@
+---
+interface Props { mensagem: string; origem: string }
+const {mensagem, origem} = Astro.props;
+---
+<div class="mt-4">
+  <p class="select-all border-l-2 border-primary-400 pl-4 leading-relaxed text-neutral-800">{mensagem}</p>
+  <button hidden data-copy-plan type="button" class="mt-4 min-h-11 cursor-pointer rounded-full bg-teal-900 px-5 py-2 font-semibold text-white hover:bg-teal-800">Copiar convite</button>
+  <span role="status" class="block text-sm text-teal-900"></span>
+  <div hidden data-depois>
+    <a href="#baixar" data-download data-cta={origem+'_apos_copia'} class="mt-2 inline-flex min-h-11 items-center font-semibold text-primary-800 underline underline-offset-4">Baixar o app e procurar companhia</a>
+  </div>
+</div>
+<script>
+  import { siteAction } from '../scripts/site-metrics';
+  for (const button of document.querySelectorAll<HTMLButtonElement>('[data-copy-plan]')) {
+    const text = button.parentElement?.querySelector('p');
+    const status = button.nextElementSibling;
+    const next = button.parentElement?.querySelector<HTMLElement>('[data-depois]');
+    if (!text || !status || !next) continue;
+    button.hidden = false;
+    button.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(text.innerText);
+        status.textContent = 'Convite copiado! Ajuste a data e cole no grupo do app.';
+      } catch {
+        const range = document.createRange();
+        range.selectNodeContents(text);
+        const selection = window.getSelection();
+        selection?.removeAllRanges();
+        selection?.addRange(range);
+        status.textContent = 'Selecione a opção Copiar no seu dispositivo.';
+      }
+      next.hidden = false;
+      siteAction('convite_preparado', 'convites');
+    });
+  }
+</script>

@@ -1,47 +1,51 @@
 ---
 import { appStoreUrl, playStoreUrl } from '../data/site';
 
-interface Props {
-  /** Tailwind classes for the container flex div */
-  class?: string;
-  /** Tailwind classes applied to each badge <img> */
-  imgClass?: string;
-}
-const {
-  class: className = 'flex flex-row gap-4 items-center',
-  imgClass = 'h-20 w-auto',
-} = Astro.props;
+interface Props { class?: string }
+const { class: className } = Astro.props;
 ---
-<div class={className}>
-  <a
-    href={playStoreUrl}
-    target="_blank"
-    rel="noopener noreferrer"
-    class="inline-block transition-transform duration-300 hover:scale-105 hover:-translate-y-1"
-  >
-    <img
-      src="/images/google-play-badge.svg"
-      alt="Disponível no Google Play"
-      width="239"
-      height="71"
-      class={imgClass}
-      loading="eager"
-    />
-  </a>
-
-  <a
-    href={appStoreUrl}
-    target="_blank"
-    rel="noopener noreferrer"
-    class="inline-block transition-transform duration-300 hover:scale-105 hover:-translate-y-1"
-  >
-    <img
-      src="/images/app-store-badge.svg"
-      alt="Baixar na App Store"
-      width="120"
-      height="40"
-      class={imgClass}
-      loading="eager"
-    />
-  </a>
+<div class:list={['store-badges', className]}>
+  <div class="store-row">
+    <a href={playStoreUrl} target="_blank" rel="noopener noreferrer">
+      <img src="/images/google-play-badge.svg" alt="Disponível no Google Play" width="239" height="71" />
+    </a>
+    <a href={appStoreUrl} target="_blank" rel="noopener noreferrer">
+      <img src="/images/app-store-badge.svg" alt="Baixar na App Store" width="120" height="40" />
+    </a>
+  </div>
 </div>
+
+<style>
+  .store-badges {
+    container: stores / inline-size;
+    width: min(100%, 340px);
+    max-width: 100%;
+  }
+  .store-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+  }
+  .store-row a {
+    display: grid;
+    place-items: center;
+    min-height: 48px;
+    border-radius: 9px;
+  }
+  .store-row a:focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 3px;
+  }
+  /* Os dois selos têm proporções diferentes. Reservar 3,372 + 2,992 alturas e o vão. */
+  .store-row img {
+    height: 44px;
+    height: min(51px, (100cqw - 12px) / 6.365);
+    width: auto;
+    max-width: none;
+  }
+  @container stores (width < 286px) {
+    .store-row { flex-direction: column; gap: 10px; }
+    .store-row img { height: min(48px, 29cqw); }
+  }
+</style>

@@ -1,0 +1,60 @@
+---
+import { coverSrcset } from '../data/covers';
+import Base from './Base.astro';
+import BlogMetadata from '../components/BlogMetadata.astro';
+import Convite from '../components/Convite.astro';
+import Companhia from '../components/Companhia.astro';
+import InviteFriend from '../components/InviteFriend.astro';
+import Cidades from '../components/Cidades.astro';
+interface Props {
+  frontmatter: {
+    nome:string; em:string; dica:string; title:string; description:string; image:string; date:string;
+    programas: {nome:string; lugar:string; como:string; convite:string; fonte:string; url:string}[];
+  }
+}
+const f=Astro.props.frontmatter;
+---
+<Base title={f.title+' | Viajadoras'} description={f.description} ogImage={f.image} ogImageAlt={f.title} ogType="article" downloadHref="#baixar">
+  <BlogMetadata slot="head" title={f.title} description={f.description} date={f.date} image={f.image}/>
+  <article class="container max-w-5xl space-y-8 py-7 sm:space-y-10 sm:py-10">
+    <header class="grid items-center gap-6 lg:grid-cols-[1fr_18rem]">
+      <div>
+      <a href="/blog/fazer-amigas/" class="font-semibold text-teal-800 underline underline-offset-4">← Convites por cidade</a>
+      <h1 class="mt-4 max-w-4xl text-balance font-display text-4xl leading-tight text-primary-900 sm:text-5xl">{f.title}</h1>
+      <div class="mt-4 max-w-3xl text-lg leading-relaxed text-neutral-800 [&_p+p]:mt-3"><slot /></div>
+      <nav class="mt-5 flex flex-wrap gap-2" aria-label="Escolha o passeio">
+        {f.programas.map((p,i)=><a class="inline-flex min-h-11 items-center rounded-full bg-teal-900 px-4 py-2 font-semibold text-white hover:bg-teal-800" href={'#ideia-'+(i+1)}>{p.lugar} ↓</a>)}
+      </nav>
+      </div>
+      <aside class="rounded-2xl bg-secondary-100 lg:overflow-hidden">
+        <img src={f.image} loading="lazy" srcset={await coverSrcset(f.image)} sizes="auto, 50vw" alt="" width="1200" height="630" class="hidden w-full lg:block" />
+        <div class="px-5 py-3">
+          <p class="font-semibold text-primary-900">Quer decidir com uma amiga?</p>
+          <InviteFriend kind="guia" escolhas={f.programas.map(p=>p.lugar)} />
+        </div>
+      </aside>
+    </header>
+    <div class="grid gap-5 md:grid-cols-2">
+      {f.programas.map((p,i)=>
+        <section id={'ideia-'+(i+1)} class="flex flex-col rounded-3xl border border-secondary-300 bg-secondary-50 p-5 sm:p-7">
+          <p class="text-sm font-semibold text-primary-700">{p.lugar}</p>
+          <h2 class="mt-1 font-display text-3xl leading-tight text-primary-900">{p.nome}</h2>
+          <p class="mt-4 leading-relaxed">{p.como}</p>
+          <a href={p.url} data-action="fonte_local" class="mb-4 mt-2 inline-block py-2 text-sm font-semibold text-teal-900 underline underline-offset-4">{p.fonte} ↗</a>
+          <div class="mt-auto border-t border-secondary-300 pt-4">
+            <h3 class="font-semibold text-primary-900">Convite para o grupo</h3>
+            <Convite mensagem={p.convite} origem="cidade" />
+          </div>
+        </section>
+      )}
+    </div>
+    <section>
+      <h2 class="font-display text-2xl text-primary-900">Antes de marcar</h2>
+      <p class="mt-2 max-w-3xl leading-relaxed">{Astro.props.frontmatter.dica}</p>
+      <p class="my-2 max-w-3xl leading-relaxed">São sugestões, sem encontro agendado. Confira horários e preços no site do lugar. Para o primeiro encontro, prefira um ponto público com movimento e avise alguém de confiança.</p>
+      <a class="inline-block py-2 font-semibold text-teal-900 underline" href="/blog/hobbies-para-fazer-amigas/#ferramenta">Prefiro montar um convite com outro programa</a>
+    </section>
+    <Companhia cidade={f.em} origem="guia_cidade" />
+    <section><h2 class="mb-4 font-display text-2xl text-primary-900">Em outra cidade?</h2><Cidades /></section>
+  </article>
+</Base>

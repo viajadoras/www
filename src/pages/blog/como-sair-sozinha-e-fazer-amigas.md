@@ -1,16 +1,24 @@
 ---
 layout: ../../layouts/BlogPost.astro
 title: 'Como sair sozinha e fazer amigas no primeiro rolê'
-description: 'Quer fazer amigas, mas dá vergonha de chegar sozinha? Veja onde encontrar um grupo na sua cidade, o que perguntar antes de ir e como combinar um segundo encontro.'
+description: 'Veja onde conhecer gente na sua cidade e como puxar assunto. Use exemplos de mensagens antes de sair, na chegada e no dia seguinte.'
 category: Rolês na cidade
 date: '2026-10-09'
-seoTitle: 'Como sair sozinha e puxar conversa para fazer amigas'
-updated: '2026-12-09'
+seoTitle: 'Como sair sozinha e fazer amigas no primeiro rolê'
+updated: '2026-12-16'
 image: '/images/blog/cenas/como-sair-sozinha-e-fazer-amigas.jpg'
 imageAlt: 'Duas mulheres conversam enquanto escolhem livros num sebo de bairro.'
 ---
 
 Na primeira vez num clube de leitura, procure quem organiza e diga que chegou sozinha. Para puxar assunto com quem sentou ao lado, vale começar pelo livro: “Foi você que escolheu essa edição? Gostou da tradução?” Se a conversa fluir, aproveite a despedida para combinar algo concreto: “Você vem no próximo? Podemos tomar um café antes”.
+
+## O que dizer antes, na hora e depois do rolê
+
+- **Antes de ir** · “Vou pela primeira vez e queria chegar junto com alguém. Quem vai estar na entrada às três?”
+- **No intervalo** · “Você já veio outras vezes? Queria saber quando vai ser o próximo encontro.”
+- **No dia seguinte** · “Gostei da nossa conversa sobre o livro. Topa um café antes da próxima reunião?”
+
+Se ainda está procurando uma turma, veja como usar o [aplicativo para fazer amigas na sua cidade](/blog/aplicativo-para-fazer-amigas/).
 
 ## Como chegar quando você ainda não conhece ninguém
 

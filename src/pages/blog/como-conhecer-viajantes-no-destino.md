@@ -5,7 +5,7 @@ seoTitle: 'Como conhecer outras viajadoras no destino'
 description: 'Vai viajar sozinha e quer companhia para um passeio? Veja como encontrar outras viajadoras no destino, combinar um primeiro encontro e manter seu roteiro independente.'
 category: Companhia para viajar
 date: '2026-11-16'
-updated: '2026-11-17'
+updated: '2026-12-16'
 image: '/images/blog/cenas/como-conhecer-viajantes-no-destino.jpg'
 imageAlt: 'Três viajadoras conversam durante um passeio pelo centro histórico de Salvador.'
 summary:
@@ -28,11 +28,11 @@ Se a intenção for dividir a viagem desde a saída, o guia de [como achar uma p
 
 ## Como usar o Viajadoras para começar a conversa
 
-O Viajadoras é um app gratuito de amizade e viagens só para mulheres, disponível para Android e iPhone. A equipe analisa a selfie de entrada. No app, você pode participar de grupos e apresentar um plano em aberto para procurar interessadas.
+O Viajadoras é um app gratuito de amizade e viagens só para mulheres, disponível para Android e iPhone. A equipe analisa a selfie de entrada. Na aba **Viagens**, registre o destino e o mês. Se já souber os dias, inclua as datas. Os grupos reúnem mulheres que chegam ao mesmo estado ou país naquele mês.
 
 Comece por uma comunidade ligada à cidade ou a um interesse em comum. Veja se há conversas recentes e apresente sua ideia. Ter o mesmo destino é um ponto de partida; datas, disponibilidade e vontade de fazer aquele passeio precisam ser confirmadas na conversa.
 
-Se a viagem ainda é uma ideia, trate-a como um plano em aberto. Registre uma viagem confirmada quando já tiver destino e datas definidos. O registro organiza o que você decidiu; não reserva passagem, hospedagem ou companhia.
+Se ainda não escolheu o mês, peça dicas em **Comunidades**. Quando tiver uma previsão, [veja como registrar a viagem e entrar em um grupo](/ajuda/#viagens). Cada participante cuida das próprias reservas.
 
 O app não garante que haverá outra viajadora disponível para o seu destino e período. Se ainda não houver um grupo ativo que combine com você, mantenha um roteiro que consiga fazer por conta própria. Veja mais sobre [companhia para viajar](/companhia-para-viajar/).
 

@@ -1,5 +1,5 @@
 ---
-import planos from '../assets/images/abertura/app-planos.webp';
+import planos from '../assets/images/abertura/viagens.png';
 import {
   appDescription,
   appStoreUrl,
@@ -34,9 +34,9 @@ const organizationSchema = {
   url: siteUrl,
   logo: {
     '@type': 'ImageObject',
-    url: `${origin}/images/logo-192.webp`,
+    url: `${origin}/images/logo-192.webp?v=2`,
     width: 192,
-    height: 259,
+    height: 192,
   },
   image,
   description: appDescription,
@@ -81,6 +81,9 @@ const mobileAppSchemas = [
     '@context': 'https://schema.org',
     '@type': 'MobileApplication',
     name: siteName,
+    inLanguage: 'pt-BR',
+    publisher: { '@id': organizationSchema['@id'] },
+    featureList: ['Amizade por interesses', 'Comunidades locais', 'Grupos de viagem por destino e mês'],
     operatingSystem: 'ANDROID',
     applicationCategory: 'TravelApplication',
     offers: {
@@ -89,14 +92,18 @@ const mobileAppSchemas = [
       priceCurrency: 'BRL',
     },
     description: appDescription,
-    image: `${origin}/logo.png`,
+    image: `${origin}/logo.png?v=2`,
     screenshot: new URL(planos.src, origin).href,
+    downloadUrl: playStoreUrl,
     url: playStoreUrl,
   },
   {
     '@context': 'https://schema.org',
     '@type': 'MobileApplication',
     name: siteName,
+    inLanguage: 'pt-BR',
+    publisher: { '@id': organizationSchema['@id'] },
+    featureList: ['Amizade por interesses', 'Comunidades locais', 'Grupos de viagem por destino e mês'],
     operatingSystem: 'IOS',
     applicationCategory: 'TravelApplication',
     offers: {
@@ -105,8 +112,9 @@ const mobileAppSchemas = [
       priceCurrency: 'BRL',
     },
     description: appDescription,
-    image: `${origin}/logo.png`,
+    image: `${origin}/logo.png?v=2`,
     screenshot: new URL(planos.src, origin).href,
+    downloadUrl: appStoreUrl,
     url: appStoreUrl,
   },
 ];

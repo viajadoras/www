@@ -4,7 +4,11 @@ title: 'Parceira de viagem: como achar uma amiga para viajar em 6 passos'
 description: 'Quer uma amiga para viajar e não sabe por onde começar? 6 passos para achar uma parceira de viagem com o seu ritmo: onde procurar, o que perguntar e como testar.'
 category: Companhia para viajar
 date: '2026-10-09'
-updated: '2026-11-16'
+updated: '2026-12-13'
+cta:
+  - 'Já sabe o destino e o mês?'
+  - 'No Viajadoras, procure o destino na aba Viagens e veja se há um grupo nas suas datas.'
+tool: invite
 seoTitle: 'Como achar uma parceira de viagem: 6 passos'
 image: '/images/blog/cenas/como-achar-companhia-para-viajar-mulher.jpg'
 imageAlt: 'Duas viajadoras com malas conversam em um banco de rodoviária brasileira.'
@@ -12,7 +16,11 @@ imageAlt: 'Duas viajadoras com malas conversam em um banco de rodoviária brasil
 
 Você tem a vontade, tem o destino na cabeça e falta uma coisa: com quem ir. Quem procura companhia para viajar costuma esbarrar em um ciclo conhecido. As amigas topam "um dia", mas não têm data. Quando alguém tem data, não tem dinheiro. Quando tem os dois, o destino é outro.
 
-A saída é parar de esperar o encaixe perfeito e montar uma proposta concreta. Estes seis passos ajudam.
+Experimente convidar alguém para **uma parte da viagem**. Você pode manter a sua hospedagem e combinar um passeio antes de decidir se quer dividir o resto do roteiro.
+
+> Vou a Salvador na segunda semana de janeiro e quero conhecer o Farol da Barra. Alguém anima ir de manhã e almoçar por ali? Cada uma paga o seu.
+
+Uma pergunta com data, programa e custo facilita uma resposta. Se nenhuma data encaixar, peça uma indicação de quem já fez o passeio. A conversa também pode começar por aí.
 
 ## 1. Defina o que você quer da viagem
 

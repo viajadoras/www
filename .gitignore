@@ -32,3 +32,6 @@ pnpm-debug.log*
 .claude/
 .bg-shell/
 .cairn/worktrees/
+
+# Cloudflare local
+.wrangler/

@@ -1,7 +1,9 @@
 ---
 import { Image } from 'astro:assets';
-import encontro from '../assets/images/abertura/app-evento.webp';
-import AppStoreBadges from '../components/AppStoreBadges.astro';
+import encontro from '../assets/images/encontro/roda.jpg';
+import InviteFriend from '../components/InviteFriend.astro';
+import Convite from '../components/Convite.astro';
+import Companhia from '../components/Companhia.astro';
 import Base from '../layouts/Base.astro';
 import GuideLinks from '../components/GuideLinks.astro';
 
@@ -9,23 +11,17 @@ const title = 'Companhia para sair em Goiânia: rolês só com mulheres';
 const description =
   'Quer companhia para sair em Goiânia? Veja como combinar um café, uma caminhada ou um passeio na feira com outras mulheres pelo app gratuito Viajadoras.';
 
+const plans = [
+  ['Setor Bueno', 'Vou caminhar no Parque Vaca Brava no sábado às 9h. Quem anima dar uma volta de meia hora comigo?'],
+  ['Setor Oeste', 'Quero passar na Feira da Lua no sábado às 18h. Quem topa escolher uma barraca e lanchar por lá?'],
+  ['Jardim Goiás', 'Domingo às 16h vou levar uma canga pro Parque Flamboyant. Quem quer fazer um piquenique até as 17h?'],
+];
 const sections = [
-  {
-    h: 'Três convites para fazer no grupo',
-    p: [
-      'Escolha um lugar que você já queria conhecer e diga quanto tempo pretende ficar. Aqui vão três mensagens para adaptar.',
-    ],
-    list: [
-      '<strong>Setor Bueno</strong> · “Vou dar uma volta no Parque Vaca Brava no sábado às 9h. Alguém anima caminhar comigo por meia hora?”',
-      '<strong>Setor Oeste</strong> · “Quero passar na Feira da Lua no sábado às 18h. Quem topa escolher uma barraca e lanchar por lá?”',
-      '<strong>Jardim Goiás</strong> · “Domingo às 16h vou levar uma canga pro Parque Flamboyant. Quem quer fazer um piquenique até as 17h?”',
-    ],
-  },
   {
     h: 'Como combinar o primeiro encontro',
     p: [
       'Quando alguém topar, escolham um ponto fácil de reconhecer, como a entrada do café. Confirmem o horário no dia e avisem no grupo se os planos mudarem.',
-      'Prefere outro programa? Veja <a href="/blog/roles-em-goiania-para-fazer-amigas/" class="text-primary-700 underline underline-offset-4">cinco lugares para sair em Goiânia</a> ou <a href="/blog/combinar-passeios-amigas-rotinas-diferentes/#ferramenta" class="text-primary-700 underline underline-offset-4">monte seu convite</a> com lugar, horário e duração.',
+      'Prefere outro programa? Veja <a href="/blog/roles-em-goiania-para-fazer-amigas/" class="text-primary-700 underline underline-offset-4">seis lugares para sair em Goiânia</a> ou <a href="/blog/combinar-passeios-amigas-rotinas-diferentes/#ferramenta" class="text-primary-700 underline underline-offset-4">monte seu convite</a> com lugar, horário e duração.',
     ],
   },
   {
@@ -104,21 +100,39 @@ const faqSchema = {
   />
   <section class="bg-neutral-50 pt-8 pb-16 lg:pt-12">
     <div class="container mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
-      <div class="grid items-center gap-8 md:grid-cols-[1fr_15rem]">
+      <div class="grid items-center gap-8 md:grid-cols-2">
         <div>
           <p class="text-sm font-semibold text-primary-700">Amizades e rolês só para mulheres</p>
           <h1 class="mt-3 text-balance font-display text-4xl font-semibold leading-tight text-primary-900 sm:text-5xl">Quer companhia para sair em Goiânia?</h1>
-          <p class="mt-4 text-lg leading-relaxed text-neutral-700">Entre em uma comunidade no Viajadoras e veja se tem algum encontro marcado. Quer ir à Feira da Lua ou tomar um café? Convide outras mulheres no grupo e conversem antes de ir.</p>
+          <p class="mt-4 text-lg leading-relaxed text-neutral-700">Uma caminhada no Vaca Brava ou um lanche na Feira da Lua? <a href="#convites" data-action="ver_convites_goiania" class="font-semibold text-primary-800 underline underline-offset-4">Escolha um dos três convites</a> e converse com outras mulheres no Viajadoras antes de marcar.</p>
           <a href="#baixar" data-download data-cta="goiania_inicio" class="mt-5 inline-flex rounded-full bg-primary-700 px-6 py-3 font-semibold text-white hover:bg-primary-800">Baixar o Viajadoras grátis</a>
           <p class="mt-3 text-sm text-neutral-700">A equipe verifica sua selfie antes de liberar o acesso à comunidade.</p>
         </div>
-        <figure class="mx-auto w-full max-w-52">
-          <Image src={encontro} alt="Tela de um encontro no app com data, local e opções para confirmar presença." width={256} class="w-full rounded-2xl shadow-sm" />
-          <figcaption class="mt-2 text-sm text-neutral-600">Exemplo de encontro no app.</figcaption>
+        <figure>
+          <Image src={encontro} alt="Participantes da roda de conversa na Casa Pomar, em Goiânia." width={920} widths={[420,640,920]} sizes="(min-width:768px) 460px, 100vw" loading="eager" class="w-full rounded-2xl shadow-sm" />
+          <figcaption class="mt-2 text-sm text-neutral-600">Primeiro encontro na Casa Pomar, em Goiânia · Foto de Cristina Dourado</figcaption>
         </figure>
       </div>
 
       <div class="mt-12 space-y-8">
+        <section aria-labelledby="convites">
+          <h2 id="convites" class="text-2xl font-bold text-neutral-900">Três convites para fazer no grupo</h2>
+          <p class="mt-2 text-neutral-700">São ideias de rolê. Copie uma mensagem, ajuste o dia e cole no grupo do app.</p>
+          <div class="mt-5 grid gap-4 md:grid-cols-3">
+            {plans.map(([area, message]) => (
+              <div class="flex flex-col items-start rounded-3xl bg-white p-6 ring-1 ring-neutral-200">
+                <h3 class="font-bold text-teal-900">{area}</h3>
+                <Convite mensagem={message} origem="goiania" />
+              </div>
+            ))}
+          </div>
+          <div class="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
+            <a href="#baixar" data-download data-cta="goiania_convite" class="inline-block py-3 font-semibold text-primary-800 underline underline-offset-4">Baixar o app para achar companhia</a>
+            <InviteFriend kind="goiania" />
+          </div>
+        </section>
+        <Companhia cidade="em Goiânia" origem="goiania_fim" />
+        <a href="/blog/fazer-amigas/" class="inline-block py-2 font-semibold text-teal-900 underline">Ver convites em outras cidades</a>
         {sections.map((s) => (
           <article class="rounded-[2rem] bg-white p-8 shadow-xs ring-1 ring-neutral-200">
             <h2 class="text-2xl font-bold text-neutral-900">{s.h}</h2>
@@ -148,14 +162,9 @@ const faqSchema = {
 
       <section class="mt-12">
         <h2 class="text-2xl font-bold text-neutral-900">Mais ideias de rolê no blog</h2>
-        <GuideLinks categories={['Rolês na cidade']} class="mt-6" />
+        <GuideLinks limit={5} categories={['Rolês na cidade']} class="mt-6" />
       </section>
 
-      <div id="baixar" data-cta="goiania_fim" class="mt-12 rounded-[2rem] border border-neutral-200 bg-white p-8">
-        <h2 class="text-2xl font-bold text-neutral-900">Baixe o Viajadoras e faça seu convite</h2>
-        <p class="mt-3 text-neutral-700">Grátis para Android e iPhone.</p>
-        <AppStoreBadges class="mt-6 flex flex-wrap gap-4" imgClass="h-auto w-36" />
-      </div>
     </div>
   </section>
 </Base>

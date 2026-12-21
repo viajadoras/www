@@ -447,3 +447,11 @@
   font-weight: 600;
   text-decoration: none;
 }
+
+@media (max-width: 979px) {
+  .story { padding-top: 1.25rem; }
+  .story-breadcrumb, .story-hero { margin-bottom: 1rem; }
+  .story-hero, .story-body { gap: 1rem; }
+  .story-toc { min-width: 0; padding: 0.85rem 1rem; }
+  .story-cover { max-height: 14rem; object-fit: cover; }
+}

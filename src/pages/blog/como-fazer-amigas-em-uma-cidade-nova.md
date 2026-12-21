@@ -4,18 +4,27 @@ title: 'Como fazer amigas em uma cidade nova: do interesse em comum ao convite'
 description: 'Chegou em uma cidade nova e quer sair com alguém? Roteiro com rolês recorrentes, perguntas para puxar conversa e um convite simples.'
 category: Rolês na cidade
 date: '2026-09-06'
-updated: '2026-12-13'
+updated: '2026-12-16'
 cta:
   - 'Acabou de se mudar?'
   - 'No Viajadoras, procure uma comunidade e faça um convite simples. “Sou nova na cidade e quero conhecer a feira no domingo. Quem topa ir comigo?”'
 seoTitle: 'Como fazer amigas em uma cidade nova'
 image: '/images/blog/cenas/como-fazer-amigas-em-uma-cidade-nova.jpg'
 imageAlt: 'Uma mulher recém-chegada conversa com outra participante em uma oficina de cerâmica.'
+contentFirst: true
 ---
 
 Chegar a uma cidade sem uma rede próxima pode deixar até um passeio simples difícil de combinar. Um ponto de partida é escolher uma atividade que você já gostaria de fazer e procurar outras mulheres interessadas nela.
 
 Este roteiro propõe passos pequenos. Não é um prazo para fazer amigas nem uma obrigação de estar sempre disponível. Ajuste o ritmo ao seu tempo, ao seu orçamento e à sua vontade.
+
+## Sou nova em São Paulo. Onde conhecer amigas para um café?
+
+Um ponto de partida é o [Centro Cultural São Paulo](https://centrocultural.sp.gov.br/visite/), perto do metrô Vergueiro. Confira a programação antes de ir. Se for a uma oficina, pergunte na saída quem tem tempo para um café. Se chover, os jardins podem fechar, então marque em um espaço coberto.
+
+Para combinar antes, abra **Comunidades** no [Viajadoras](/blog/aplicativo-para-fazer-amigas/) e procure um grupo da região. Você pode adaptar este exemplo.
+
+> Mudei pra São Paulo agora e estou querendo fazer amigas. Vou ao Centro Cultural no sábado à tarde. Quem anima ver uma exposição e depois tomar um café perto do metrô Vergueiro?
 
 ## Escolha uma atividade que caiba na sua rotina
 

@@ -31,9 +31,3 @@ for (const { slug, label, lines, art } of drawings) {
     .jpeg({ quality: 85, mozjpeg: true })
     .toFile(new URL(`${slug}.jpg`, output).pathname);
 }
-for (const width of [96, 192]) {
-  await sharp(new URL('public/logo.png', base).pathname)
-    .resize({ width })
-    .webp({ quality: 85 })
-    .toFile(new URL(`public/images/logo-${width}.webp`, base).pathname);
-}

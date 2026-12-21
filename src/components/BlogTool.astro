@@ -1,3 +1,9 @@
+---
+interface Props {
+  activities?: string[];
+}
+const { activities } = Astro.props;
+---
 <section id="ferramenta" class="blog-tool" aria-labelledby="tool-title" data-blog-tool="invite">
   <div class="tool-intro">
     <p class="tool-label">Experimente no seu plano</p>
@@ -6,7 +12,10 @@
   </div>
     <form data-tool-form novalidate>
       <div class="tool-fields">
-        <label>O que fazer?<input name="activity" value="tomar um café" maxlength="120" required /></label>
+        <label>O que fazer?
+          <input name="activity" list={activities ? 'atividades' : undefined} placeholder={activities ? 'Escolha ou digite um hobby' : undefined} value={activities ? '' : 'tomar um café'} maxlength="120" required />
+        </label>
+        {activities && <datalist id="atividades">{activities.map(activity => <option value={activity} />)}</datalist>}
         <label>Em qual lugar público?<input name="place" placeholder="um café na região central" maxlength="120" required /></label>
         <label>Quando?<input name="when" placeholder="no sábado, às 16h" maxlength="120" required /></label>
         <label>Por quanto tempo?<select name="duration"><option>30 minutos</option><option selected>1 hora</option><option>2 horas</option></select></label>
@@ -14,12 +23,16 @@
       <button class="tool-button" type="submit">Montar convite</button>
       <div class="tool-result" aria-live="polite" aria-atomic="true"><p data-tool-result>Preencha o lugar e o horário para preparar seu convite.</p></div>
       <button class="tool-copy" type="button" data-copy hidden>Copiar convite</button>
+      <div hidden data-convite-pronto>
+        <a href="#baixar" data-download data-cta="convite_pronto" class="inline-flex min-h-11 items-center font-bold text-primary-800 underline underline-offset-4">Encontrar um grupo no app gratuito</a>
+      </div>
       <p data-copy-status class="tool-hint" role="status"></p>
     </form>
   <p class="tool-hint">Você pode usar esta ferramenta sem cadastro. O que preencher aqui não é enviado nem salvo.</p>
-  <noscript><p>Ative o JavaScript para usar a ferramenta. O guia abaixo inclui um exemplo que você pode adaptar sem ela.</p></noscript>
+  <noscript><p>Ative o JavaScript para usar a ferramenta ou adapte um dos exemplos do guia.</p></noscript>
 </section>
 <script>
+  import { siteAction } from '../scripts/site-metrics';
   import { invitation } from '../scripts/blog-tools';
   document.querySelectorAll<HTMLElement>('[data-blog-tool]').forEach(tool => {
     const form = tool.querySelector<HTMLFormElement>('form');
@@ -27,9 +40,11 @@
     if (!form || !result) return;
     const copy = tool.querySelector<HTMLButtonElement>('[data-copy]');
     const status = tool.querySelector<HTMLElement>('[data-copy-status]');
+    const cta = tool.querySelector<HTMLElement>('[data-convite-pronto]');
     let textToCopy = '';
     form.addEventListener('input', () => {
       if (copy) copy.hidden = true;
+      if (cta) cta.hidden = true;
       if (status) status.textContent = '';
       textToCopy = '';
       result.textContent = 'Clique em Montar convite para atualizar o texto.';
@@ -42,11 +57,14 @@
         result.textContent = message ?? 'Preencha a atividade, o lugar e o horário para montar o convite.';
         textToCopy = message ?? '';
         if (copy) copy.hidden = !message;
+        if (cta) cta.hidden = !message;
+        if (message) siteAction('convite_montado', 'ferramenta');
     });
     copy?.addEventListener('click', async () => {
       if (!textToCopy) return;
       try {
         await navigator.clipboard.writeText(textToCopy);
+        siteAction('convite_copiado', 'ferramenta');
         if (status) status.textContent = 'Convite copiado. Revise os detalhes antes de enviar.';
       } catch {
         if (status) status.textContent = 'Selecione e copie o texto do convite acima.';

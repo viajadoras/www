@@ -1,12 +1,13 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: 'Mala e documentos para viajar: checklist para mulheres'
-description: 'Checklist de mala e documentos para viajar: o que levar, o que guardar separado, como organizar a bagagem de mão e o que deixar com uma pessoa de confiança.'
+title: 'Checklist de mala de viagem feminina para 3, 5 ou 7 dias'
+description: 'Escolha a duração da viagem e marque o que já separou. A lista ajusta as quantidades de roupa e inclui documentos, higiene e bagagem de mão.'
 category: Viajar sozinha
 date: '2026-10-09'
-updated: '2026-10-09'
-seoTitle: 'Mala e documentos para viajar: checklist'
+updated: '2026-12-16'
+seoTitle: 'Checklist de mala de viagem feminina para 3, 5 ou 7 dias'
 image: '/images/blog/cenas/mala-e-documentos-viagem-mulher-checklist.jpg'
+tool: packing
 imageAlt: 'Uma viajadora organiza uma mala aberta e coloca uma carteira de documentos no bolso de mão.'
 ---
 

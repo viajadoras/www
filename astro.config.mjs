@@ -24,6 +24,7 @@ const postDates = Object.fromEntries(
 
 export default defineConfig({
   site: SITE,
+  devToolbar: { enabled: false },
   integrations: [
     sitemap({
       filter: (page) =>
@@ -35,17 +36,17 @@ export default defineConfig({
         const path = new URL(item.url).pathname;
         if (postDates[path]) {
           item.lastmod = new Date(`${postDates[path]}T00:00:00-03:00`);
-        } else if (['/', '/parcerias/', '/sobre/'].includes(path)) {
+        } else if (['/', '/blog/'].includes(path)) {
+          item.lastmod = new Date('2026-12-17T00:00:00-03:00');
+        } else if (['/ajuda/', '/grupo-para-viajar/', '/companhia-para-viajar/', '/viagens-para-mulheres/'].includes(path)) {
+          item.lastmod = new Date('2026-12-16T00:00:00-03:00');
+        } else if (['/parcerias/', '/sobre/'].includes(path)) {
           item.lastmod = new Date('2026-12-14T00:00:00-03:00');
-        } else if (['/blog/', '/companhia-para-sair-goiania/'].includes(path)) {
-          item.lastmod = new Date('2026-12-13T00:00:00-03:00');
-        } else if (path === '/companhia-para-viajar/') {
-          item.lastmod = new Date('2026-12-09T00:00:00-03:00');
+        } else if (path === '/companhia-para-sair-goiania/') {
+          item.lastmod = new Date('2026-12-17T00:00:00-03:00');
         } else if (
           [
-            '/viagens-para-mulheres/',
             '/viajar-sozinha-mulher/',
-            '/grupo-para-viajar/',
             '/viagem-em-grupo-mulheres-seguranca/',
           ].includes(path)
         ) {

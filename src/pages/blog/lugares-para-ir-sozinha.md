@@ -1,17 +1,13 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: 'Programas para fazer sozinha quando dá vontade de sair'
-seoTitle: 'Programas para fazer sozinha perto de casa'
-description: 'Cinema para ficar na sua, oficina para conversar ou uma feira para dar uma volta curta. Compare programas para fazer sozinha por tempo, gasto e companhia.'
+title: '11 lugares para ir sozinha, do cinema à trilha guiada'
+seoTitle: '11 lugares para ir sozinha e o que fazer em cada um'
+description: 'Compare 11 programas para fazer sozinha por tempo, gasto e vontade de conversar. Veja opções gratuitas, passeios curtos e ideias para o fim de semana.'
 category: Rolês na cidade
 date: '2026-10-19'
-updated: '2026-12-09'
+updated: '2026-12-16'
 image: '/images/blog/cenas/lugares-para-ir-sozinha.jpg'
 imageAlt: 'Uma mulher de cabelos brancos aprecia quadros em uma galeria de arte brasileira.'
-summary:
-  - 'Comece por programa com hora de começar e de acabar: cinema, museu, aula avulsa, parque.'
-  - 'Escolha lugar com movimento e deixe a volta combinada antes de sair.'
-  - 'Sozinha por escolha ou com companhia combinada, os dois formatos valem.'
 ---
 
 Quer sair hoje? Escolha pelo que está com vontade de fazer:
@@ -21,6 +17,8 @@ Quer sair hoje? Escolha pelo que está com vontade de fazer:
 - **Conversar com alguém.** Confira se a biblioteca recebe visitantes no clube de leitura. Pergunte qual é o livro e se dá para participar só ouvindo no primeiro encontro.
 
 Para encontrar algo perto, consulte a programação da biblioteca, do cinema de rua ou do centro cultural da sua cidade. Confira se precisa reservar e como você vai voltar. Se o difícil é entrar num lugar em que ninguém te conhece, veja [como chegar a um grupo pela primeira vez](/blog/como-sair-sozinha-e-fazer-amigas/).
+
+Só tem uma tarde livre? Veja um [passeio em São Paulo, BH, Recife ou Florianópolis](/blog/passeios-sozinha-capitais/). Se preferir chamar alguém, [monte um convite para sair na sua cidade](/blog/aplicativo-para-fazer-amigas/#ferramenta).
 
 ## Como escolher o primeiro programa
 

@@ -1,0 +1,892 @@
+---
+import { Image } from 'astro:assets';
+import viagens from '../assets/images/abertura/viagens.png';
+import roda from '../assets/images/encontro/roda.jpg';
+import rio from '../assets/images/rio-janeiro.webp';
+import { locais } from '../data/locais';
+import { company, contactEmail, funding, instagramUrl } from '../data/site';
+import AppStoreBadges from './AppStoreBadges.astro';
+import DownloadQR from './DownloadQR.astro';
+import InviteFriend from './InviteFriend.astro';
+
+const menu = [
+  ['Viajar', '#como-funciona'],
+  ['Sair por perto', '#roles'],
+  ['Blog', '/blog/'],
+  ['Ajuda', '/ajuda/'],
+];
+
+const guias = [
+  ['Como combinar as datas', '/companhia-para-viajar/', 'guia_datas'],
+  ['Fazer amigas depois dos 30', '/blog/como-fazer-amigas-depois-dos-30/', 'guia_amigas'],
+  ['Como combinar a ida ao show', '/blog/companhia-para-shows-e-festivais/', 'guia_show'],
+  ['Passeios no Rio de Janeiro', '/blog/rio-de-janeiro-sozinha-mulher/'],
+  ['Como encontrar companhia em Salvador', '/blog/salvador-sozinha/', 'guia_salvador'],
+  ['Lugares para sair sozinha na sua cidade', '/blog/lugares-para-ir-sozinha/'],
+  ['Primeira viagem sozinha', '/blog/primeira-viagem-sozinha-mulher/'],
+  ['Todos os guias de viagem e rolês', '/blog/'],
+  ['8 hobbies para fazer amigas', '/blog/hobbies-para-fazer-amigas/', 'guia_hobbies'],
+  ['App Viajadoras', '/blog/aplicativo-para-fazer-amigas/'],
+  ['Como fazer amigas no primeiro rolê', '/blog/como-sair-sozinha-e-fazer-amigas/'],
+];
+---
+<div class="home-d" id="topo">
+  <header>
+    <a href="#topo" class="logo" aria-label="Viajadoras, página inicial">
+      <img src="/images/viajadoras.svg?v=2" alt="Viajadoras" width="183" height="52" />
+    </a>
+    <details>
+      <summary>Menu
+        <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M2 7h18M2 15h18"/>
+        </svg>
+      </summary>
+      <nav aria-label="Principal">
+        {menu.map(([label, href]) => <a {href}>{label}</a>)}
+      </nav>
+    </details>
+    <nav class="wide-nav" aria-label="Principal">
+      {menu.map(([label, href]) => <a {href}>{label}</a>)}
+      <a href="#baixar" class="cta" data-cta="cabecalho" data-download>Baixar grátis</a>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <section class="opening" id="para-quem">
+      <div class="intro">
+        <h1 id="abertura">Amigas pra sair.<br />E pra <span>viajar.<svg viewBox="0 0 140 12" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M1 8Q57 -5 138 4Q147 7 130 10Q70 6 6 12Z" fill="#ffce38"/>
+        </svg></span></h1>
+        <p>Combine um café ou planeje uma viagem. Um app só para mulheres a partir dos 18 anos.</p>
+        <a class="cta" href="#baixar" data-download data-cta="home_abertura">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/>
+          </svg>
+          Baixar o app grátis
+        </a>
+        <div class="scan" data-cta="home_abertura">
+          <img src="/images/baixar-qr.svg" alt="QR Code para baixar o Viajadoras" width="135" height="135" loading="lazy" />
+          <div>
+            <strong>Baixe grátis no celular</strong>
+            <span>Aponte a câmera para o QR Code.</span>
+            <AppStoreBadges class="stores" />
+          </div>
+        </div>
+        <p class="check" id="confianca">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 2 3 5v6q0 7 9 11 9-4 9-11V5Z"/><path d="m8 12 3 3 5-6"/>
+          </svg>
+          A equipe analisa sua selfie antes de liberar o acesso.
+        </p>
+      </div>
+      <figure>
+        <div class="diptych">
+          <Image src={roda} alt="Mulheres tomando café na calçada em Goiânia" width={840} widths={[280, 420, 560, 840]} sizes="(min-width: 1200px) 490px, (min-width: 768px) 42vw, (min-width: 600px) 402px, 67vw" loading="eager" fetchpriority="high" />
+          <Image src={rio} alt="Vista do Rio de Janeiro" width={640} widths={[240, 384, 640]} sizes="(min-width: 1200px) 310px, (min-width: 768px) 26vw, (min-width: 600px) 288px, 48vw" loading="eager" />
+          <svg class="trail" viewBox="0 0 180 110" fill="none" aria-hidden="true">
+            <path d="M3 99C76 123 121 35 76 38C33 41 93 128 176 4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="6 8"/>
+          </svg>
+          <svg class="plane" viewBox="0 0 80 77" aria-hidden="true">
+            <path fill="#ffce38" stroke="#fff" stroke-linejoin="round" stroke-width="6" d="M7 30 71 7 54 66 37 51 23 65 22 42Z"/>
+            <path d="M22 42 71 7 37 51 23 65Z" fill="#f39519"/>
+            <path d="M23 65 30 45 71 7 37 51Z" fill="#1732aa"/>
+          </svg>
+        </div>
+        <figcaption id="titulo-encontro">Encontro em Goiânia · Foto de Cristina Dourado</figcaption>
+      </figure>
+    </section>
+
+    <div class="uses">
+      <section id="roles" class="use">
+        <h2>Sem viagem marcada?</h2>
+        <p>Entre numa comunidade nacional ou crie uma na sua cidade. Que tal propor um passeio na feira?</p>
+        <a href="/blog/como-sair-sozinha-e-fazer-amigas/" data-action="primeiro_convite">Como fazer o primeiro convite</a>
+      </section>
+      <section id="como-funciona" class="use">
+        <h2>Já tem um destino?</h2>
+        <p>Na aba Viagens, registre o destino e o mês. Os grupos reúnem quem vai ao mesmo estado ou país naquele mês. Confirmem a cidade e os dias na conversa.</p>
+        <a href="/companhia-para-viajar/" data-action="guia_datas">Como combinar as datas</a>
+      </section>
+      <figure class="screen">
+        <div class="phone">
+          <Image src={viagens} alt="Exemplo da aba Viagens do Viajadoras" width={560} widths={[280, 420, 560]} sizes="(min-width: 600px) 365px, 61vw" loading="lazy" />
+        </div>
+        <figcaption>Tela de exemplo do app</figcaption>
+      </figure>
+    </div>
+
+    <section id="faq" class="links">
+      <h2>Na dúvida?</h2>
+      <div>
+        <details>
+          <summary>E se não tiver grupo perto?</summary>
+          <p>Procure mulheres com interesses em comum, como leitura ou caminhada. Os encontros dependem de quem está por perto e da data.</p>
+        </details>
+        <details>
+          <summary>Como funciona a verificação?</summary>
+          <p>O cadastro pede um município brasileiro de residência e uma selfie. A equipe analisa a foto. Essa análise não garante como a pessoa vai agir.</p>
+          <a href="/ajuda/#entrada" data-action="verificacao">Ver orientações da equipe</a>
+        </details>
+        <details>
+          <summary>Como combinar um encontro?</summary>
+          <p>Escolha um lugar público e movimentado e avise alguém de confiança. Você pode bloquear contatos e denunciar comportamentos no app.</p>
+          <a href="/ajuda/">Central de ajuda</a>
+        </details>
+        <details>
+          <summary>Posso viajar sozinha?</summary>
+          <p>Sim. Você pode pedir dicas ou combinar só um passeio no destino e seguir o resto da viagem por conta própria.</p>
+        </details>
+      </div>
+    </section>
+    <section id="baixar" data-cta="home_fim">
+      <h2>Baixe grátis</h2>
+      <AppStoreBadges class="stores" />
+      <DownloadQR />
+    </section>
+  </main>
+
+  <footer id="rodape">
+    <div class="links">
+      <details id="cidades">
+        <summary>Ideias em oito cidades</summary>
+        <nav aria-label="Convites por cidade">
+          {locais.map(({ nome, url, slug }) => (
+            <a href={url} data-action={'cidade_' + slug}>{nome}</a>
+          ))}
+        </nav>
+      </details>
+      <details>
+        <summary>Guias e dicas</summary>
+        <nav aria-label="Guias e dicas">
+          {guias.map(([titulo, href, acao]) => (
+            <a {href} data-action={acao}>{titulo}</a>
+          ))}
+        </nav>
+      </details>
+      <details>
+        <summary>Sobre o Viajadoras</summary>
+        <nav aria-label="Sobre o Viajadoras">
+          <a href="#topo">Início</a>
+          <a href="/blog/">Blog</a>
+          <a href="/blog/fazer-amigas/" data-action="guias_cidades">Amigas na sua cidade</a>
+          <a href="#como-funciona">Viajar</a>
+          <a href="/sobre/">Sobre nós</a>
+          <a href="/ajuda/">Central de ajuda</a>
+          <a href="/parcerias/" data-action="parcerias">Parcerias</a>
+          <a href={instagramUrl} target="_blank" rel="noopener noreferrer">Instagram</a>
+          <InviteFriend kind="cafe" />
+        </nav>
+      </details>
+    </div>
+    <a href={`mailto:${contactEmail}`}>{contactEmail}</a>
+    <nav class="leg" aria-label="Privacidade e conta">
+      <a href="/privacidade/">Privacidade</a>
+      <a href="/termos/">Termos de uso</a>
+      <a href="/ajuda/#excluir-conta">Excluir minha conta</a>
+    </nav>
+    <small>Projeto apoiado pelo programa {funding.program}. {funding.sponsors}.</small>
+    <div class="fund">
+      <a href="/sobre/#apoio">
+        <picture>
+          <source type="image/webp" srcset="/images/apoio/centelha-projeto-aprovado-rodape.webp" />
+          <img src="/images/apoio/centelha-projeto-aprovado.webp" alt="Centelha MCTI — Projeto aprovado na 3ª edição" width="480" height="480" loading="lazy" class="h-auto w-24" />
+        </picture>
+      </a>
+      <picture>
+        <source type="image/webp" srcset="/images/apoio/fapeg-rodape.webp" />
+        <img src="/images/apoio/fapeg.png" alt="FAPEG, Fundação de Amparo à Pesquisa do Estado de Goiás" width="331" height="121" loading="lazy" class="h-8 w-auto mix-blend-multiply sm:h-10" />
+      </picture>
+      <a href={funding.finepUrl} target="_blank" rel="noopener noreferrer">
+        <picture>
+          <source type="image/webp" srcset="/images/apoio/finep-rodape.webp" />
+          <img src="/images/apoio/finep.png" alt="Finep, Inovação e Pesquisa. Abre o portal da Finep" width="275" height="170" loading="lazy" class="h-11 w-auto sm:h-12" />
+        </picture>
+      </a>
+    </div>
+    <small>© {new Date().getFullYear()} {company.legalName}<br />CNPJ {company.cnpj} · {company.addressLocality} – {company.addressRegion}</small>
+  </footer>
+</div>
+
+<style is:global>
+  @font-face {
+    font-family: HomeDSans;
+    src: url("/fonts/home-d/dm-sans.woff2") format("woff2");
+    font-weight: 400 900;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: HomeDSerif;
+    src: url("/fonts/home-d/dm-serif-display.woff2") format("woff2");
+    font-weight: 400;
+    font-display: swap;
+  }
+  .home-d :is(a, summary):focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 2px;
+  }
+  .home-d :is(.wide-nav, .scan, .trail) {
+    display: none;
+  }
+  .home-d .logo img {
+    width: 100%;
+    height: auto;
+  }
+  .home-d .stores a {
+    min-width: 0;
+  }
+  .home-d .links a {
+    overflow-wrap: anywhere;
+  }
+  .home-d {
+    container: home-d / inline-size;
+    max-width: 600px;
+    margin-inline: auto;
+    --gutter: 6cqw;
+    --navy: #0c2462;
+    --blue: #193bd0;
+    --paper: #fffcf1;
+    --sun: #ffce38;
+    --sky: #e4efff;
+    color: var(--navy);
+    background: var(--paper);
+    font:
+      450 16px/1.43 HomeDSans,
+      sans-serif;
+    letter-spacing: -0.018em;
+  }
+  .home-d header,
+  .home-d a,
+  .home-d summary {
+    display: flex;
+    align-items: center;
+  }
+  .home-d a,
+  .home-d summary {
+    min-height: 44px;
+    font-weight: 650;
+    cursor: pointer;
+  }
+  .home-d header {
+    min-height: 62px;
+    justify-content: space-between;
+    padding: 0 var(--gutter);
+  }
+  .home-d .logo {
+    width: min(47cqw, 159px);
+  }
+  .home-d header summary {
+    gap: 8px;
+    justify-content: flex-end;
+    font-size: 15px;
+  }
+  .home-d header details {
+    position: relative;
+  }
+  .home-d header details nav {
+    background: #fff;
+    position: absolute;
+    top: 47px;
+    right: -6px;
+    width: 188px;
+    padding: 8px 18px;
+    z-index: 5;
+    border-radius: 12px;
+    box-shadow: 0 8px 28px #05153c29;
+  }
+  .home-d summary {
+    list-style: none;
+    justify-content: space-between;
+  }
+  .home-d summary::-webkit-details-marker {
+    display: none;
+  }
+  .home-d h1,
+  .home-d h2 {
+    font:
+      400 clamp(28px, 8cqw, 35px)/1.08 HomeDSerif,
+      serif;
+    letter-spacing: -0.037em;
+    color: var(--navy);
+  }
+  .home-d h1 {
+    font-size: clamp(34px, 11.7cqw, 54px);
+    line-height: 0.99;
+    text-align: center;
+  }
+  .home-d h1 span {
+    position: relative;
+    display: inline-block;
+    color: var(--blue);
+  }
+  .home-d h1 svg {
+    position: absolute;
+    bottom: -10%;
+    left: -5%;
+    width: 110%;
+    height: 15%;
+    z-index: -1;
+  }
+  .home-d .opening {
+    overflow-x: clip;
+    padding: 4.5cqw var(--gutter) 0;
+    isolation: isolate;
+    text-align: center;
+  }
+  .home-d .opening p {
+    margin: 16px auto 0;
+    max-width: 352px;
+    font-size: clamp(16px, 4.5cqw, 18px);
+    line-height: 1.36;
+    text-wrap: balance;
+  }
+  .home-d .diptych {
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin: 5cqw calc(-1 * var(--gutter)) 0;
+    height: 46cqw;
+    isolation: isolate;
+  }
+  .home-d .diptych img {
+    position: absolute;
+    object-fit: cover;
+    width: 60%;
+    height: 97%;
+    border: 1.5cqw solid white;
+    box-shadow: 0 1px 5px #0c24622b;
+  }
+  .home-d .diptych img:first-child {
+    left: -1%;
+    top: 2%;
+    width: 67%;
+    transform: rotate(-3deg);
+    z-index: 1;
+  }
+  .home-d .diptych img:nth-child(2) {
+    right: -5%;
+    bottom: 4%;
+    width: 48%;
+    height: 87%;
+    transform: rotate(5deg);
+  }
+  .home-d .plane {
+    position: absolute;
+    top: -2cqw;
+    left: 57%;
+    width: 17cqw;
+    transform: rotate(9deg);
+    z-index: 2;
+  }
+  .home-d figcaption {
+    font-size: 12px;
+    line-height: 1.4;
+    margin: 4.2cqw 0 0;
+    color: #455171;
+    text-wrap: balance;
+  }
+  .home-d .cta {
+    justify-content: center;
+    gap: 10px;
+    background: var(--blue);
+    font-size: 18px;
+    font-weight: 700;
+    color: #fff;
+    border-radius: 100px;
+    margin: 16px auto 0;
+    width: min(100%, 340px);
+    min-height: 54px;
+  }
+  .home-d .opening .check {
+    margin: 12px auto 0;
+    font-size: 14px;
+    max-width: 29ch;
+    line-height: 1.4;
+    text-wrap: balance;
+  }
+  .home-d .check svg {
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    vertical-align: -4px;
+    margin-right: 2px;
+  }
+  .home-d #roles,
+  .home-d #como-funciona {
+    padding: 7.5cqw var(--gutter);
+  }
+  .home-d #roles {
+    margin-top: 28px;
+    background: var(--sky);
+  }
+  .home-d .use p {
+    margin: 10px 0 4px;
+    text-wrap: pretty;
+  }
+  .home-d .use a {
+    color: var(--blue);
+    gap: 8px;
+    line-height: 1.25;
+  }
+  .home-d .use a:after {
+    content: "→";
+    font-size: 21px;
+  }
+  .home-d #como-funciona {
+    padding-bottom: 0;
+  }
+  .home-d .screen {
+    padding-inline: var(--gutter);
+  }
+  .home-d .phone {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    overflow: hidden;
+    isolation: isolate;
+    position: relative;
+    height: 58cqw;
+    margin-top: 16px;
+  }
+  .home-d .phone:before {
+    position: absolute;
+    content: "";
+    background: var(--sun);
+    height: 86cqw;
+    width: 86cqw;
+    top: 12cqw;
+    border-radius: 50%;
+    z-index: -1;
+  }
+  .home-d .phone img {
+    width: 69%;
+    border: 5px solid #111a30;
+    border-radius: 26px;
+  }
+  .home-d .screen figcaption {
+    margin: 9px 0 22px;
+    text-align: center;
+  }
+  .home-d #faq {
+    padding: 28px var(--gutter) 20px;
+    background: var(--sky);
+  }
+  .home-d #faq h2 {
+    margin-bottom: 10px;
+  }
+  .home-d .links details {
+    border-bottom: 1px solid #b6c2dc;
+  }
+  .home-d .links details:last-child {
+    border: none;
+  }
+  .home-d .links summary {
+    font-size: 16px;
+    min-height: 55px;
+    line-height: 1.25;
+    padding: 10px 0;
+    gap: 8px;
+  }
+  .home-d .links summary:after {
+    flex: 0 0 1.25rem;
+    text-align: center;
+    content: "+";
+    font-size: 25px;
+    font-weight: 450;
+  }
+  .home-d .links details[open] summary:after {
+    content: "−";
+  }
+  .home-d .links details p {
+    margin: 0 0 14px;
+  }
+  .home-d .links details a {
+    color: var(--blue);
+  }
+  .home-d #baixar {
+    text-align: center;
+    background: var(--blue);
+    padding: 30px var(--gutter);
+  }
+  .home-d #baixar figure {
+    display: none;
+  }
+  .home-d #baixar h2 {
+    color: white;
+  }
+  .home-d .stores {
+    margin: 18px auto 0;
+  }
+  .home-d footer {
+    padding: 20px var(--gutter) 28px;
+    background: #fff;
+  }
+  .home-d footer .links {
+    margin-bottom: 14px;
+  }
+  .home-d footer .leg {
+    display: flex;
+    justify-content: space-between;
+    gap: 0 8px;
+    font-size: clamp(13px, 3.7cqw, 15px);
+  }
+  @container (width < 352px) {
+    .home-d footer .leg {
+      flex-direction: column;
+      align-items: flex-start;
+      font-size: 15px;
+    }
+  }
+  .home-d footer small {
+    font-size: 12px;
+    line-height: 1.45;
+    display: block;
+    margin-top: 14px;
+    color: #455171;
+  }
+  .home-d .fund {
+    display: grid;
+    grid-template-columns: 1fr 1.45fr 1.15fr;
+    align-items: center;
+    gap: 5cqw;
+    max-width: 370px;
+    margin: 16px auto 20px;
+  }
+  .home-d .fund img {
+    width: 100%;
+    height: auto;
+  }
+  .home-d footer small:last-child {
+    padding-top: 16px;
+    border-top: 1px solid #dbe2ef;
+  }
+  .home-d footer [data-action="whatsapp_cafe"] {
+    gap: 8px;
+  }
+  @media (max-height: 560px) {
+    .home-d .diptych {
+      height: 29cqw;
+    }
+    .home-d header {
+      min-height: 50px;
+    }
+    .home-d .opening {
+      padding-top: 8px;
+    }
+    .home-d .cta {
+      margin-top: 10px;
+      min-height: 47px;
+    }
+    .home-d .opening .check {
+      margin-top: 9px;
+    }
+  }
+  /* O experimento mobile mantém a composição original inclusive em paisagem. */
+  @media (min-width: 768px) {
+    html:not([data-home-test]) .home-d {
+      max-width: none;
+      --gutter: max(5vw, (100vw - 1200px) / 2);
+      font-size: clamp(16px, 1.35vw, 18px);
+    }
+  }
+  @container home-d (min-width: 768px) {
+    .home-d header {
+      min-height: clamp(76px, 7.2vw, 100px);
+    }
+    .home-d .logo {
+      width: clamp(150px, 14vw, 188px);
+    }
+    .home-d header details,
+    .home-d .intro > .cta {
+      display: none;
+    }
+    .home-d .wide-nav {
+      display: flex;
+      align-items: center;
+      gap: clamp(20px, 3vw, 44px);
+      font-size: 16px;
+    }
+    .home-d .wide-nav .cta {
+      margin: 0;
+      min-height: 46px;
+      padding: 0 25px;
+      width: auto;
+      font-size: inherit;
+    }
+    .home-d .cta:hover {
+      background: var(--navy);
+    }
+    .home-d a:not(.cta, :has(img)):hover {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+    .home-d summary:hover {
+      color: var(--blue);
+    }
+    .home-d h2 {
+      font-size: clamp(30px, 3vw, 42px);
+      text-wrap: balance;
+    }
+    .home-d .opening {
+      display: grid;
+      grid-template-columns: 45% 52%;
+      gap: 3%;
+      align-items: center;
+      padding-block: clamp(36px, 4vw, 64px) clamp(54px, 6vw, 90px);
+      text-align: left;
+    }
+    .home-d h1 {
+      text-align: left;
+      font-size: clamp(42px, 5.55vw, 76px);
+    }
+    .home-d .opening p {
+      font-size: clamp(18px, 1.6vw, 22px);
+      margin: 24px 0 0;
+      max-width: 39ch;
+      text-wrap: pretty;
+    }
+    .home-d .scan {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      margin-top: 32px;
+    }
+    .home-d .scan > img {
+      width: 135px;
+      border-radius: 12px;
+      box-shadow: 0 0 0 1px #0c246222;
+    }
+    .home-d .scan strong,
+    .home-d .scan span {
+      display: block;
+    }
+    .home-d .scan strong {
+      font-size: 21px;
+    }
+    .home-d .scan span {
+      font-size: 15px;
+    }
+    .home-d .scan .stores {
+      width: clamp(288px, 22vw, 320px);
+      margin: 12px 0 0;
+    }
+    .home-d .opening .check {
+      margin: 20px 0 0;
+      max-width: none;
+      color: #455171;
+    }
+    .home-d .diptych {
+      margin: 0;
+      height: auto;
+      aspect-ratio: 1.35;
+    }
+    .home-d .diptych img {
+      border-width: clamp(7px, 0.8vw, 12px);
+      box-shadow: 0 4px 9px #0c246219, 0 14px 30px #0c246212;
+    }
+    .home-d .diptych img:first-child {
+      left: 1%;
+      top: 4%;
+      width: 79%;
+      height: 77%;
+      transform: rotate(-5deg);
+      z-index: 0;
+    }
+    .home-d .diptych img:nth-child(2) {
+      right: 1%;
+      bottom: 0;
+      width: 48%;
+      height: 45%;
+      transform: rotate(8deg);
+    }
+    .home-d .plane {
+      width: 17%;
+      left: 80%;
+      top: 0;
+      transform: rotate(-5deg);
+    }
+    .home-d .trail {
+      display: block;
+      position: absolute;
+      width: 28%;
+      right: 10%;
+      top: 20%;
+      color: var(--blue);
+      z-index: -1;
+    }
+    .home-d .opening figcaption {
+      text-align: center;
+      margin: -8% 52% 0 0;
+    }
+    .home-d .uses {
+      display: grid;
+      grid-template-columns: 1fr 30% 1fr;
+      gap: 4%;
+      align-items: center;
+      padding: 0 var(--gutter);
+      background: var(--sky);
+    }
+    .home-d #roles,
+    .home-d #como-funciona {
+      margin: 0;
+      padding: min(5.6vw, 76px) 0 48px;
+      align-self: start;
+    }
+    .home-d .use h2 {
+      font-size: clamp(28px, 2.55vw, 34px);
+    }
+    .home-d .use:target h2 {
+      text-decoration: underline var(--sun) 0.12em;
+      text-underline-offset: 0.12em;
+    }
+    .home-d .use p {
+      margin: 16px 0 8px;
+    }
+    .home-d .screen {
+      grid-area: 1 / 2;
+      align-self: end;
+      padding: 0;
+      position: relative;
+    }
+    .home-d .phone {
+      margin: 48px 0 0;
+      height: min(28vw, 360px);
+    }
+    .home-d .phone:before {
+      inset: 20% 0 auto;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1;
+    }
+    .home-d .phone img {
+      width: 76%;
+    }
+    .home-d .screen figcaption {
+      position: absolute;
+      inset: auto 0 0;
+      margin: 0;
+      padding: 5px;
+      background: var(--sky);
+    }
+    .home-d #faq {
+      display: grid;
+      grid-template-columns: 35% 1fr;
+      padding-block: clamp(56px, 6vw, 88px);
+      background: var(--paper);
+    }
+    .home-d #faq h2 {
+      margin: 8px 0;
+    }
+    .home-d #faq summary {
+      font-size: clamp(18px, 1.6vw, 21px);
+      min-height: 66px;
+    }
+    .home-d #faq details p {
+      max-width: 64ch;
+    }
+    .home-d #baixar {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5vw;
+      padding-block: 44px;
+    }
+    .home-d #baixar .stores {
+      margin: 0;
+      color: white;
+    }
+    .home-d footer {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      padding-block: 32px;
+    }
+    .home-d footer .links {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      align-items: start;
+      gap: 5%;
+    }
+    .home-d footer .links details {
+      border-bottom: 1px solid #b6c2dc;
+    }
+    .home-d footer .links summary {
+      font-size: 18px;
+    }
+    .home-d footer .leg {
+      gap: 26px;
+    }
+    .home-d footer small {
+      margin: 0;
+      font-size: 14px;
+      max-width: 52ch;
+    }
+    .home-d .fund {
+      gap: 28px;
+      width: 300px;
+      margin-right: 0;
+    }
+    .home-d footer small:last-child {
+      grid-column: 1 / -1;
+      max-width: none;
+      text-align: center;
+    }
+  }
+  @container home-d (min-width: 1024px) {
+    .home-d #baixar figure {
+      display: flex;
+    }
+    .home-d #baixar figcaption {
+      margin: 0;
+      color: white;
+      font-size: 16px;
+      text-align: left;
+    }
+  }
+  @container home-d (768px <= width < 1100px) {
+    .home-d .scan {
+      gap: 14px;
+      margin-top: 24px;
+    }
+    .home-d .scan .stores {
+      display: none;
+    }
+    .home-d .scan > img {
+      width: 112px;
+    }
+    .home-d .scan strong {
+      font-size: 17px;
+    }
+    .home-d .scan span {
+      text-wrap: balance;
+    }
+    .home-d .uses {
+      grid-template-columns: 1fr 38%;
+      gap: 22px 5%;
+      padding-block: 44px;
+    }
+    .home-d #roles,
+    .home-d #como-funciona {
+      padding: 0;
+    }
+    .home-d .use p {
+      margin: 10px 0 2px;
+    }
+    .home-d .screen {
+      grid-row: 1 / 3;
+      align-self: center;
+    }
+    .home-d .phone {
+      height: min(52vw, 435px);
+      margin: 0;
+    }
+    .home-d .phone img {
+      border-radius: 22px;
+      width: 84%;
+    }
+    .home-d footer .links summary {
+      font-size: 16px;
+      min-height: 64px;
+    }
+  }
+</style>

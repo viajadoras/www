@@ -1,44 +1,36 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: 'Mulheres que deixam de viajar sozinhas por segurança'
-seoTitle: 'Mulheres que deixam de viajar sozinhas'
-description: 'Pesquisa do Ministério do Turismo com a Unesco: 62% das mulheres já deixaram de viajar sozinhas por segurança. O que mostra e o que fazer.'
+title: 'Por que 62,1% das entrevistadas já desistiram de viajar sozinhas'
+seoTitle: 'Pesquisa do MTur sobre mulheres que viajam sozinhas'
+description: 'A pesquisa do Ministério do Turismo e da Unesco ouviu 2.712 brasileiras. Veja quantas já desistiram de viajar por segurança e consulte o guia original.'
 category: Viajar sozinha
 date: '2026-10-09'
-updated: '2026-10-09'
+updated: '2026-12-16'
 image: '/images/blog/cenas/pesquisa-mulheres-deixam-de-viajar-sozinhas-seguranca.jpg'
 imageAlt: 'Uma mulher observa a plataforma de embarque de um terminal brasileiro com uma mochila no ombro.'
 summary:
-  - '62% das 2.712 entrevistadas já deixaram de viajar sozinhas por segurança.'
+  - '62,1% das 2.712 entrevistadas já deixaram de viajar sozinhas por segurança.'
   - 'A pesquisa é do Ministério do Turismo com a Unesco, de 2025.'
   - 'Dá para viajar com mais preparo e com companhia, sem prometer risco zero.'
 ---
 
-Se você já desistiu de uma viagem porque não se sentiu segura, você não está exagerando. Em 2026, o Ministério do Turismo divulgou uma pesquisa feita com a Unesco que mostra o tamanho disso no Brasil. Neste texto, eu conto o que ela diz, o que não dá para concluir e o que fazer na prática.
-
-## De onde vêm os números
-
-A pesquisa "Mulheres que Viajam Sozinhas" é a base do **Guia para Mulheres que Viajam Sozinhas**, publicado pelo Ministério do Turismo em parceria com a Unesco. A página do guia fica no portal do ministério ([gov.br/turismo, Guia para Mulheres](https://www.gov.br/turismo/pt-br/guia-para-mulheres/)).
-
-Uma observação de transparência: o portal gov.br não abriu o PDF completo para mim, então os números abaixo vêm da cobertura da Agência Brasil, agência pública de notícias, que reproduz os dados divulgados pelo ministério. Se for citar em trabalho ou reportagem, confira no PDF do guia.
-
 ## O que a pesquisa mostra
 
-Segundo a [Agência Brasil, de 5 de março de 2026](https://agenciabrasil.ebc.com.br/geral/noticia/2026-03/inseguranca-e-barreira-para-62-das-mulheres-viajarem-sozinhas), a pesquisa foi concluída em agosto de 2025 e ouviu 2.712 mulheres. Entre os resultados:
+Em agosto de 2025, 2.712 brasileiras participaram da pesquisa do Ministério do Turismo em parceria com a Unesco. O [Guia para Mulheres que Viajam Sozinhas, em PDF](https://www.gov.br/turismo/pt-br/mulheres-viajam-sozinhas_digital_04-sem-logo.pdf/@@display-file/file) traz os dados da pesquisa nas páginas 7, 10, 24 e 26 do arquivo.
 
-- **62%** das entrevistadas afirmaram já ter deixado de viajar sozinhas por questões de segurança.
-- **61%** disseram já ter vivido alguma situação que as fez se sentir inseguras.
-- Entre as mulheres que se identificam como pretas, pardas ou indígenas, o percentual que já deixou de viajar por segurança sobe para **65,35%**.
+| Pergunta | Grupo considerado | Percentual |
+| --- | --- | --- |
+| Já deixou de viajar sozinha por segurança? | Todas as entrevistadas | 62,1% |
+| Já deixou de viajar sozinha por segurança? | Entrevistadas pretas, pardas ou indígenas | 65,35% |
+| Já se sentiu insegura ao viajar sozinha? | Mulheres que viajam sozinhas | 60,6% |
 
-A reportagem também traz o que as mulheres disseram que as faria se sentir mais seguras: mais policiamento e câmeras de segurança (29,3%), melhorias em transportes e hospedagens (21%), informações específicas para mulheres (17%) e mais funcionárias no turismo (16%).
+O primeiro e o terceiro resultados respondem a perguntas diferentes. Uma mulher pode desistir de viajar antes de sair de casa. A última pergunta trata da experiência de quem chegou a fazer uma viagem sozinha.
 
-Uma matéria posterior da Agência Brasil, sobre o lançamento do guia, descreve a pesquisa como nacional, realizada entre agosto e setembro de 2025, com mulheres de todas as regiões do país. Ela cita que cerca de 41,8% das brasileiras já fizeram viagens solo, e o ministro do Turismo falou em 60% como número arredondado ([Agência Brasil, maio de 2026](https://agenciabrasil.ebc.com.br/economia/noticia/2026-05/guia-reune-orientacoes-para-mulheres-que-viajam-sozinhas)). Os números diferem um pouco de uma matéria para outra, por isso eu uso aqui os da reportagem de março e arredondo quando falo de proporções.
+## O que dá para concluir
 
-## O que dá para concluir, e o que não dá
+Esses percentuais descrevem as experiências das participantes. Eles não medem a frequência de crimes nem permitem comparar a segurança de dois destinos.
 
-Dá para dizer que, entre as mulheres entrevistadas, deixar de viajar por segurança é comum. Não dá para dizer que a viagem sozinha é perigosa em si, nem tirar conclusões sobre um destino específico. A reportagem não detalha método de amostragem nem margem de erro, então eu trato os números como um retrato do que as entrevistadas relataram, não como estatística de crimes.
-
-Outro ponto: o guia reforça que a segurança das mulheres não deve recair só sobre quem viaja. Hotéis, bares, restaurantes e transporte também têm papel, e esse é um dos eixos do material, segundo a Agência Brasil.
+Outro ponto: o guia reforça que a segurança das mulheres não deve recair só sobre quem viaja. Hotéis, bares, restaurantes e transporte também têm papel, e esse é um dos eixos do material, como explica a [Agência Brasil](https://agenciabrasil.ebc.com.br/economia/noticia/2026-05/guia-reune-orientacoes-para-mulheres-que-viajam-sozinhas).
 
 ## O que o guia do ministério cobre
 
@@ -53,7 +45,7 @@ Isso não quer dizer que você vai desistir para sempre. Muita gente começa por
 Do lado de quem viaja, algumas decisões reduzem o aperto, sem prometer risco zero:
 
 1. **Escolha o destino pelo seu nível de conforto.** A primeira viagem pode ser curta e perto de casa. O roteiro de [fim de semana sozinha pelo Brasil](/blog/roteiro-de-fim-de-semana-sozinha-brasil/) ajuda.
-2. **Pesquise hospedagem e deslocamento.** Os itens de melhoria que as entrevistadas mais citaram foram transporte e hospedagem, então vale olhar avaliações, localização e como você chega à noite.
+2. **Pesquise hospedagem e deslocamento.** Vale olhar avaliações, localização e como você chega à noite.
 3. **Tenha uma rede de apoio.** Uma pessoa de confiança com seu roteiro e seus horários. O texto sobre [como pedir ajuda viajando sozinha](/blog/como-pedir-ajuda-viajando-sozinha/) detalha o passo a passo.
 4. **Considere viajar em grupo.** Dividir a viagem reduz o peso da decisão. Veja como [montar um grupo de viagem para mulheres](/blog/grupo-de-viagem-para-mulheres-como-montar/).
 5. **Combine regras antes.** Horário de voltar, lugares onde não vai, como se encontram se alguém se perder.

@@ -1,9 +1,11 @@
 ---
-import { Image } from 'astro:assets';
+import { Picture } from 'astro:assets';
 import viagem from '../assets/images/rio-janeiro.webp';
+import Cidades from '../components/Cidades.astro';
 import CTASection from '../components/CTASection.astro';
 import FAQ from '../components/FAQ.astro';
 import Hero from '../components/hero-section.astro';
+import HomeD from '../components/HomeD.astro';
 import HowItWorks from '../components/how-it-works.astro';
 import Roles from '../components/Roles.astro';
 import Trust from '../components/Trust.astro';
@@ -14,17 +16,26 @@ const title = 'Viajadoras | Companhia para viajar e rolês só com mulheres';
 ---
 
 <Base {title} description={appDescription} lang="pt-BR">
+  <HomeD slot="home-d" />
   <Hero />
 
+  <section class="container grid items-center gap-5 py-8 lg:grid-cols-[.85fr_1.15fr]" id="cidades">
+    <div>
+      <h2 class="font-display text-3xl leading-tight text-primary-900">Onde você quer fazer amigas?</h2>
+      <p class="mt-2 text-neutral-700">Escolha um passeio e copie o convite para o grupo.</p>
+      <a href="/blog/fazer-amigas/" data-action="guias_cidades" class="mt-2 inline-block py-2 font-semibold text-teal-900 underline underline-offset-4">Como fazer amigas na sua cidade</a>
+    </div>
+    <Cidades />
+  </section>
   <Roles />
   <HowItWorks />
   <Trust />
   <section class="container grid items-center gap-5 py-9 sm:grid-cols-[12rem_1fr] lg:py-12" aria-labelledby="guia-rio">
-    <Image src={viagem} alt="" widths={[240,480]} sizes="(min-width:640px) 192px, 100vw" class="h-32 w-full rounded-2xl object-cover" />
+    <Picture src={viagem} alt="" widths={[192,384,720]} formats={["avif"]} fallbackFormat="webp" quality={52} sizes="(min-width:640px) 192px, calc(100vw - 32px)" class="h-32 w-full rounded-2xl object-cover" />
     <div>
       <p class="text-sm font-semibold text-primary-700">Guia de viagem</p>
       <h2 id="guia-rio" class="mt-1 font-display text-2xl text-primary-900"><a href="/blog/rio-de-janeiro-sozinha-mulher/" class="hover:underline">Vai ao Rio sozinha? Veja como planejar os passeios.</a></h2>
-      <p class="mt-2 text-neutral-700">Ainda escolhendo o que fazer? Veja <a href="/blog/lugares-para-ir-sozinha/" class="text-primary-800 underline underline-offset-4">lugares para sair sozinha na sua cidade</a> ou prepare sua <a href="/blog/primeira-viagem-sozinha-mulher/" class="text-primary-800 underline underline-offset-4">primeira viagem sozinha</a>.</p>
+      <p class="mt-2 text-neutral-700">Vai para a Bahia? Veja <a href="/blog/salvador-sozinha/" data-action="guia_salvador" class="text-primary-800 underline underline-offset-4">como encontrar companhia em Salvador</a>. Descubra também <a href="/blog/lugares-para-ir-sozinha/" class="text-primary-800 underline underline-offset-4">lugares para sair sozinha na sua cidade</a>. Se está começando a viajar, prepare sua <a href="/blog/primeira-viagem-sozinha-mulher/" class="text-primary-800 underline underline-offset-4">primeira viagem sozinha</a>.</p>
       <a href="/blog/" class="mt-2 inline-block py-1 text-primary-800 underline underline-offset-4">Todos os guias de viagem e rolês</a>
     </div>
   </section>

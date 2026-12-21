@@ -1,6 +1,6 @@
 ---
 import { Image } from 'astro:assets';
-import planos from '../assets/images/abertura/app-planos.webp';
+import planos from '../assets/images/abertura/viagens.png';
 import Base from '../layouts/Base.astro';
 import GuideLinks from '../components/GuideLinks.astro';
 import AppStoreBadges from '../components/AppStoreBadges.astro';
@@ -15,28 +15,34 @@ const description =
     <div class="container mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
       <div class="grid items-center gap-8 md:grid-cols-[1fr_15rem]">
       <div>
-        <p class="text-sm font-semibold uppercase tracking-[0.2em] text-primary">
+        <p class="text-sm font-semibold uppercase tracking-[0.2em] text-primary-700">
           App gratuito só para mulheres
         </p>
         <h1 class="mt-4 text-4xl font-bold tracking-tight text-neutral-900 sm:text-5xl">
           Encontre companhia para viajar nas suas datas.
         </h1>
         <p class="mt-6 text-lg leading-relaxed text-neutral-600">
-          Abra Planos de viagem, busque seu destino e escolha o período. Toque em um plano para ver os detalhes. Se as datas combinarem, converse com a viajadora. Você também pode tocar no botão + e criar seu próprio plano.
+          No Viajadoras, registre o destino e o mês de chegada na aba <strong>Viagens</strong>. Entre em um grupo do mesmo estado ou país naquele mês ou crie um. Pergunte quem vai estar na mesma cidade que você e em quais dias.
         </p>
         <blockquote class="mt-5 border-l-2 border-primary pl-4 text-neutral-700">“Vou a Pirenópolis de 15 a 17 de janeiro. Quero passear pelo centro no sábado de manhã. Alguém topa um café depois?”</blockquote>
         <p class="mt-4 text-neutral-700">Gratuito para Android e iPhone. Só para mulheres, com selfie verificada pela equipe.</p>
         <div data-cta="landing_viagem">
-          <AppStoreBadges class="mt-6 flex flex-wrap gap-4" imgClass="h-auto w-36" />
+          <AppStoreBadges class="mt-6" />
         </div>
       </div>
 
       <figure class="mx-auto w-full max-w-52">
-        <Image src={planos} alt="Tela Planos de viagem do Viajadoras com busca por destino, filtro de período e botão para criar um plano." width={256} class="w-full rounded-2xl shadow-sm" />
-        <figcaption class="mt-2 text-sm text-neutral-600">Tela do app com planos de exemplo.</figcaption>
+        <Image src={planos} alt="Aba Viagens com uma viagem à Chapada dos Veadeiros e grupos abertos por mês." width={256} class="w-full rounded-2xl shadow-sm" />
+        <figcaption class="mt-2 text-sm text-neutral-600">Aba Viagens do Viajadoras. Exemplo de uso.</figcaption>
       </figure>
       </div>
 
+      <section class="mt-10 max-w-3xl space-y-3 text-neutral-700" id="datas">
+        <h2 class="font-display text-3xl text-primary-900">E se a gente só tiver uma tarde em comum?</h2>
+        <p>Imagine que você vai ficar em Salvador de 10 a 14 de janeiro. Outra viajadora chega no dia 14 e uma terceira vai para Porto Seguro. As três podem estar no grupo da Bahia em janeiro. Só as duas primeiras têm chance de combinar um passeio em Salvador no dia 14.</p>
+        <p>Antes de marcar, comparem o bairro e os horários de chegada e saída. Se uma desembarcar de manhã e a outra sair à noite, proponha um almoço. Cada uma mantém a própria hospedagem e o restante do roteiro.</p>
+        <a class="inline-block py-2 font-semibold text-primary-800 underline" href="/blog/salvador-sozinha/" data-action="viagem_salvador">Dois passeios para combinar em Salvador</a>
+      </section>
       <p class="mt-8 text-neutral-700">Já encontrou alguém? Veja <a href="/blog/como-achar-companhia-para-viajar-mulher/" class="text-primary-700 underline underline-offset-4">como conversar sobre orçamento, ritmo e hospedagem antes de reservar</a>.</p>
       <p class="mt-10 text-neutral-700">Vai manter a viagem independente e quer companhia só para parte dela? Veja <a href="/blog/como-conhecer-viajantes-no-destino/" class="text-primary-700 underline underline-offset-4">como encontrar outras viajadoras no destino</a>. Para se preparar, leia o roteiro de <a href="/blog/primeira-viagem-sozinha-mulher/" class="text-primary-700 underline underline-offset-4">primeira viagem sozinha</a>. Já encontrou uma possível companhia? Use o <a href="/blog/checklist-antes-de-viajar-com-outra-mulher/" class="text-primary-700 underline underline-offset-4">checklist para conversar antes de reservar a viagem</a>.</p>
 
@@ -52,7 +58,7 @@ const description =
         <div class="mt-6 flex flex-col gap-3 sm:flex-row">
           <a
             href="https://play.google.com/store/apps/details?id=com.viajadoras.app&pcampaignid=web_share"
-            class="rounded-full bg-primary px-6 py-3 text-center text-sm font-semibold text-white transition hover:bg-primary-600"
+            class="rounded-full bg-primary-700 px-6 py-3 text-center text-sm font-semibold text-white transition hover:bg-primary-800"
           >
             Baixar no Google Play
           </a>
@@ -63,7 +69,7 @@ const description =
             Baixar na App Store
           </a>
           <a
-            href="/companhia-para-sair-goiania/"
+            href="/blog/aplicativo-para-fazer-amigas/"
             class="rounded-full border border-neutral-300 px-6 py-3 text-center text-sm font-semibold text-neutral-900 transition hover:bg-neutral-50"
           >
             Começar por um rolê na minha cidade

@@ -1,10 +1,12 @@
 ---
+import DownloadQR from '../components/DownloadQR.astro';
 import AppStoreBadges from './AppStoreBadges.astro';
 ---
 <section id="baixar" class="bg-teal-900 text-white" data-cta="home_fim">
-  <div class="container flex flex-wrap items-center justify-between gap-5 py-9">
+  <div class="container flex flex-col items-center justify-between gap-5 py-9 text-center lg:flex-row lg:flex-wrap lg:text-left">
     <div><h2 class="font-display text-3xl">Baixe o Viajadoras</h2>
     <p class="mt-2 text-teal-100">Um app gratuito para mulheres de espírito viajante.</p></div>
-    <AppStoreBadges class="flex flex-wrap items-center gap-3" imgClass="h-auto w-32 sm:w-36" />
+    <AppStoreBadges class="max-lg:mx-auto" />
+    <DownloadQR />
   </div>
 </section>

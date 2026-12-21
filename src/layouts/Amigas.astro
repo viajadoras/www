@@ -1,0 +1,50 @@
+---
+import Base from './Base.astro';
+import Cidades from '../components/Cidades.astro';
+import Companhia from '../components/Companhia.astro';
+import { Image } from 'astro:assets';
+import roda from '../assets/images/encontro/roda.jpg';
+import { locais } from '../data/locais';
+import BlogMetadata from '../components/BlogMetadata.astro';
+import InviteFriend from '../components/InviteFriend.astro';
+const {title,description,image,date}=Astro.props.frontmatter;
+const momentos = [
+ ['Mudei de cidade','Como conhecer gente no bairro','como-fazer-amigas-em-uma-cidade-nova'],
+ ['Trabalho de casa','Oito hobbies para sair da rotina','hobbies-para-fazer-amigas'],
+ ['Minha agenda vive cheia','Como combinar horários diferentes','combinar-passeios-amigas-rotinas-diferentes'],
+ ['Quero sair depois da separação','Ideias para retomar a vida social','vida-social-depois-da-separacao'],
+ ['Sou mãe e quero tempo pra mim','Como fazer amigas sendo mãe','como-fazer-amigas-sendo-mae'],
+ ['Quero ampliar meu círculo','Amizades depois dos 40, 50 e 60','como-fazer-amigas-depois-dos-40-50-e-60'],
+];
+const list = {'@context':'https://schema.org','@type':'ItemList',name:'Convites por cidade',itemListElement:locais.map(({nome:name,url:path},i)=>({'@type':'ListItem',position:i+1,name,url:new URL(path,Astro.site).href}))};
+---
+<Base title={title+' | Viajadoras'} {description} ogImage={image} ogImageAlt={title} ogType="article" downloadHref="#baixar">
+  <BlogMetadata slot="head" {title} {description} {image} {date} />
+  <script slot="head" type="application/ld+json" is:inline set:html={JSON.stringify(list)} />
+  <div class="container space-y-12 py-8 sm:py-12">
+    <section id="cidades" class="grid items-center gap-7 lg:grid-cols-2">
+      <div>
+        <p class="font-semibold text-teal-800">Convites por cidade</p>
+        <h1 class="mt-2 font-display text-4xl leading-tight text-primary-900 sm:text-5xl">Como fazer amigas na sua cidade</h1>
+        <p class="my-5 max-w-xl text-lg">Comece por um passeio que você já queria fazer. Escolha a cidade e leve um convite pronto para a conversa.</p>
+        <Cidades />
+        <a class="mt-4 inline-block py-2 font-semibold text-primary-800 underline underline-offset-4" href="/blog/hobbies-para-fazer-amigas/#ferramenta">Minha cidade não está aqui. Quero montar um convite.</a>
+      </div>
+      <figure>
+        <Image src={roda} alt="Mulheres conversando em roda na calçada da Casa Pomar" width={1100} widths={[440,740,1100]} sizes="(min-width:1024px) 50vw,100vw" fetchpriority="high" loading="eager" class="w-full rounded-3xl"/>
+        <figcaption class="mt-2 text-sm text-neutral-600">Primeiro encontro em Goiânia · Foto de Cristina Dourado</figcaption>
+      </figure>
+    </section>
+    <section>
+      <h2 class="font-display text-3xl text-primary-900 sm:text-4xl">O que combina com sua rotina?</h2>
+      <div class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {momentos.map(([tema,link,slug])=><a class="rounded-2xl bg-secondary-100 p-6 hover:bg-secondary-200" href={'/blog/'+slug+'/'} data-action="guia_rotina">
+          <span class="block text-sm text-primary-800">{tema}</span>
+          <span class="mt-1 block font-display text-2xl text-primary-900">{link} <span aria-hidden="true">↗</span></span>
+        </a>)}
+      </div>
+    </section>
+    <InviteFriend kind="guia" />
+    <Companhia cidade="perto de casa" origem="amigas_cidades" />
+  </div>
+</Base>

@@ -10,6 +10,11 @@ export const siteFaqs: SiteFaq[] = [
       'É um app gratuito de amizade e viagens só para mulheres. Você pode trocar dicas nos grupos, procurar companhia para viajar pelo Brasil e combinar rolês na sua cidade.',
   },
   {
+    question: 'Como encontro companhia para viajar nas minhas datas?',
+    answer:
+      'Na aba Viagens do Viajadoras, registre o destino e o mês da chegada. Você pode entrar em um grupo do mesmo estado ou país naquele mês ou criar um. Confirme na conversa a cidade e os dias em comum. O app não vende pacotes.',
+  },
+  {
     question: 'Serve para quem quer viajar sozinha?',
     answer:
       'Sim. Você pode encontrar mulheres indo para o mesmo destino, combinar passeios por lá ou montar seu plano de viagem e ver quem embarca junto.',
@@ -22,12 +27,17 @@ export const siteFaqs: SiteFaq[] = [
   {
     question: 'É um app de namoro?',
     answer:
-      'Não. O Viajadoras é uma comunidade de amizade e viagem só entre mulheres. Ninguém procura par: as conversas giram em torno de destinos, dicas e rolês com data e lugar.',
+      'Não. O Viajadoras é um aplicativo de amizade e viagens só para mulheres. Você pode combinar um café, um show ou uma viagem.',
   },
   {
     question: 'Preciso ter uma viagem marcada para usar?',
     answer:
-      'Não. Dá para pedir dicas antes de decidir, e os rolês da cidade, como um café, uma trilha ou um show, mantêm a turma junta até a próxima viagem.',
+      'Não. Você pode fazer amigas na sua cidade, combinar um café ou pedir dicas antes de escolher um destino.',
+  },
+  {
+    question: 'Como encontro companhia para praticar meus hobbies?',
+    answer:
+      'Em Editar perfil, abra Sobre mim e marque interesses como livros, dança ou caminhada. Se aparecer Puxar assunto no perfil de outra mulher, vocês têm um interesse em comum. Você pode editar a mensagem sugerida antes de enviar.',
   },
   {
     question: 'Tem rolê na minha cidade?',

@@ -1,0 +1,21 @@
+---
+import { Image } from 'astro:assets';
+import tela from '../assets/images/afinidades/comunidades.webp';
+import AppStoreBadges from './AppStoreBadges.astro';
+import DownloadQR from './DownloadQR.astro';
+interface Props { cidade:string; origem:string }
+const {cidade, origem}=Astro.props;
+---
+<section id="baixar" data-cta={origem} class="grid scroll-mt-32 gap-6 overflow-hidden rounded-3xl bg-teal-900 px-6 pt-7 text-white sm:grid-cols-[1fr_13rem] sm:px-10 sm:pt-10">
+  <div class="sm:pb-10">
+    <h2 class="font-display text-3xl leading-tight sm:text-4xl">Quer companhia {cidade}?</h2>
+    <p class="mt-3 max-w-xl leading-relaxed">No Viajadoras, abra Comunidades e procure sua cidade ou um interesse. Se ainda não houver um grupo, você pode criar um e fazer o primeiro convite.</p>
+    <p class="mt-3 text-sm text-teal-100">Grátis para mulheres a partir de 18 anos. A equipe analisa a selfie antes de liberar o acesso. A oferta de grupos varia por região.</p>
+    <AppStoreBadges class="mt-5" />
+    <div class="mt-5 hidden lg:block"><DownloadQR /></div>
+  </div>
+  <figure class="mx-auto max-w-60 self-end">
+    <figcaption class="mb-2 text-center text-xs text-teal-100">Tela de exemplo com imagens de IA</figcaption>
+    <Image src={tela} alt="Na aba Comunidades, veja seus grupos e explore opções por atividade." width={440} loading="lazy" class="h-56 w-full rounded-t-2xl object-cover object-top sm:h-72 lg:h-96" />
+  </figure>
+</section>

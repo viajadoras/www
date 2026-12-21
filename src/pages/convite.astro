@@ -6,10 +6,10 @@ import { appStoreUrl, playStoreUrl } from '../data/site';
   <section class="mx-auto max-w-xl px-6 py-16 text-center">
     <h1 class="text-3xl font-bold">Você tem companhia para o próximo passo</h1>
     <p id="invite-message" class="mt-6">Abra seu convite no app para conhecer a comunidade. Os detalhes ficam disponíveis conforme sua conta e participação no grupo.</p>
-    <a id="open-invite" class="mt-8 rounded-full bg-primary-700 px-8 py-4 font-semibold text-white hover:bg-primary-800" hidden>Abrir convite no app</a>
+    <a id="open-invite" data-action="abrir_convite" class="mt-8 rounded-full bg-primary-700 px-8 py-4 font-semibold text-white hover:bg-primary-800" hidden>Abrir convite no app</a>
     <noscript><p class="mt-6">Ative o JavaScript para abrir este convite pelo navegador. Você também pode abrir o link recebido diretamente no app instalado.</p></noscript>
     <p class="mt-8">Ainda não tem o app? Instale, depois volte a esta página e toque em “Abrir convite no app”.</p>
-    <div class="mt-6 flex flex-wrap justify-center gap-6">
+    <div data-cta="convite_lojas" class="mt-6 flex flex-wrap justify-center gap-6">
       <a class="underline" href={appStoreUrl}>Baixar para iPhone</a>
       <a class="underline" href={playStoreUrl}>Baixar para Android</a>
     </div>

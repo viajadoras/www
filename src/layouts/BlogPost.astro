@@ -1,6 +1,11 @@
 ---
+import { coverSrcset, coverUrl } from '../data/covers';
+import InviteFriend from '../components/InviteFriend.astro';
+import DownloadQR from '../components/DownloadQR.astro';
 import AppStoreBadges from '../components/AppStoreBadges.astro';
 import Base from './Base.astro';
+import PackingList from '../components/PackingList.astro';
+import BlogMetadata from '../components/BlogMetadata.astro';
 import BlogTool from '../components/BlogTool.astro';
 import TripLedger from '../components/TripLedger.astro';
 import ArticleCards from '../components/ArticleCards.astro';
@@ -18,7 +23,11 @@ interface Props {
     seoTitle: string;
     image: string;
     imageAlt: string;
-    tool?: 'split' | 'invite';
+    imageWidth?: number;
+    imageHeight?: number;
+    activities?: string[];
+    tool?: 'split' | 'invite' | 'packing';
+    contentFirst?: boolean;
     summary?: string[];
     cta?: [string, string];
   };
@@ -31,23 +40,30 @@ const {
   date,
   updated,
   seoTitle,
-  image,
+  image: originalImage,
+  imageWidth = 1200,
+  imageHeight = 630,
   imageAlt,
+  activities,
   tool,
+  contentFirst = false,
   summary,
   cta,
 } = Astro.props.frontmatter;
+const image = coverUrl(originalImage);
 const headings = Astro.props.headings.filter((h) => h.depth === 2);
+const packing = tool === 'packing';
+const toolLink = packing ? '#mala' : '#ferramenta';
+const compact = contentFirst || packing || ['roles-em-goiania-para-fazer-amigas', 'lugares-para-ir-sozinha', 'como-sair-sozinha-e-fazer-amigas'].some(slug => Astro.url.pathname.endsWith('/' + slug + '/'));
 const minutes = Math.max(
   1,
   Math.ceil(Astro.props.rawContent().split(/\s+/).length / 200),
 );
-const url = new URL(Astro.url.pathname, Astro.site).toString();
 const guides = {
   'Rolês na cidade': [
     Astro.url.pathname.includes('goiania')
       ? ['/companhia-para-sair-goiania/', 'rolês com outras mulheres em Goiânia']
-      : ['/blog/como-sair-sozinha-e-fazer-amigas/', 'como fazer amigas no primeiro rolê'],
+      : ['/blog/aplicativo-para-fazer-amigas/', 'aplicativo para fazer amigas na sua cidade'],
     ['/companhia-para-viajar/', 'companhia para viajar'],
   ],
   'Viajar sozinha': [
@@ -58,6 +74,12 @@ const guides = {
   ['/companhia-para-viajar/', 'companhia para viajar'],
   ['/viagens-para-mulheres/', 'viagens para mulheres'],
 ];
+const locais: Record<string, [string, string]> = {
+  '/blog/rio-de-janeiro-sozinha-mulher/': ['rio-de-janeiro','Convide alguém para fotografar o Jardim Botânico ou conhecer o CCBB no Rio'],
+  '/blog/salvador-sozinha/': ['salvador','Veja dois convites para fazer amigas em Salvador'],
+  '/blog/passeios-sozinha-capitais/': ['', 'Mais passeios em oito capitais com convites prontos'],
+};
+const local = locais[Astro.url.pathname];
 const [ctaTitle, ctaBody] =
   cta ??
   (category === 'Rolês na cidade'
@@ -72,61 +94,11 @@ const [ctaTitle, ctaBody] =
 const displayDate = new Intl.DateTimeFormat('pt-BR', {
   dateStyle: 'long',
   timeZone: 'UTC',
-}).format(new Date(`${date}T12:00:00Z`));
-const schema = {
-  '@context': 'https://schema.org',
-  '@type': 'BlogPosting',
-  headline: title,
-  description,
-  datePublished: date,
-  dateModified: updated ?? date,
-  image: [new URL(image, Astro.site).toString()],
-  inLanguage: 'pt-BR',
-  mainEntityOfPage: url,
-  url,
-  author: {
-    '@type': 'Organization',
-    name: 'Equipe Viajadoras',
-    url: new URL('/', Astro.site).toString(),
-  },
-  publisher: {
-    '@type': 'Organization',
-    name: 'Viajadoras',
-    url: new URL('/', Astro.site).toString(),
-    logo: {
-      '@type': 'ImageObject',
-      url: new URL('/images/logo-192.webp', Astro.site).toString(),
-    },
-  },
-};
-const breadcrumb = {
-  '@context': 'https://schema.org',
-  '@type': 'BreadcrumbList',
-  itemListElement: [
-    {
-      '@type': 'ListItem',
-      position: 1,
-      name: 'Início',
-      item: new URL('/', Astro.site).toString(),
-    },
-    {
-      '@type': 'ListItem',
-      position: 2,
-      name: 'Blog',
-      item: new URL('/blog/', Astro.site).toString(),
-    },
-    { '@type': 'ListItem', position: 3, name: title, item: url },
-  ],
-};
+}).format(new Date(`${updated ?? date}T12:00:00Z`));
 ---
 
-<Base title={`${seoTitle} | Viajadoras`} {description} ogType="article" ogImage={image} ogImageAlt={imageAlt} downloadHref="#baixar">
-  <Fragment slot="head">
-    <script is:inline type="application/ld+json" set:html={JSON.stringify(schema)} />
-    <meta property="article:published_time" content={schema.datePublished} />
-    <meta property="article:modified_time" content={schema.dateModified} />
-    <script is:inline type="application/ld+json" set:html={JSON.stringify(breadcrumb)} />
-  </Fragment>
+<Base title={`${seoTitle} | Viajadoras`} {description} ogType="article" ogImage={image} ogWidth={imageWidth} ogHeight={imageHeight} ogImageAlt={imageAlt} downloadHref="#baixar">
+  <BlogMetadata slot="head" {title} {description} {image} {date} {updated} />
   <article class="story">
     <nav aria-label="Localização" class="story-breadcrumb"><a href="/">Início</a><span aria-hidden="true">/</span><a href="/blog/">Blog</a></nav>
     <div class="story-hero">
@@ -134,29 +106,55 @@ const breadcrumb = {
         <p class="story-category">{category}</p>
         <h1>{title}</h1>
         <p class="story-description">{description}</p>
-        <p class="story-meta"><span>Equipe Viajadoras</span><time datetime={date}>{displayDate}</time><span>{minutes} min de leitura</span></p>
-        {tool && <a class="story-jump" href="#ferramenta">{tool === 'split' ? 'Organizar as despesas' : 'Montar meu convite'} <span aria-hidden="true">&nbsp;↓</span></a>}
+        {['ceramica','cineclube','corrida'].includes(originalImage) && <p class="mt-2 text-xs text-neutral-600">Capa ilustrativa gerada por IA</p>}
+        <p class="story-meta"><span>Equipe Viajadoras</span><time datetime={updated ?? date}>{updated && updated > date ? 'Atualizado em ' : ''}{displayDate}</time><span>{minutes} min de leitura</span></p>
+        {tool && <a class="story-jump" href={toolLink}>{packing ? 'Conferir minha mala' : tool === 'split' ? 'Organizar as despesas' : 'Montar meu convite'} <span aria-hidden="true">&nbsp;↓</span></a>}
+        {tool && <a class="ml-3 inline-block py-3 text-sm underline" href="#texto">Ir direto ao texto</a>}
       </header>
-      <img src={image} alt={imageAlt} width="1200" height="630" class="story-cover" fetchpriority="high" />
+      <img src={image} srcset={await coverSrcset(originalImage)} sizes="(min-width:1160px) 500px, (min-width:980px) 44vw, calc(100vw - 40px)" alt={imageAlt} width={imageWidth} height={imageHeight} class="story-cover" fetchpriority="high" />
     </div>
     <div class="story-body">
-      <nav class="story-toc" aria-label="Neste artigo"><details open><summary>Neste artigo</summary><ul>
-        {tool && <li><a href="#ferramenta">{tool === 'split' ? 'Caderno de despesas' : 'Convite para preencher'}</a></li>}
+      <nav class="story-toc" aria-label="Neste artigo"><details><summary>Neste artigo</summary><ul>
+        {tool && <li><a href={toolLink}>{packing ? 'Checklist da mala' : tool === 'split' ? 'Caderno de despesas' : 'Convite para preencher'}</a></li>}
         {headings.map(h => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
       </ul></details></nav>
+      <script is:inline>
+        if (window.matchMedia('(min-width: 980px)').matches) {
+          document.querySelector('.story-toc details').open = true;
+        }
+      </script>
       <div class="story-main">
         {summary && <aside class="story-summary" aria-label="Pontos principais"><h2>Para levar com você</h2><ul>{summary.map(item => <li>{item}</li>)}</ul></aside>}
-        {tool === 'split' ? <TripLedger /> : tool === 'invite' ? <BlogTool /> : null}
-        <aside class="story-inline-cta not-prose" aria-label="Baixar o app" data-cta="blog_inicio">
+        {packing ? <PackingList /> : tool === 'split' ? <TripLedger /> : tool === 'invite' && !contentFirst ? <BlogTool /> : null}
+        {!compact && <aside class="story-inline-cta not-prose" aria-label="Baixar o app" data-cta="blog_inicio">
           <p class="story-inline-cta-title">{ctaTitle}</p>
           <p>{ctaBody} Gratuito, só para mulheres, com selfie verificada pela equipe.</p>
           <a href="#baixar" data-download>Baixar o app gratuito</a>
-        </aside>
-        <div class="prose prose-neutral max-w-none prose-headings:font-display prose-headings:font-semibold prose-a:text-primary-700 prose-a:underline-offset-4 prose-blockquote:font-normal prose-blockquote:not-italic story-copy"><slot /></div>
+        </aside>}
+        <div id="texto" class="scroll-mt-28 prose prose-neutral max-w-none prose-headings:font-display prose-headings:font-semibold prose-a:text-primary-700 prose-a:underline-offset-4 prose-blockquote:font-normal prose-blockquote:not-italic story-copy"><slot /></div>
+        <script>
+          const tables = document.querySelectorAll('.story-copy table');
+          if (tables.length) {
+            // Só acrescenta uma parada de teclado quando há colunas fora da tela.
+            const observer = new ResizeObserver((entries) => {
+              for (const { target } of entries) {
+                if (target.scrollWidth > target.clientWidth) target.setAttribute('tabindex', '0');
+                else target.removeAttribute('tabindex');
+              }
+            });
+            tables.forEach((table) => observer.observe(table));
+          }
+        </script>
+        {tool === 'invite' && contentFirst && <BlogTool {activities} />}
+        {local && <a href={'/blog/fazer-amigas'+(local[0] ? '-'+local[0] : '')+'/'} data-action="convites_destino" class="mt-6 inline-block py-3 font-semibold text-primary-800 underline underline-offset-4">{local[1]} →</a>}
+        {category === 'Rolês na cidade' && <a href="/blog/fazer-amigas/" data-action="convites_locais" class="mt-6 block rounded-2xl bg-teal-900 p-5 font-semibold text-white underline underline-offset-4">Escolha sua cidade e veja convites prontos para sair em grupo →</a>}
         <aside id="baixar" data-cta="blog_final" aria-label="Conheça a comunidade" class="mt-12 rounded-3xl bg-secondary-100 p-6 sm:p-8">
-          <h2 class="font-display text-2xl font-semibold">Ache companhia para a viagem ou para o rolê</h2>
+          <h2 class="font-display text-2xl font-semibold">{compact ? ctaTitle : 'Ache companhia para a viagem ou para o rolê'}</h2>
+          {compact && <p class="mt-3">{ctaBody}</p>}
           <p class="mt-3 text-neutral-700">O Viajadoras é um app gratuito só para mulheres, com selfie verificada pela equipe. Você acha rolês com data e lugar, conversa antes e combina viagem com quem já conhece. A disponibilidade de grupos e encontros depende de cada região.</p>
-          <AppStoreBadges class="mt-6 flex flex-wrap gap-4" imgClass="h-auto w-36" />
+          <AppStoreBadges class="mt-6" />
+          <div class="mt-5 hidden lg:block"><DownloadQR /></div>
+          <div class="mt-4"><InviteFriend kind="guia" /></div>
           <p class="mt-6 text-sm text-neutral-700">Guias para continuar: {guides.map(([href, label], i) => <Fragment>{i > 0 && ' · '}<a href={href} class="font-semibold text-primary-700 underline underline-offset-4">{label}</a></Fragment>)}.</p>
         </aside>
       </div>

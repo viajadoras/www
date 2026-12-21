@@ -1,0 +1,68 @@
+---
+const items = [
+  'Documento, cartões e reservas salvas no celular',
+  '3 camisetas ou blusas',
+  '2 calças, shorts ou saias',
+  '4 peças de roupa íntima',
+  'Pijama e meias',
+  'Agasalho de acordo com a previsão',
+  'Calçado confortável e chinelo',
+  'Nécessaire, higiene pessoal e medicamentos de uso habitual',
+  'Celular, carregador e cabos',
+];
+---
+<section class="blog-tool" id="mala" aria-labelledby="mala-titulo">
+  <div class="tool-intro">
+    <h2 id="mala-titulo">Checklist da mala de viagem</h2>
+    <p>Conte a roupa que vai usar na ida. A sugestão considera uma blusa por dia, partes de baixo para repetir e uma troca extra de roupa íntima.</p>
+  </div>
+  <form autocomplete="off">
+    <label hidden data-duration>Quantos dias até a próxima lavagem ou a volta?
+      <select class="mt-2 block rounded-lg border bg-white p-2">
+        {[3,5,7].map(n => <option value={n}>{n} dias</option>)}
+      </select>
+    </label>
+    <noscript>A lista abaixo serve para três dias.</noscript>
+    <fieldset class="my-4">
+      <legend class="font-bold">Marque o que já separou</legend>
+      {items.map(item => <label class="flex min-h-11 cursor-pointer items-center gap-3 border-b border-secondary-200 py-2">
+        <input class="size-5 shrink-0 accent-teal-800" type="checkbox" />
+        <span>{item}</span>
+      </label>)}
+    </fieldset>
+    <div class="flex flex-wrap items-center justify-between gap-2">
+      <output aria-live="polite"></output>
+      <button type="reset" class="min-h-11 font-semibold underline">Recomeçar</button>
+    </div>
+    <p class="tool-hint">As marcações valem enquanto esta página estiver aberta.</p>
+  </form>
+</section>
+<script>
+  const form = document.querySelector<HTMLFormElement>('#mala form');
+  if (form) {
+    const duration = form.querySelector('select')!;
+    const checks = form.querySelectorAll('input');
+    const output = form.querySelector('output')!;
+    form.querySelector<HTMLElement>('[data-duration]')!.hidden = false;
+    const update = () => {
+      output.textContent = `${form.querySelectorAll('input:checked').length} de ${checks.length} itens`;
+    };
+    function quantities(clear: boolean) {
+      const days = Number(duration.value);
+      const counts = [days, Math.ceil(days / 2), days + 1];
+      counts.forEach((n, i) => {
+        const box = checks[i + 1];
+        if (clear) box.checked = false;
+        const label = box.nextElementSibling!;
+        label.textContent = label.textContent!.replace(/^\d+/, String(n));
+      });
+      update();
+    }
+    form.addEventListener('change', event => {
+      if (event.target === duration) quantities(true);
+      else update();
+    });
+    form.addEventListener('reset', () => setTimeout(() => quantities(false), 0));
+    quantities(false);
+  }
+</script>
