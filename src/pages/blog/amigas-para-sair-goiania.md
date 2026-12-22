@@ -1,18 +1,24 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: 'Amigas para sair em Goiânia: onde encontrar e como combinar o rolê'
-description: 'Não tem amigas para sair em Goiânia? Tipos de rolê, onde encontrar outras mulheres que também querem sair, como combinar e cuidados práticos.'
+title: 'Onde fazer amigas em Goiânia e combinar o primeiro rolê'
+description: 'Para conhecer gente em Goiânia, experimente uma caminhada no Vaca Brava, uma aula em grupo ou um café depois da Feira da Lua. Veja como fazer o convite.'
 category: Rolês na cidade
 date: '2026-10-09'
-seoTitle: 'Amigas para sair em Goiânia: onde encontrar'
-updated: '2026-10-21'
+seoTitle: 'Onde fazer amigas em Goiânia e combinar o primeiro rolê'
+updated: '2026-12-22'
 image: '/images/blog/cenas/amigas-para-sair-goiania.jpg'
 imageAlt: 'Três amigas adultas tomam caldo de cana em uma feira de Goiânia.'
 ---
 
-Sabe aquele fim de semana em que você quer sair, tem vontade de ir a algum lugar e ninguém está livre? Acontece com quem acabou de se mudar, com quem as amigas mudaram de rotina e com quem simplesmente quer conhecer gente nova. Não ter amigas para sair é mais comum do que parece, e dá para resolver sem drama.
+## Onde conhecer gente em Goiânia se acabei de chegar?
 
-Este guia é para Goiânia, mas vale para qualquer cidade. A ideia é sair do "a gente combina qualquer dia" e chegar a um rolê com data, lugar e horário.
+Se você ainda não conhece ninguém, procure uma atividade que se repita no mesmo lugar e horário. Numa aula de dança ou num grupo de caminhada, a segunda conversa pode começar com um simples “você vem semana que vem também?”.
+
+Se já tem alguém em mente, mande um convite pequeno e fácil de responder.
+
+> Sábado de manhã vou dar uma volta no Vaca Brava às 9h. Quer ir comigo? Tenho até as 10h e pensei em tomar um café por perto depois.
+
+Combinem um ponto movimentado que as duas reconheçam. Para quem prefere conversar enquanto olha as barracas, veja [outras ideias de passeio em Goiânia no sábado e no domingo](/blog/roles-em-goiania-para-fazer-amigas/).
 
 ## Comece pelo tipo de rolê, não pela pessoa
 

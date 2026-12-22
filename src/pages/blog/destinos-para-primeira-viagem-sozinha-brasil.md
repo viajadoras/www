@@ -1,26 +1,24 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: 'Destinos para a primeira viagem sozinha no Brasil: como escolher e prós e contras'
-seoTitle: 'Destinos para a primeira viagem sozinha'
-description: 'Primeira viagem sozinha: critérios para escolher o destino no Brasil e cinco opções com prós e contras, de Curitiba a Bonito, com fontes oficiais.'
+title: '5 destinos no Brasil para a primeira viagem sozinha'
+seoTitle: '5 destinos no Brasil para a primeira viagem sozinha'
+description: 'Curitiba para passear sem carro, Foz do Iguaçu para conhecer as Cataratas ou Ouro Preto para andar pelo centro. Compare também Bonito e Chapada dos Veadeiros.'
 category: Viajar sozinha
 date: '2026-10-19'
-updated: '2026-11-17'
+updated: '2026-12-22'
 image: '/images/blog/cenas/destinos-para-primeira-viagem-sozinha-brasil.jpg'
 imageAlt: 'Uma viajadora com mochila passeia por uma ladeira de Ouro Preto com casario colonial.'
-summary:
-  - 'Para a primeira vez, escolha pela facilidade: chegada simples, passeio organizado, viagem curta.'
-  - 'Curitiba, Foz do Iguaçu, Bonito, Ouro Preto e Chapada dos Veadeiros têm pontos fortes e pegadinhas diferentes.'
-  - 'Confirme horário, regra e preço no canal oficial: tudo muda.'
 ---
 
-A primeira viagem sozinha pede uma decisão que parece enorme: para onde ir. A boa notícia é que o melhor destino para estrear raramente é o mais famoso. É o que facilita a chegada, tem passeio organizado e deixa a volta simples se você quiser encurtar o roteiro.
+## Para onde viajar sozinha pela primeira vez no Brasil?
 
-Aqui você vai ver critérios para escolher, cinco destinos no Brasil com o que ajuda e o que exige atenção em cada um, uma ideia de roteiro curto para cada, como chegar, e mensagens prontas para copiar. A lista não é ranking, e nenhum lugar é "o mais seguro": nada aqui elimina risco. Para o preparo geral (hospedagem, chegada, contatos), o guia de [primeira viagem sozinha](/blog/primeira-viagem-sozinha-mulher/) complementa este.
+**Para viajar sem carro, eu começaria por Curitiba.** Escolha uma hospedagem perto de uma parada da Linha Turismo e separe dois lugares que você quer conhecer. Se um deles estiver fechado, o outro ainda vale o dia.
 
-Um combinado: horário, regra e preço mudam. Só cito valor quando ele está na página oficial, e sempre com o aviso para confirmar. Consultei as páginas oficiais em 19/10/2026; o que eu não consegui confirmar em fonte oficial está dito no texto. Os números de dias por destino são sugestão minha, não regra.
+Se você prefere ter um passeio principal já decidido, escolha **Foz do Iguaçu** pelas Cataratas. Para explorar a pé e parar em cafés, **Ouro Preto** funciona bem se as ladeiras forem confortáveis para você.
 
-<figure class="story-figure"><img src="/images/blog/destinos-para-primeira-viagem-sozinha-brasil-mapa.svg" alt="Mapa do Brasil estilizado com cinco marcadores numerados." width="1200" height="630" loading="lazy"><figcaption>Os cinco destinos, na ordem dos cartões abaixo: 1 Curitiba, 2 Foz do Iguaçu, 3 Bonito, 4 Ouro Preto, 5 Chapada dos Veadeiros. Ilustração fora de escala.</figcaption></figure>
+Entre **Bonito** e **Chapada dos Veadeiros**, peça primeiro o custo do transporte para uma pessoa. Um passeio que cabe no orçamento com o carro cheio pode ficar caro se você precisar pagar o trajeto inteiro.
+
+Depois de escolher, use o [guia da primeira viagem sozinha](/blog/primeira-viagem-sozinha-mulher/) para planejar a chegada e a hospedagem.
 
 ## Os cinco destinos em um olhar
 

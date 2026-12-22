@@ -1,17 +1,22 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: 'Grupo para viajar: como montar um grupo só de mulheres'
-description: 'Quer montar um grupo para viajar? Veja como definir proposta, tamanho, regras e decisões, e como evitar golpes em grupos de WhatsApp abertos.'
+title: 'Como montar um grupo de viagem com amigas'
+description: 'Comece com um convite que diga destino, datas e limite de gastos. Copie a mensagem para o WhatsApp e combine o que fazer se alguém desistir.'
 category: Planejamento de viagem
 date: '2026-10-09'
-seoTitle: 'Grupo para viajar: como montar um grupo de mulheres'
+seoTitle: 'Como montar um grupo de viagem com amigas'
 image: '/images/blog/cenas/grupo-de-viagem-para-mulheres-como-montar.jpg'
 imageAlt: 'Quatro amigas brasileiras de idades variadas traçam um roteiro em um mapa sobre uma mesa.'
+updated: '2026-12-22'
 ---
 
-Um grupo de viagem pode ser a melhor ideia ou a pior, e a diferença quase sempre está na organização. Grupo que nasce de "vamos todas!" costuma morrer em duas semanas de mensagens sem resposta. Já o grupo com proposta clara, regras simples e decisões combinadas vira viagem.
+## O que escrever no grupo de viagem?
 
-Este guia explica como montar um grupo para viajar do zero e como lidar com grupos de WhatsApp de viagens que já existem.
+> Meninas, quem anima passar um fim de semana em Pirenópolis? Pensei em sair de Goiânia no sábado de manhã e voltar domingo à tarde. Meu limite é R$ 500 por pessoa com transporte, pousada e comida. Quem puder, manda até quarta dois fins de semana que funcionem pra você?
+
+O valor é um exemplo de orçamento. Troque pelo seu limite antes de enviar. Com as respostas, escolha uma data em comum e cote a hospedagem para o número de pessoas que confirmou.
+
+**Façam a conta com uma pessoa a menos.** Uma casa de R$ 900 custa R$ 150 para cada uma de seis amigas. Se uma desistir e as demais dividirem tudo, a parte de cada uma sobe para R$ 180. Combinem antes da reserva quem cobre essa diferença e registrem a decisão na mensagem fixada.
 
 ## Comece com uma proposta de uma frase
 

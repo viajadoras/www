@@ -12,7 +12,7 @@ imageAlt: 'Quatro amigas passeiam entre as bancas de uma feira.'
 cta:
   - 'Qual é a sua próxima hora livre?'
   - 'Entre na comunidade do Viajadoras e proponha algo que já caiba no seu dia.'
-updated: '2026-12-16'
+updated: '2026-12-22'
 contentFirst: true
 ---
 
@@ -51,6 +51,14 @@ O [guia de amizades numa cidade nova](/blog/como-fazer-amigas-em-uma-cidade-nova
 > Domingo vou à feira das nove às dez. Se você conseguir passar, me avisa que a gente se encontra na entrada.
 
 Combine um lugar público e deixe claro se você vai de qualquer jeito. Se for um programa que depende de duas pessoas, como uma aula em dupla, acertem até quando dá para confirmar sem custo.
+
+## Quando a rotina mudou de vez
+
+Se os horários agora dependem de quem fica com as crianças, tente combinar duas opções com a mesma amiga. Uma pode incluir os filhos e a outra pode ser só de vocês. Veja [como fazer amigas sendo mãe](/blog/como-fazer-amigas-sendo-mae/).
+
+Depois de uma separação, o sábado pode parecer longo demais. Um jeito de começar é recuperar um programa de que você gostava antes da relação e convidar uma pessoa só. Há mais exemplos no guia para [retomar a vida social depois da separação](/blog/vida-social-depois-da-separacao/).
+
+Se as amigas de longa data mudaram de cidade ou de ritmo, veja [onde fazer amigas depois dos 40, 50 e 60](/blog/como-fazer-amigas-depois-dos-40-50-e-60/).
 
 ## Depois do primeiro café
 

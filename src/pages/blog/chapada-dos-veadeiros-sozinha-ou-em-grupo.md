@@ -1,20 +1,25 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: 'Chapada dos Veadeiros sozinha ou em grupo: como ir de Goiânia'
-seoTitle: 'Chapada dos Veadeiros sozinha ou em grupo'
-description: 'Chapada dos Veadeiros saindo de Goiânia: como ir, quando ir, o que confirmar no parque e como montar um grupo de mulheres para o fim de semana.'
+title: 'Chapada dos Veadeiros por conta própria ou com pacote?'
+seoTitle: 'Chapada dos Veadeiros por conta própria ou com pacote?'
+description: 'Sem carro, compare o pacote com a soma de hospedagem, transporte até as trilhas e passeios avulsos. Veja como fazer a conta saindo de Goiânia.'
 category: Viajar sozinha
 date: '2026-10-09'
-updated: '2026-11-17'
+updated: '2026-12-22'
 image: '/images/blog/cenas/chapada-dos-veadeiros-sozinha-ou-em-grupo.jpg'
 imageAlt: 'Duas mulheres com mochilas leves caminham por uma trilha de cerrado na Chapada dos Veadeiros, paisagem aberta ao fundo.'
-summary:
-  - 'De Goiânia, pense em fim de semana: são cerca de 430 km, segundo guias de viagem.'
-  - 'Parque nacional e cachoeiras particulares têm regras diferentes: confirme cada uma.'
-  - 'Grupo pequeno, divisão de carro e de custos e um plano combinado antes.'
 ---
 
-A Chapada dos Veadeiros é o destino de natureza que mais aparece na lista de quem mora em Goiânia, e dá para ir sozinha ou em grupo. Este texto organiza o que eu consegui confirmar em fontes oficiais, avisa o que muda com frequência e sugere como montar um grupo de mulheres para o fim de semana.
+## Quando vale fechar um pacote para a Chapada?
+
+**Se você vai sozinha e sem carro**, o trecho que pode mudar a escolha é o da pousada até a trilha. Peça o preço para uma passageira e confirme se a saída depende de formar grupo. Chegar a Alto Paraíso não resolve a ida a cada cachoeira.
+
+Imagine duas noites e um passeio por dia. Estes valores são apenas um exemplo de cálculo por pessoa, com o mesmo trecho de ida e volta desde Goiânia nas duas opções.
+
+- **Por conta própria** — R$ 240 de hospedagem, R$ 180 de viagem até a cidade e R$ 120 de entradas somam R$ 540 antes dos deslocamentos locais.
+- **Pacote** — se custa R$ 740 e inclui tudo isso mais os traslados, os traslados precisam custar menos de R$ 200 no total para compensar a compra avulsa.
+
+Antes de pagar, confirme por escrito quais entradas estão incluídas, onde o carro busca você e o que acontece se chover. Se a pousada já está reservada, peça também uma cotação só dos passeios com transporte.
 
 ## Bate-volta ou fim de semana?
 

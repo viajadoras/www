@@ -1,21 +1,24 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: 'Pirenópolis e viagens curtas saindo de Goiânia: sozinha ou com amigas'
-seoTitle: 'Pirenópolis e bate-voltas saindo de Goiânia'
-description: 'Quer sair de Goiânia no fim de semana? Compare Pirenópolis, Cidade de Goiás e Salto do Itiquira para ir sozinha ou em grupo de mulheres, com dados oficiais.'
+title: 'Bate-volta de Goiânia a Pirenópolis em um dia'
+seoTitle: 'Bate-volta de Goiânia a Pirenópolis em um dia'
+description: 'De manhã, caminhe pelo Centro Histórico. Depois do almoço, escolha entre um café e uma cachoeira com volta combinada. Compare também Cidade de Goiás e Itiquira.'
 category: Viajar sozinha
 date: '2026-11-17'
 image: '/images/blog/cenas/pirenopolis-e-bate-voltas-perto-de-goiania.jpg'
 imageAlt: 'Duas mulheres caminham por uma rua de pedra entre casas históricas de Pirenópolis.'
-summary:
-  - 'Pirenópolis e Cidade de Goiás funcionam bem a pé no centro histórico; cachoeiras e parques pedem carro ou traslado.'
-  - 'De novembro a abril chove mais no Cerrado: confirme risco de cabeça-d’água antes de entrar em qualquer trilha.'
-  - 'Um bate-volta ou fim de semana curto é o jeito mais fácil de transformar um rolê em Goiânia na primeira viagem em grupo.'
+updated: '2026-12-22'
 ---
 
-Nem toda viagem saindo de Goiânia exige férias ou seis horas de estrada. Quando bate vontade de mudar de ares num sábado de manhã — sozinha para descansar a cabeça ou com amigas que você conheceu há pouco — existem destinos históricos e de natureza bem mais perto da capital do que a [Chapada dos Veadeiros](/blog/chapada-dos-veadeiros-sozinha-ou-em-grupo/).
+## O que fazer em Pirenópolis em um dia?
 
-Este guia compara três viagens curtas em Goiás que funcionam tanto para quem vai por conta própria quanto para um grupo pequeno de mulheres: **Pirenópolis**, **Cidade de Goiás** e **Salto do Itiquira (Formosa)**. Como tarifas, horários de ônibus e regras de atrativos mudam, reuni o que está confirmado em canais oficiais em 17/11/2026 e marquei o que você deve checar antes de pegar a estrada.
+**Sem carro**, escolha primeiro o horário de volta para Goiânia. A partir dele, reserve tempo para chegar à rodoviária e monte o passeio de trás para frente. Se a última saída for cedo, fique no Centro Histórico.
+
+- **Manhã** — comece pela Igreja Matriz, passe pelas lojas do centro e siga a pé até a ponte sobre o Rio das Almas.
+- **Almoço** — escolha um restaurante pelo caminho. Se a fila estiver longa, vale olhar a próxima rua antes de comprometer a tarde.
+- **Tarde** — tome um café e volte com folga. Se a prioridade for banho de cachoeira, escolha uma só, confirme acesso e transporte de ida e volta na véspera e encurte a manhã no centro.
+
+Se você tem duas noites livres, vale comparar com o roteiro da [Chapada dos Veadeiros](/blog/chapada-dos-veadeiros-sozinha-ou-em-grupo/). Para sair e voltar no mesmo dia, veja como as três opções abaixo mudam o tempo de estrada.
 
 ## Três destinos curtos para comparar
 
