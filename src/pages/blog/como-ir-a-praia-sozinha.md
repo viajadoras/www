@@ -12,7 +12,7 @@ contentFirst: true
 
 Para ir à praia sozinha, decida **onde guardar as coisas antes de sair da hospedagem**. Confira se há um armário com chave no destino ou um local seguro na hospedagem onde você possa deixar o que não precisa levar. Se não houver uma solução para o celular, faça um passeio pela orla com ele na bolsa e deixe o banho para outra ocasião.
 
-Guardar a bolsa e ter companhia na água são cuidados diferentes. A [orientação dos Bombeiros de Santa Catarina](https://portal.cbm.sc.gov.br/index.php/biblioteca/manuais-cbmsc?download=796%3Asalvamento-aquatico-e-coordenacao-de-praia&start=60#page=38) é nunca nadar sozinha. Escolha um trecho com guarda-vidas em serviço e pergunte onde as condições permitem o banho.
+Guardar a bolsa e ter companhia na água são cuidados diferentes. A [orientação da Defesa Civil do Paraná](https://www.defesacivil.pr.gov.br/Pagina/Prevencao-de-Afogamentos) é nunca nadar sozinha. Escolha um trecho com guarda-vidas em serviço e pergunte onde as condições permitem o banho.
 
 ## Onde deixar os pertences?
 
