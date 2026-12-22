@@ -2,14 +2,14 @@
 import { coverSrcset } from '../../data/covers';
 import ArticleCards from '../../components/ArticleCards.astro';
 import Base from '../../layouts/Base.astro';
-import { frontmatter as rioGuide } from './rio-de-janeiro-sozinha-mulher.md';
-import { frontmatter as cidade } from './como-fazer-amigas-em-uma-cidade-nova.md';
-import { frontmatter as folia } from './carnaval-2027-sozinha.md';
+import { frontmatter as amigas } from './o-que-fazer-com-as-amigas-gastando-pouco.md';
+import { frontmatter as viagem } from './quanto-custa-viajar-sozinha.md';
+import { frontmatter as aniversario } from './o-que-fazer-no-aniversario-sozinha.md';
 
 const destaques = [
-  { guia: rioGuide, href: '/blog/rio-de-janeiro-sozinha-mulher/', titulo: 'Um roteiro para curtir o Rio sozinha' },
-  { guia: cidade, href: '/blog/como-fazer-amigas-em-uma-cidade-nova/', titulo: 'Como fazer amigas em uma cidade nova' },
-  { guia: folia, href: '/blog/carnaval-2027-sozinha/', titulo: 'Com quem ir ao bloco no Carnaval de 2027?' },
+  { guia: amigas, href: '/blog/o-que-fazer-com-as-amigas-gastando-pouco/', titulo: '9 ideias para curtir com as amigas gastando pouco' },
+  { guia: viagem, href: '/blog/quanto-custa-viajar-sozinha/', titulo: 'Quanto custa viajar sozinha? Faça a conta' },
+  { guia: aniversario, href: '/blog/o-que-fazer-no-aniversario-sozinha/', titulo: 'Um aniversário só seu' },
 ];
 const temas = [...new Set(Object.values(import.meta.glob<{frontmatter:{category:string}}>('./*.md',{ eager:true })).map(p => p.frontmatter.category))].sort();
 ---
@@ -23,6 +23,16 @@ const temas = [...new Set(Object.values(import.meta.glob<{frontmatter:{category:
         <div><span>{guia.category}</span><h2>{titulo}</h2></div>
       </a>)}
     </div>
+    <nav aria-label="Mais ideias para sair" class="mt-4 flex flex-wrap items-center gap-x-5 text-sm font-semibold text-teal-900 underline underline-offset-4">
+      {[
+        ['ir-ao-cinema-sozinha','Cinema sozinha'],
+        ['comer-sozinha-em-restaurante','Mesa para uma'],
+        ['como-ir-a-praia-sozinha','Dia de praia'],
+        ['como-montar-clube-do-livro','Clube do livro'],
+        ['grupo-de-corrida-para-iniciantes','Turma de caminhada'],
+        ['carnaval-2027-sozinha','Carnaval 2027'],
+      ].map(([slug,label])=><a class="py-3" href={'/blog/'+slug+'/'}>{label}</a>)}
+    </nav>
     <section aria-labelledby="explorar" class="mt-8">
       <div class="flex flex-wrap items-center justify-between gap-3">
         <h2 id="explorar" class="font-display text-3xl text-primary-900">Explore os artigos</h2>
@@ -51,8 +61,8 @@ const temas = [...new Set(Object.values(import.meta.glob<{frontmatter:{category:
 </Base>
 <style>
   [hidden] { display:none !important; }
-  .destaque { position:relative; isolation:isolate; overflow:hidden; border-radius:1rem; min-height:7rem; display:flex; align-items:end; color:white; background:#33212d; }
-  .destaque img,.destaque::before { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 36%; z-index:-2; }
+  .destaque { position:relative; isolation:isolate; overflow:hidden; border-radius:1rem; min-height:9rem; display:flex; align-items:end; color:white; background:#33212d; }
+  .destaque img,.destaque::before { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 10%; z-index:-2; }
   .destaque::before { content:''; z-index:-1; background:linear-gradient(0deg,#231612ed,transparent 95%); }
   .destaque div { padding:1rem; }
   .destaque span { font-size:.75rem; font-weight:600; }

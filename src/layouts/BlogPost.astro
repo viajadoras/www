@@ -7,6 +7,7 @@ import Base from './Base.astro';
 import PackingList from '../components/PackingList.astro';
 import BlogMetadata from '../components/BlogMetadata.astro';
 import BlogTool from '../components/BlogTool.astro';
+import TripBudget from '../components/TripBudget.astro';
 import TripLedger from '../components/TripLedger.astro';
 import ArticleCards from '../components/ArticleCards.astro';
 import '../styles/blog.css';
@@ -26,7 +27,7 @@ interface Props {
     imageWidth?: number;
     imageHeight?: number;
     activities?: string[];
-    tool?: 'split' | 'invite' | 'packing';
+    tool?: 'split' | 'invite' | 'packing' | 'budget';
     contentFirst?: boolean;
     summary?: string[];
     cta?: [string, string];
@@ -106,16 +107,16 @@ const displayDate = new Intl.DateTimeFormat('pt-BR', {
         <p class="story-category">{category}</p>
         <h1>{title}</h1>
         <p class="story-description">{description}</p>
-        {['ceramica','cineclube','corrida'].includes(originalImage) && <p class="mt-2 text-xs text-neutral-600">Capa ilustrativa gerada por IA</p>}
+        {(originalImage.endsWith('-ilustracao.webp') || ['ceramica','cineclube','corrida'].includes(originalImage)) && <p class="mt-2 text-xs text-neutral-600">Capa ilustrativa gerada por IA</p>}
         <p class="story-meta"><span>Equipe Viajadoras</span><time datetime={updated ?? date}>{updated && updated > date ? 'Atualizado em ' : ''}{displayDate}</time><span>{minutes} min de leitura</span></p>
-        {tool && <a class="story-jump" href={toolLink}>{packing ? 'Conferir minha mala' : tool === 'split' ? 'Organizar as despesas' : 'Montar meu convite'} <span aria-hidden="true">&nbsp;↓</span></a>}
+        {tool && <a class="story-jump" href={toolLink}>{tool === 'budget' ? 'Calcular minha viagem' : packing ? 'Conferir minha mala' : tool === 'split' ? 'Organizar as despesas' : 'Montar meu convite'} <span aria-hidden="true">&nbsp;↓</span></a>}
         {tool && <a class="ml-3 inline-block py-3 text-sm underline" href="#texto">Ir direto ao texto</a>}
       </header>
       <img src={image} srcset={await coverSrcset(originalImage)} sizes="(min-width:1160px) 500px, (min-width:980px) 44vw, calc(100vw - 40px)" alt={imageAlt} width={imageWidth} height={imageHeight} class="story-cover" fetchpriority="high" />
     </div>
     <div class="story-body">
       <nav class="story-toc" aria-label="Neste artigo"><details><summary>Neste artigo</summary><ul>
-        {tool && <li><a href={toolLink}>{packing ? 'Checklist da mala' : tool === 'split' ? 'Caderno de despesas' : 'Convite para preencher'}</a></li>}
+        {tool && <li><a href={toolLink}>{tool === 'budget' ? 'Calculadora de viagem' : packing ? 'Checklist da mala' : tool === 'split' ? 'Caderno de despesas' : 'Convite para preencher'}</a></li>}
         {headings.map(h => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
       </ul></details></nav>
       <script is:inline>
@@ -125,7 +126,7 @@ const displayDate = new Intl.DateTimeFormat('pt-BR', {
       </script>
       <div class="story-main">
         {summary && <aside class="story-summary" aria-label="Pontos principais"><h2>Para levar com você</h2><ul>{summary.map(item => <li>{item}</li>)}</ul></aside>}
-        {packing ? <PackingList /> : tool === 'split' ? <TripLedger /> : tool === 'invite' && !contentFirst ? <BlogTool /> : null}
+        {tool === 'budget' ? <TripBudget /> : packing ? <PackingList /> : tool === 'split' ? <TripLedger /> : tool === 'invite' && !contentFirst ? <BlogTool /> : null}
         {!compact && <aside class="story-inline-cta not-prose" aria-label="Baixar o app" data-cta="blog_inicio">
           <p class="story-inline-cta-title">{ctaTitle}</p>
           <p>{ctaBody} Gratuito, só para mulheres, com selfie verificada pela equipe.</p>

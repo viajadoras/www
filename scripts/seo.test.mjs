@@ -6,6 +6,16 @@ const dist = new URL('../dist/', import.meta.url);
 const html = async (path) => (await readFile(new URL(path, dist), 'utf8'))
   .replace(/<template id="home-d">[\s\S]*?<\/template>/, '');
 
+const dezembro = [
+  'comer-sozinha-em-restaurante',
+  'como-ir-a-praia-sozinha',
+  'como-montar-clube-do-livro',
+  'grupo-de-corrida-para-iniciantes',
+  'ir-ao-cinema-sozinha',
+  'o-que-fazer-com-as-amigas-gastando-pouco',
+  'o-que-fazer-no-aniversario-sozinha',
+  'quanto-custa-viajar-sozinha',
+];
 const novosGuias = [
   'como-fazer-amigas-depois-dos-40-50-e-60',
   'vida-social-depois-da-separacao',
@@ -54,7 +64,7 @@ const posts1117 = [
 test('sitemap preserva só páginas públicas, com canonical único e metadados', async () => {
   const sitemap = await html('sitemap-0.xml');
   const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
-  expect(urls.length).toBe(42 + brasil.length + novosGuias.length);
+  expect(urls.length).toBe(42 + dezembro.length + brasil.length + novosGuias.length);
   expect(urls).toContain(
     'https://viajadoras.com/blog/aplicativo-para-fazer-amigas/',
   );
@@ -76,7 +86,7 @@ test('sitemap preserva só páginas públicas, com canonical único e metadados'
   const blogLastmod = [
     ...sitemap.matchAll(/<loc>[^<]+\/blog\/([^<]+)\/<\/loc><lastmod>([\d-]+)/g),
   ];
-  expect(blogLastmod.length).toBe(29 + brasil.length + novosGuias.length);
+  expect(blogLastmod.length).toBe(29 + dezembro.length + brasil.length + novosGuias.length);
   for (const [, slug, lastmod] of blogLastmod) {
     const post = await readFile(
       new URL(`../src/pages/blog/${slug}.md`, import.meta.url),
@@ -121,7 +131,7 @@ test('cada artigo tem capa própria, breadcrumb e acesso direto às duas lojas',
     ].map((m) => JSON.parse(m[1]));
     const article = schemas.find((s) => s['@type'] === 'BlogPosting');
     expect(article.datePublished).toBe(
-      novosGuias.includes(folder.name) ||
+      dezembro.includes(folder.name) ? '2026-12-22' : novosGuias.includes(folder.name) ||
         folder.name === 'hobbies-para-fazer-amigas'
         ? '2026-12-17'
         : folder.name === 'aplicativo-para-fazer-amigas'
@@ -381,5 +391,20 @@ test('capas dos artigos e miniaturas oferecem imagens para telas pequenas', asyn
       expect(cover).toContain('fetchpriority="high"');
       expect(cover).toMatch(/srcset="[^"]+ 400w, [^"]+ 680w/);
     }
+  }
+});
+
+test('guias ilustrados têm acesso pelo blog, capa publicada e entrada no RSS', async () => {
+  const blog = await html('blog/index.html');
+  const feed = await html('rss.xml');
+  for (const slug of dezembro) {
+    const route = '/blog/' + slug + '/';
+    const page = await html(route.slice(1) + 'index.html');
+    expect(blog).toContain('href="' + route + '"');
+    expect(feed).toContain('https://viajadoras.com' + route);
+    expect(page).toContain('Capa ilustrativa gerada por IA');
+    const image = page.match(/src="(\/images\/blog\/[^"]+-ilustracao.webp)"/);
+    expect(image).toBeTruthy();
+    expect((await readFile(new URL(image[1].slice(1), dist))).length).toBeGreaterThan(0);
   }
 });

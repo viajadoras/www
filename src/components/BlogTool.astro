@@ -13,7 +13,7 @@ const { activities } = Astro.props;
     <form data-tool-form novalidate>
       <div class="tool-fields">
         <label>O que fazer?
-          <input name="activity" list={activities ? 'atividades' : undefined} placeholder={activities ? 'Escolha ou digite um hobby' : undefined} value={activities ? '' : 'tomar um café'} maxlength="120" required />
+          <input name="activity" list={activities ? 'atividades' : undefined} placeholder={activities ? 'Escolha ou digite um programa' : undefined} value={activities ? '' : 'tomar um café'} maxlength="120" required />
         </label>
         {activities && <datalist id="atividades">{activities.map(activity => <option value={activity} />)}</datalist>}
         <label>Em qual lugar público?<input name="place" placeholder="um café na região central" maxlength="120" required /></label>

@@ -36,7 +36,9 @@ export default defineConfig({
         const path = new URL(item.url).pathname;
         if (postDates[path]) {
           item.lastmod = new Date(`${postDates[path]}T00:00:00-03:00`);
-        } else if (['/', '/blog/'].includes(path)) {
+        } else if (path === '/blog/') {
+          item.lastmod = new Date('2026-12-22T00:00:00-03:00');
+        } else if (path === '/') {
           item.lastmod = new Date('2026-12-17T00:00:00-03:00');
         } else if (['/ajuda/', '/grupo-para-viajar/', '/companhia-para-viajar/', '/viagens-para-mulheres/'].includes(path)) {
           item.lastmod = new Date('2026-12-16T00:00:00-03:00');

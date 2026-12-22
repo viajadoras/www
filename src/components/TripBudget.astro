@@ -1,0 +1,64 @@
+---
+const fields = [
+  ['days', 'Dias de viagem', 3],
+  ['nights', 'Noites pagas', 2],
+  ['fare', 'Ida e volta por pessoa', 240],
+  ['room', 'Diária do quarto inteiro', 180],
+  ['daily', 'Comida e transporte por dia por pessoa', 80],
+  ['extras', 'Passeios e extras por pessoa na viagem', 70],
+] as const;
+---
+<section class="blog-tool" id="ferramenta" aria-labelledby="budget-title">
+  <div class="tool-intro">
+    <p class="tool-label">Calculadora de viagem</p>
+    <h2 id="budget-title">Sozinha ou dividindo o quarto?</h2>
+    <p>Troque os valores de exemplo pelos seus, em reais. Use vírgula para centavos e digite sem separador de milhar.</p>
+  </div>
+  <form id="orcamento" autocomplete="off">
+    <div class="tool-fields">
+      {fields.map(([id,label,value],i) => <label>{label}{i>=2 ? ' (R$)' : ''}
+        <input id={id} value={value} required inputmode={i<2?'numeric':'decimal'}
+          pattern={i<2 ? (i===0?'[1-9][0-9]{0,2}':'[0-9]{1,3}') : '[0-9]{1,7}([,.][0-9]{1,2})?'}
+          title={i<2?'Digite a quantidade inteira, até 999.':'Exemplo válido em reais — 1200,50'} />
+      </label>)}
+    </div>
+    <div class="tool-result" aria-live="polite" aria-atomic="true">
+      <p id="solo-label">Total se você for sozinha</p>
+      <strong id="solo"></strong>
+      <p id="dupla"></p>
+      <span id="diferenca"></span>
+    </div>
+    <button class="tool-button" type="reset">Restaurar exemplo</button>
+  </form>
+  <p class="tool-hint">Só a hospedagem é dividida. A conta é feita neste aparelho.</p>
+  <noscript>Ative o JavaScript para calcular ou veja o exemplo abaixo.</noscript>
+</section>
+<script>
+  import { siteAction } from '../scripts/site-metrics';
+  const form = document.querySelector<HTMLFormElement>('#orcamento');
+  if (form) {
+    const output = (id:string, text:string) => {document.getElementById(id)!.textContent=text};
+    const read = (id:string) => (form.querySelector<HTMLInputElement>('#'+id)!).value.replace(',','.');
+    const cents = (id:string) => Math.round(Number(read(id))*100);
+    const money = (n:number) => (n/100).toLocaleString('pt-BR',{currency:'BRL',style:'currency'});
+    function calculate() {
+      const valid = form!.matches(':valid');
+      output('solo-label', valid ? 'Total se você for sozinha' : 'Confira os campos. Use pelo menos um dia e valores a partir de zero.');
+      if (!valid) {
+        for (const id of ['solo','dupla','diferenca']) output(id,'');
+        return;
+      }
+      const stay = Number(read('nights'))*cents('room');
+      const solo = cents('fare')+Number(read('days'))*cents('daily')+cents('extras')+stay;
+      const difference = Math.floor(stay/2);
+      output('solo',money(solo));
+      output('dupla','Em dupla, cerca de '+money(solo-difference)+' por pessoa.');
+      output('diferenca','Se ficar com o quarto todo, reserve mais '+money(difference)+'.');
+    }
+    form.addEventListener('input',calculate);
+    form.addEventListener('reset',()=>requestAnimationFrame(calculate));
+    form.addEventListener('submit',event=>event.preventDefault());
+    form.addEventListener('change',()=>siteAction('orcamento_editado','calculadora_viagem'),{once:true});
+    calculate();
+  }
+</script>
