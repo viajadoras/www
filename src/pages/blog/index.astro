@@ -69,6 +69,7 @@ const temas = [...new Set(Object.values(import.meta.glob<{frontmatter:{category:
   .destaque h2 { font:600 1.32rem/1.1 var(--font-display); }
   .destaque:hover h2 { text-decoration:underline; }
   .principal { min-height:12rem; }
+  .principal img { object-position:center top; }
   @media(min-width:640px){.principal { grid-row:span 2; }.principal h2 {font-size:2rem;}.principal div {padding:1.4rem;} }
   .tema { padding:.48rem .85rem; border:1px solid var(--color-secondary-300); border-radius:2rem; font-size:.875rem; }
   .tema[aria-pressed=true] { color:white; background:var(--color-primary-800); border-color:transparent; }
