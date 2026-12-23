@@ -16,6 +16,11 @@ const dezembro = [
   'o-que-fazer-no-aniversario-sozinha',
   'quanto-custa-viajar-sozinha',
 ];
+const dezembro23 = [
+  'hobbies-femininos',
+  'nao-tenho-amigas',
+  'onde-viajar-sozinha-em-janeiro',
+];
 const novosGuias = [
   'como-fazer-amigas-depois-dos-40-50-e-60',
   'vida-social-depois-da-separacao',
@@ -64,7 +69,7 @@ const posts1117 = [
 test('sitemap preserva só páginas públicas, com canonical único e metadados', async () => {
   const sitemap = await html('sitemap-0.xml');
   const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
-  expect(urls.length).toBe(42 + dezembro.length + brasil.length + novosGuias.length);
+  expect(urls.length).toBe(42 + dezembro.length + dezembro23.length + brasil.length + novosGuias.length);
   expect(urls).toContain(
     'https://viajadoras.com/blog/aplicativo-para-fazer-amigas/',
   );
@@ -86,7 +91,7 @@ test('sitemap preserva só páginas públicas, com canonical único e metadados'
   const blogLastmod = [
     ...sitemap.matchAll(/<loc>[^<]+\/blog\/([^<]+)\/<\/loc><lastmod>([\d-]+)/g),
   ];
-  expect(blogLastmod.length).toBe(29 + dezembro.length + brasil.length + novosGuias.length);
+  expect(blogLastmod.length).toBe(29 + dezembro.length + dezembro23.length + brasil.length + novosGuias.length);
   for (const [, slug, lastmod] of blogLastmod) {
     const post = await readFile(
       new URL(`../src/pages/blog/${slug}.md`, import.meta.url),
@@ -131,7 +136,7 @@ test('cada artigo tem capa própria, breadcrumb e acesso direto às duas lojas',
     ].map((m) => JSON.parse(m[1]));
     const article = schemas.find((s) => s['@type'] === 'BlogPosting');
     expect(article.datePublished).toBe(
-      dezembro.includes(folder.name) ? '2026-12-22' : novosGuias.includes(folder.name) ||
+      dezembro23.includes(folder.name) ? '2026-12-23' : dezembro.includes(folder.name) ? '2026-12-22' : novosGuias.includes(folder.name) ||
         folder.name === 'hobbies-para-fazer-amigas'
         ? '2026-12-17'
         : folder.name === 'aplicativo-para-fazer-amigas'
@@ -397,7 +402,7 @@ test('capas dos artigos e miniaturas oferecem imagens para telas pequenas', asyn
 test('guias ilustrados têm acesso pelo blog, capa publicada e entrada no RSS', async () => {
   const blog = await html('blog/index.html');
   const feed = await html('rss.xml');
-  for (const slug of dezembro) {
+  for (const slug of [...dezembro, ...dezembro23]) {
     const route = '/blog/' + slug + '/';
     const page = await html(route.slice(1) + 'index.html');
     expect(blog).toContain('href="' + route + '"');

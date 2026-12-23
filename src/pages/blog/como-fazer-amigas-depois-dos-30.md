@@ -60,6 +60,8 @@ Depois de uma separação, o sábado pode parecer longo demais. Um jeito de come
 
 Se as amigas de longa data mudaram de cidade ou de ritmo, veja [onde fazer amigas depois dos 40, 50 e 60](/blog/como-fazer-amigas-depois-dos-40-50-e-60/).
 
+Se a sensação é de recomeçar do zero, leia [não tenho amigas, o que fazer](/blog/nao-tenho-amigas/).
+
 ## Depois do primeiro café
 
 Retome uma coisa que ela contou. “Vi que abriram aquela exposição de fotografia que você comentou. Eu vou sábado, quer ir junto?” É um jeito de continuar a conversa sem recomeçar a apresentação.

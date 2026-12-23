@@ -19,7 +19,7 @@ summary:
 
 Se você quer passar a meia-noite na praia com uma multidão, comece por Copacabana. Prefere jantar e acordar cedo para passear? Procure uma pousada com ceia em Pirenópolis. Em Fortaleza, dá para combinar só um show com outra viajadora e manter o restante da viagem por sua conta.
 
-A virada já está resolvida? Veja também [onde passar o Carnaval sozinha em 2027](/blog/carnaval-2027-sozinha/), que cai de 6 a 9 de fevereiro.
+A virada já está resolvida? Veja também [onde passar o Carnaval sozinha em 2027](/blog/carnaval-2027-sozinha/), que cai de 6 a 9 de fevereiro. Se a folga é depois da virada, compare [lugares para viajar sozinha em janeiro](/blog/onde-viajar-sozinha-em-janeiro/).
 
 ## Rio de Janeiro para quem quer a festa na praia
 
@@ -43,11 +43,13 @@ Antes de abrir abas de passagem, escolha qual formato faz mais sentido para o se
 <li class="story-card"><span class="story-tag">3 · Fora do tumulto da praia</span><h3>Serra, cidade histórica ou destino diurno</h3><dl><dt>Como funciona</dt><dd>Em vez de disputar areia cheia na virada, você escolhe museus, parques ou cidades menores, onde o ritmo diurno domina.</dd><dt>Vantagem</dt><dd>Menos fila, deslocamento mais previsível e restaurantes mais tranquilos.</dd></dl></li>
 </ul>
 
+Vai ficar perto do mar? Veja [como ir à praia sozinha](/blog/como-ir-a-praia-sozinha/) e onde deixar o celular.
+
 Se você tende ao primeiro formato, o guia sobre [como encontrar outras viajadoras no destino](/blog/como-conhecer-viajantes-no-destino/) traz exemplos práticos para combinar um passeio sem abrir mão do seu roteiro. Se prefere dividir a viagem desde o embarque, passe antes pelo [checklist para alinhar expectativas com outra mulher](/blog/checklist-antes-de-viajar-com-outra-mulher/).
 
 ## Quanto posso gastar se a outra viajadora desistir?
 
-Faça a conta primeiro para você. Some a passagem de ida e volta, o quarto que conseguiria pagar sozinha, a alimentação e a volta da festa. O que sobrar do seu limite é o que cabe nos passeios. Compare duas datas com a mesma conta: uma diária mais barata pode perder a vantagem se o ônibus de volta custar mais naquele dia.
+Faça a conta primeiro para você, com a ajuda da [calculadora de viagem](/blog/quanto-custa-viajar-sozinha/). Some a passagem de ida e volta, o quarto que conseguiria pagar sozinha, a alimentação e a volta da festa. O que sobrar do seu limite é o que cabe nos passeios. Compare duas datas com a mesma conta: uma diária mais barata pode perder a vantagem se o ônibus de volta custar mais naquele dia.
 
 Imagine que sobrem R$ 120 do seu orçamento. Um passeio de R$ 80 por pessoa ainda cabe se a outra mulher desistir. Já um traslado de R$ 180 pelo carro cabe dividido entre duas, mas passa do seu limite se você tiver de pagar sozinha. Antes de reservar, perguntem ao prestador quem pode cancelar, até quando e quanto cada uma recupera. Se as duas confirmarem, a [calculadora de gastos entre amigas](/blog/como-dividir-gastos-viagem-entre-amigas/#ferramenta) ajuda a anotar quem pagou o quê.
 

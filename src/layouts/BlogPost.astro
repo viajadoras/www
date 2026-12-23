@@ -107,7 +107,7 @@ const displayDate = new Intl.DateTimeFormat('pt-BR', {
         <p class="story-category">{category}</p>
         <h1>{title}</h1>
         <p class="story-description">{description}</p>
-        {(originalImage.endsWith('-ilustracao.webp') || ['ceramica','cineclube','corrida'].includes(originalImage)) && <p class="mt-2 text-xs text-neutral-600">Capa ilustrativa gerada por IA</p>}
+        {(originalImage.endsWith('-ilustracao.webp') || originalImage === 'cineclube') && <p class="mt-2 text-xs text-neutral-600">Capa ilustrativa gerada por IA</p>}
         <p class="story-meta"><span>Equipe Viajadoras</span><time datetime={updated ?? date}>{updated && updated > date ? 'Atualizado em ' : ''}{displayDate}</time><span>{minutes} min de leitura</span></p>
         {tool && <a class="story-jump" href={toolLink}>{tool === 'budget' ? 'Calcular minha viagem' : packing ? 'Conferir minha mala' : tool === 'split' ? 'Organizar as despesas' : 'Montar meu convite'} <span aria-hidden="true">&nbsp;↓</span></a>}
         {tool && <a class="ml-3 inline-block py-3 text-sm underline" href="#texto">Ir direto ao texto</a>}

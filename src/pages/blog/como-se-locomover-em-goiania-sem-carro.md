@@ -5,8 +5,8 @@ seoTitle: 'Como se locomover em Goiânia sem carro'
 description: 'Três trajetos entre parques, praças e feiras de Goiânia. Veja quando ir a pé, como consultar o ônibus e onde conferir a volta no domingo.'
 category: Rolês na cidade
 date: '2026-12-09'
-image: '/images/blog/goiania-sem-carro.jpg'
-imageAlt: 'Três trajetos para combinar parques e feiras em Goiânia.'
+image: '/images/blog/goiania-sem-carro-ilustracao.webp'
+imageAlt: 'Mulher desce do ônibus ao lado de um parque com lago em Goiânia.'
 ---
 
 Para um passeio sem carro em Goiânia, comece pelo bairro. O Bosque dos Buritis e a Feira da Lua ficam perto o suficiente para combinar a pé. Para sair do Setor Bueno até a Feira do Sol, vale comparar o ônibus com a caminhada antes de marcar. Se o passeio termina à noite, consulte primeiro a volta.

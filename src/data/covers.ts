@@ -1,9 +1,6 @@
 import cinema from '../assets/images/afinidades/cine.webp';
-import caminhada from '../assets/images/afinidades/corrida.webp';
-import feiraCeramica from '../assets/images/afinidades/empreendedoras.webp';
 import { getImage } from 'astro:assets';
 import roda from '../assets/images/encontro/roda.jpg';
-import feira from '../assets/images/abertura/feira.webp';
 import show from '../assets/images/show-com-amigas.jpg';
 
 // Use a mesma capa horizontal nos cartões, no artigo e ao compartilhar.
@@ -27,9 +24,6 @@ const meetup = await getImage({
 
 export function coverUrl(path: string) {
   if (path === 'cineclube') return cinema.src;
-  if (path === 'corrida') return caminhada.src;
-  if (path === 'ceramica') return feiraCeramica.src;
-  if (path === 'feira') return feira.src;
   if (path === 'roda-pomar') return meetup.src;
   return path === 'show-com-amigas' ? festival.src : path;
 }
@@ -37,14 +31,13 @@ export function coverUrl(path: string) {
 // O arquivo da prévia social continua disponível no endereço original.
 // Para telas menores, deixe o Astro gerar e armazenar só as larguras usadas.
 const originals = import.meta.glob<ImageMetadata>(
-  ['/public/images/blog/cenas/*.jpg', '/public/images/blog/convites/*.jpg',
-   '/public/images/blog/*.webp', '/public/images/blog/goiania-sem-carro.jpg', '/public/images/sao-paulo.webp'],
+  ['/public/images/blog/cenas/*.jpg',
+   '/public/images/blog/*.webp', '/public/images/sao-paulo.webp'],
   { import: 'default', eager: true },
 );
 
 const byName = new Map([
-  ['cineclube', cinema], ['corrida', caminhada], ['ceramica', feiraCeramica],
-  ['feira', feira], ['roda-pomar', roda], ['show-com-amigas', show],
+  ['cineclube', cinema], ['roda-pomar', roda], ['show-com-amigas', show],
 ]);
 
 export async function coverSrcset(path: string, compact = false) {

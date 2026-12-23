@@ -5,8 +5,8 @@ seoTitle: 'Salvador sozinha com companhia na Barra ou no Pelourinho'
 description: 'Vai a Salvador e quer companhia só de dia? Compare duas manhãs na Barra e no Pelourinho e veja onde encontrar outras viajadoras.'
 category: Viajar sozinha
 date: '2026-12-13'
-image: '/images/blog/cenas/destinos-para-primeira-viagem-sozinha-brasil-chegada.jpg'
-imageAlt: 'Viajadora desce de um ônibus em uma rua de fachadas coloridas.'
+image: '/images/blog/salvador-sozinha-ilustracao.webp'
+imageAlt: 'Mulher caminha pela orla da Barra com o Farol da Barra ao fundo.'
 cta:
   - 'Vai à Bahia em janeiro?'
   - 'Registre Salvador e o mês na aba Viagens. No grupo da Bahia, diga em que dias você estará na cidade.'

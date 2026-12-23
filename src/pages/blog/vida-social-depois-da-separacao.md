@@ -5,10 +5,10 @@ seoTitle: 'Como fazer amigas e voltar a sair depois da separação'
 description: 'O que fazer com os convites do grupo em comum, como chamar uma amiga de quem você se afastou e onde conhecer gente nova sem precisar contar sua história.'
 category: Rolês na cidade
 date: '2026-12-17'
-image: 'corrida'
+image: '/images/blog/recomeco-ilustracao.webp'
 imageWidth: 1200
 imageHeight: 630
-imageAlt: 'Grupo de mulheres participa de uma corrida à beira de um lago.'
+imageAlt: 'Mulher é recebida por outras alunas em uma aula de dança.'
 tool: invite
 contentFirst: true
 activities:

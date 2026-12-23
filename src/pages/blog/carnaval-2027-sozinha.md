@@ -6,10 +6,10 @@ description: 'Recife, Salvador, Rio, Belo Horizonte ou uma cidade tranquila? Com
 category: Companhia para viajar
 date: '2026-12-13'
 updated: '2026-12-23'
-image: '/images/blog/carnaval-2027.webp'
-imageWidth: 720
-imageHeight: 480
-imageAlt: 'Viajadora caminha entre as fachadas coloridas de Olinda.'
+image: '/images/blog/carnaval-ilustracao.webp'
+imageWidth: 1200
+imageHeight: 630
+imageAlt: 'Três mulheres fantasiadas em um bloco de rua nas ladeiras de Olinda.'
 cta:
   - 'Em qual cidade você vai passar o Carnaval?'
   - 'Procure o destino e o mês da viagem no Viajadoras. Se ainda estiver decidindo, peça dicas na comunidade.'

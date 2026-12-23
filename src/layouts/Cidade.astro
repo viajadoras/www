@@ -8,13 +8,13 @@ import InviteFriend from '../components/InviteFriend.astro';
 import Cidades from '../components/Cidades.astro';
 interface Props {
   frontmatter: {
-    nome:string; em:string; dica:string; title:string; description:string; image:string; date:string;
+    nome:string; em:string; dica:string; title:string; description:string; image:string; imageAlt:string; date:string;
     programas: {nome:string; lugar:string; como:string; convite:string; fonte:string; url:string}[];
   }
 }
 const f=Astro.props.frontmatter;
 ---
-<Base title={f.title+' | Viajadoras'} description={f.description} ogImage={f.image} ogImageAlt={f.title} ogType="article" downloadHref="#baixar">
+<Base title={f.title+' | Viajadoras'} description={f.description} ogImage={f.image} ogImageAlt={f.imageAlt} ogType="article" downloadHref="#baixar">
   <BlogMetadata slot="head" title={f.title} description={f.description} date={f.date} image={f.image}/>
   <article class="container max-w-5xl space-y-8 py-7 sm:space-y-10 sm:py-10">
     <header class="grid items-center gap-6 lg:grid-cols-[1fr_18rem]">
@@ -26,9 +26,10 @@ const f=Astro.props.frontmatter;
         {f.programas.map((p,i)=><a class="inline-flex min-h-11 items-center rounded-full bg-teal-900 px-4 py-2 font-semibold text-white hover:bg-teal-800" href={'#ideia-'+(i+1)}>{p.lugar} ↓</a>)}
       </nav>
       </div>
-      <aside class="rounded-2xl bg-secondary-100 lg:overflow-hidden">
-        <img src={f.image} loading="lazy" srcset={await coverSrcset(f.image)} sizes="auto, 50vw" alt="" width="1200" height="630" class="hidden w-full lg:block" />
+      <aside class="overflow-hidden rounded-2xl bg-secondary-100">
+        <img src={f.image} loading="lazy" srcset={await coverSrcset(f.image)} sizes="(min-width:1024px) 288px, calc(100vw - 32px)" alt={f.imageAlt} width="1200" height="630" class="w-full" />
         <div class="px-5 py-3">
+          <p class="mb-2 text-xs text-neutral-600">Capa ilustrativa gerada por IA</p>
           <p class="font-semibold text-primary-900">Quer decidir com uma amiga?</p>
           <InviteFriend kind="guia" escolhas={f.programas.map(p=>p.lugar)} />
         </div>

@@ -5,10 +5,10 @@ seoTitle: '8 hobbies para fazer amigas e como convidar alguém'
 description: 'De uma caminhada no parque a uma aula de dança, veja como encontrar companhia para seus hobbies. Adapte os convites de leitura, música, fotografia e outros rolês.'
 category: Rolês na cidade
 date: '2026-12-17'
-image: 'feira'
-imageWidth: 960
-imageHeight: 640
-imageAlt: 'Três mulheres conversam junto a uma banca de frutas na feira.'
+image: '/images/blog/hobbies-ilustracao.webp'
+imageWidth: 1200
+imageHeight: 630
+imageAlt: 'Quatro mulheres dividem uma mesa com crochê, câmera, jogo e livro.'
 tool: invite
 contentFirst: true
 activities:

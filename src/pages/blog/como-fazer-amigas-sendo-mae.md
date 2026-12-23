@@ -5,10 +5,10 @@ seoTitle: 'Como fazer amigas sendo mãe, com ou sem os filhos'
 description: 'Ideias para encontrar outras mulheres com os filhos por perto ou aproveitar uma folga só sua. Veja como marcar uma saída e o que dizer se precisar cancelar.'
 category: Rolês na cidade
 date: '2026-12-17'
-image: 'ceramica'
+image: '/images/blog/maes-ilustracao.webp'
 imageWidth: 1200
 imageHeight: 630
-imageAlt: 'Mulheres observam peças de cerâmica na banca de uma artesã.'
+imageAlt: 'Duas mães conversam em um banco de parque enquanto as crianças brincam.'
 tool: invite
 contentFirst: true
 activities:
