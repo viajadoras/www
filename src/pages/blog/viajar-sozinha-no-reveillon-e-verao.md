@@ -19,6 +19,8 @@ summary:
 
 Se você quer passar a meia-noite na praia com uma multidão, comece por Copacabana. Prefere jantar e acordar cedo para passear? Procure uma pousada com ceia em Pirenópolis. Em Fortaleza, dá para combinar só um show com outra viajadora e manter o restante da viagem por sua conta.
 
+A virada já está resolvida? Veja também [onde passar o Carnaval sozinha em 2027](/blog/carnaval-2027-sozinha/), que cai de 6 a 9 de fevereiro.
+
 ## Rio de Janeiro para quem quer a festa na praia
 
 Em Copacabana, escolha primeiro como vai voltar para a hospedagem. Para a virada de 31 de dezembro de 2026, o MetrôRio anuncia passaporte especial das 19h à meia-noite e da meia-noite às 5h. A ida tem faixa de embarque e a volta exige pulseira. Se for encontrar alguém, combinem a saída da estação e um horário antes de chegar à areia. [Festa em Copacabana, pela Riotur](https://riotur.rio/wp-content/uploads/2026/11/REVEILLON-EM-DADOS_2026-2027.pdf) · [Compra e retirada da pulseira no MetrôRio](https://www.metrorio.com.br/reveillon/)
