@@ -2,7 +2,7 @@
 import { company, contactEmail } from '../data/site';
 import Base from '../layouts/Base.astro';
 
-const updatedAt = '22 de dezembro de 2026';
+const updatedAt = '24 de dezembro de 2026';
 const contactHref = `mailto:${contactEmail}`;
 ---
 <Base
@@ -144,7 +144,7 @@ const contactHref = `mailto:${contactEmail}`;
             <div class="rounded-2xl border border-neutral-200 bg-white p-6">
               <h3 class="text-xl font-semibold text-neutral-900">3.7 Uso e diagnóstico no app</h3>
               <p class="mt-4">
-                A partir da versão 1.5.2, você pode escolher o que enviar em
+                A partir da versão 1.5.2, você pode escolher o que enviar em{' '}
                 <strong>Perfil → Configurações → Uso e diagnóstico</strong>.
                 Nas versões mais recentes, você também pode ligar as duas de uma vez no cadastro ou no pedido que aparece na tela inicial.
                 As duas opções começam desligadas e você pode mudar cada uma a qualquer momento, por aparelho.
@@ -160,29 +160,51 @@ const contactHref = `mailto:${contactEmail}`;
               </p>
             </div>
 
-            <div class="rounded-2xl border border-neutral-200 bg-white p-6">
-              <h3 class="text-xl font-semibold text-neutral-900">3.8 Conversas com a Vivi</h3>
+            <div id="vivi" class="rounded-2xl border border-neutral-200 bg-white p-6">
+              <h3 class="text-xl font-semibold text-neutral-900">3.8 Vivi, a IA do app</h3>
               <p class="mt-4">
-                A Vivi é a assistente de inteligência artificial do app e usa a tecnologia da OpenAI. Para ela responder, enviamos à OpenAI:
+                A Vivi é a inteligência artificial do app. Ela fica ativa quando você toca em <strong>Aceitar tudo</strong>{' '}
+                (ou em <strong>Quero</strong>, se já tem conta). Se recusar, você usa o app normalmente, com a Vivi desligada.
+                Em <strong>Perfil → Configurações</strong>, três chaves controlam a Vivi, e você muda quando quiser:
               </p>
               <ul class="mt-4 ml-6 list-disc space-y-2">
-                <li>o que você escreve para ela e o histórico daquela conversa;</li>
-                <li>seu primeiro nome, cidade e estado do perfil, interesses, estilo de viagem, o que você procura e viagens registradas;</li>
-                <li>o que ela consulta no app para te ajudar, como grupos, encontros, planos e dados que outras viajadoras já mostram no perfil;</li>
-                <li>pedidos de companhia que você escreve em grupos gerais, quando os Avisos da Vivi estão ligados, para ela te procurar com ideias.</li>
+                <li><strong>Vivi ativa:</strong> liga ou desliga a Vivi;</li>
+                <li><strong>Vivi lê meus grupos:</strong> permite que ela leia o que você escreve nos grupos. Ao desligar, apagamos o texto que estiver guardado para isso;</li>
+                <li><strong>Vivi pode me chamar:</strong> permite que ela comece conversas e mande avisos.</li>
               </ul>
               <p class="mt-4">
-                Não enviamos nome civil, data de nascimento, e-mail, selfie, documentos nem localização precisa do seu cadastro.
-                Suas conversas privadas com outras viajadoras também não são enviadas.
+                Ela usa dados do seu perfil, suas viagens e interesses, o que você escreve para ela e o que escreve nos grupos.
+                Ela não lê suas conversas privadas com outras viajadoras.
               </p>
               <p class="mt-4">
-                A partir da versão 1.5.3, o app pede sua autorização antes do primeiro envio. Você pode retirá-la em
-                <strong>Perfil → Configurações → Vivi</strong>, e apagar uma conversa na própria tela da Vivi.
-                Em versões anteriores, você pode desligar os Avisos da Vivi em Configurações e não usar a conversa.
+                Dois provedores recebem esses dados, fora do Brasil (transferência internacional):
+              </p>
+              <ul class="mt-4 ml-6 list-disc space-y-2">
+                <li>
+                  <strong>OpenAI</strong>, para a conversa com a Vivi: o que você escreve para ela e o histórico da conversa;
+                  primeiro nome, cidade, estado, interesses, estilo de viagem, o que você procura e suas viagens; o que ela consulta
+                  no app para te ajudar, como grupos, encontros, planos e perfis; e, quando ela te procura por causa de uma
+                  mensagem sua em um grupo, o texto que você escreveu ali;
+                </li>
+                <li>
+                  <strong>TypeSafe</strong>, para analisar as mensagens dos grupos e ver quem a Vivi pode ajudar. Ela recebe
+                  o texto, com números no lugar dos nomes de quem escreveu. Nomes citados dentro das mensagens continuam no texto.
+                </li>
+              </ul>
+              <p class="mt-4">
+                Dos grupos, só enviamos o texto de quem autorizou a leitura. O texto guardado para essa análise é apagado em até 48 horas.
+                Não enviamos nome civil, data de nascimento, e-mail, selfie, documentos nem localização precisa do seu cadastro.
+                Mesmo com a Vivi desligada, o que você mostra no perfil pode aparecer nas sugestões dela a outras viajadoras e,
+                para isso, ser enviado à OpenAI.
+              </p>
+              <p class="mt-4">
+                Você pode apagar uma conversa na própria tela da Vivi. Em versões anteriores do app, essas opções aparecem como{' '}
+                <strong>Conversar com a Vivi</strong> e <strong>Avisos da Vivi</strong>. Versões anteriores à 1.5.3 não pedem
+                autorização: nelas, desligue os Avisos da Vivi e não use a conversa.
               </p>
               <p class="mt-4">
                 Segundo a OpenAI, os dados recebidos por esse serviço não são usados para treinar modelos, por padrão, e podem ficar guardados
-                por até 30 dias para identificar abuso, ou por mais tempo quando a lei exigir.
+                por até 30 dias para identificar abuso, ou por mais tempo quando a lei exigir.{' '}
                 <a href="https://developers.openai.com/api/docs/guides/your-data" class="font-medium text-primary-700 underline underline-offset-2">Veja como a OpenAI trata esses dados.</a>
               </p>
             </div>
@@ -254,7 +276,7 @@ const contactHref = `mailto:${contactEmail}`;
           <h2 class="mb-4 text-2xl font-bold text-neutral-900">6. Com quem podemos compartilhar</h2>
           <ul class="space-y-2 ml-6 list-disc">
             <li>provedores de infraestrutura, armazenamento, autenticação e envio de notificações necessários para operar o serviço;</li>
-            <li>a OpenAI, para a Vivi responder, nas condições descritas na seção 3.8;</li>
+            <li>a OpenAI e a TypeSafe, para a Vivi funcionar, nas condições descritas na seção 3.8;</li>
             <li>ferramentas de medição e analytics usadas no site e em campanhas;</li>
             <li>quem receber o link de compartilhamento de localização que você criar, nas condições descritas na seção 5;</li>
             <li>autoridades públicas, quando houver obrigação legal, ordem judicial ou necessidade de defesa de direitos.</li>
@@ -366,8 +388,9 @@ const contactHref = `mailto:${contactEmail}`;
           <h2 class="mb-4 text-2xl font-bold text-neutral-900">10. Transferências internacionais, idade mínima e mudanças</h2>
           <p class="mb-4">
             Parte da infraestrutura pode envolver provedores com operação fora
-            do Brasil. Quando isso acontecer, buscamos utilizar parceiros e
-            medidas compatíveis com as exigências legais aplicáveis.
+            do Brasil, como a OpenAI e a TypeSafe, usadas pela Vivi. Quando isso
+            acontecer, buscamos utilizar parceiros e medidas compatíveis com as
+            exigências legais aplicáveis.
           </p>
           <p>
             A plataforma é destinada a maiores de 18 anos. Se identificarmos uso
