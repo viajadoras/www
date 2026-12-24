@@ -5,9 +5,9 @@ import AppStoreBadges from '../components/AppStoreBadges.astro';
 import { company, contactEmail, funding } from '../data/site';
 import Base from '../layouts/Base.astro';
 
-const title = 'Sobre o Viajadoras: quem somos e dados da empresa';
+const title = 'Sobre o Viajadoras: quem somos e se o app é confiável';
 const description =
-  'Conheça o Viajadoras, app de amizade e viagens que reúne mulheres de todo o Brasil. Veja quem fundou o app, quem apoia o projeto e os dados da empresa.';
+  'Conheça o Viajadoras, app de amizade e viagens que reúne mulheres de todo o Brasil. Veja quem fundou, como verificamos quem entra e os dados da empresa.';
 const foundingDate = new Date(
   `${company.foundingDate}T12:00:00-03:00`,
 ).toLocaleDateString('pt-BR');
@@ -28,6 +28,29 @@ const features = [
   [
     'Só mulheres, com selfie verificada',
     'A equipe analisa a selfie de quem entra e modera denúncias e bloqueios.',
+  ],
+];
+
+const trust = [
+  [
+    'Quem está por trás?',
+    `A empresa ${company.legalName}, CNPJ ${company.cnpj}, com sede em Goiânia. O projeto foi selecionado no programa ${funding.program}. O primeiro encontro presencial aconteceu em 5 de dezembro de 2026, em Goiânia.`,
+  ],
+  [
+    'Como vocês verificam quem entra?',
+    'Cada mulher envia uma selfie pelo app, e a equipe analisa antes de liberar a comunidade. É preciso ter pelo menos 18 anos.',
+  ],
+  [
+    'O que a verificação não faz?',
+    'Ela não consulta antecedentes nem garante o comportamento de ninguém. Por isso, converse antes, marque o primeiro encontro em lugar público e avise alguém de confiança.',
+  ],
+  [
+    'E se alguém me incomodar?',
+    'Você pode bloquear a pessoa e enviar uma denúncia pela própria conversa. A moderação analisa cada denúncia.',
+  ],
+  [
+    'É pago? Dá para sair?',
+    'O app é gratuito para as usuárias. Você pode excluir a conta em Perfil, Configurações, Excluir minha conta.',
   ],
 ];
 
@@ -79,6 +102,21 @@ const companyData = [
         </li>
       ))}
     </ul>
+  </section>
+
+  <section id="confiavel" aria-labelledby="titulo-confiavel" class="mx-auto grid max-w-6xl scroll-mt-24 gap-8 px-5 pb-14 sm:px-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16 lg:pb-20">
+    <div>
+      <h2 id="titulo-confiavel" class="font-display text-4xl text-primary-900">O Viajadoras é confiável?</h2>
+      <p class="mt-4 text-neutral-700">É um app novo, de uma empresa com CNPJ e apoio público. Veja o que fazemos e até onde vai a nossa verificação, para você decidir com calma.</p>
+    </div>
+    <dl class="divide-y divide-secondary-200 border-y border-secondary-200">
+      {trust.map(([question, answer]) => (
+        <div class="py-4">
+          <dt class="text-lg font-semibold text-neutral-900">{question}</dt>
+          <dd class="mt-2 leading-relaxed text-neutral-700">{answer}</dd>
+        </div>
+      ))}
+    </dl>
   </section>
 
   <section aria-labelledby="o-que-oferece" class="bg-teal-900 text-white">

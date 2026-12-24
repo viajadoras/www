@@ -1,90 +1,149 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: 'Onde passar o Réveillon sozinha em 2027'
-seoTitle: 'Onde passar o Réveillon sozinha em 2027'
-description: 'Copacabana para a festa, Pirenópolis para uma ceia tranquila ou Fortaleza para encontrar companhia no show. Veja como escolher e organizar a volta.'
+title: 'Onde passar o Réveillon sozinha em 2027: 9 lugares'
+seoTitle: 'Onde passar o Réveillon sozinha em 2027: 9 lugares'
+description: 'Festa de graça com volta fácil, ceia tranquila ou pé na areia? Veja o que já está confirmado em 9 lugares e como voltar para casa depois da meia-noite.'
 category: Companhia para viajar
 date: '2026-11-17'
-updated: '2026-12-13'
+updated: '2026-12-24'
 image: '/images/blog/cenas/viajar-sozinha-no-reveillon-e-verao.jpg'
 imageAlt: 'Uma viajadora adulta contempla os fogos de réveillon na orla brasileira junto de outras pessoas.'
 cta:
-  - 'Quer companhia só para a ceia?'
-  - 'Publique o destino e as datas no Viajadoras. Convide outra viajadora para jantar no dia 31 e siga com o seu roteiro no dia seguinte.'
+  - 'Quer companhia só para a virada?'
+  - 'Registre o destino no Viajadoras e pergunte no grupo quem vai estar lá no dia 31. Dá para combinar só a ceia ou os fogos e seguir com o seu roteiro no dia seguinte.'
 summary:
-  - 'Você não precisa desistir das férias porque as amigas não têm a mesma folga: escolha o formato antes do destino.'
-  - 'Alta temporada concentra golpes de hospedagem falsa: confira CNPJ no Pix e o Cadastur antes de transferir.'
-  - 'Dá para manter sua reserva individual e combinar apenas a ceia, uma praia ou um passeio pelo Viajadoras.'
+  - 'Quer festa de graça e volta de metrô ou ônibus? São Paulo e Recife têm o esquema mais simples para quem está sozinha.'
+  - 'Quer praia e multidão? Vá de Copacabana, mas compre antes o passaporte do metrô, que tem vagas por horário.'
+  - 'Quer sossego? Pirenópolis, com ceia na própria pousada, ou uma noite boa em casa.'
 ---
 
-Se você quer passar a meia-noite na praia com uma multidão, comece por Copacabana. Prefere jantar e acordar cedo para passear? Procure uma pousada com ceia em Pirenópolis. Em Fortaleza, dá para combinar só um show com outra viajadora e manter o restante da viagem por sua conta.
+Passar o Réveillon sozinha dá certo quando você resolve uma coisa antes de todas as outras: **como vai voltar depois da meia-noite**. Por isso esta lista não traz só a festa. Ela diz o que já foi confirmado para 31 de dezembro de 2026 e o que muda para quem vai sem companhia.
 
-A virada já está resolvida? Veja também [onde passar o Carnaval sozinha em 2027](/blog/carnaval-2027-sozinha/), que cai de 6 a 9 de fevereiro. Se a folga é depois da virada, compare [lugares para viajar sozinha em janeiro](/blog/onde-viajar-sozinha-em-janeiro/).
+| Lugar | Vá se você quer | Como voltar |
+| --- | --- | --- |
+| São Paulo | Show de graça e metrô a noite toda | Metrô Brigadeiro ou Paraíso |
+| Recife | Festa na praia até de manhã | Ônibus expresso, R$ 25 ida e volta |
+| Rio de Janeiro | Fogos em Copacabana | Metrô com passaporte comprado antes |
+| Salvador | Cinco noites de show | Combine o transporte antes de sair |
+| Fortaleza | Praia e show no mesmo lugar | A pé, se ficar perto de Iracema |
+| Florianópolis | Virada menor, na Lagoa | A pé, se ficar na Lagoa |
+| Balneário Camboriú | Fogos na praia e ônibus de graça | Ônibus gratuito ou a pé |
+| Belo Horizonte | Festa de praça que acaba cedo | A pé ou carro por aplicativo |
+| Pirenópolis | Ceia e silêncio | Já está na pousada |
 
-## Rio de Janeiro para quem quer a festa na praia
+Consultamos as programações em 24 de dezembro de 2026. Confira de novo no dia, porque horário e bloqueio de rua mudam.
 
-Em Copacabana, escolha primeiro como vai voltar para a hospedagem. Para a virada de 31 de dezembro de 2026, o MetrôRio anuncia passaporte especial das 19h à meia-noite e da meia-noite às 5h. A ida tem faixa de embarque e a volta exige pulseira. Se for encontrar alguém, combinem a saída da estação e um horário antes de chegar à areia. [Festa em Copacabana, pela Riotur](https://riotur.rio/wp-content/uploads/2026/11/REVEILLON-EM-DADOS_2026-2027.pdf) · [Compra e retirada da pulseira no MetrôRio](https://www.metrorio.com.br/reveillon/)
+## 1. São Paulo: a volta mais fácil
 
-## Pirenópolis para jantar e dormir na mesma pousada
+A festa da Avenida Paulista é gratuita, começa às 13h e tem Lauana Prado, Joelma, Jão, Alcione e uma roda de pagode com Péricles na hora da virada. Os fogos duram 16 minutos e são silenciosos. [Programação da Prefeitura de São Paulo](https://prefeitura.sp.gov.br/web/se/w/r%C3%A9veillon-da-paulista-ter%C3%A1-14-horas-de-shows-e-16-minutos-de-queima-de-fogos-silenciosos)
 
-Se o que você quer é sossego, pergunte se a pousada terá música até tarde, se serve ceia para uma pessoa e quanto cobra além da diária. Jantar onde você dorme resolve a volta da madrugada. Para o dia seguinte, reserve a manhã para caminhar pelo centro histórico e confirme o funcionamento do restaurante onde pretende almoçar. [Guia de Pirenópolis da Goiás Turismo](https://goias.gov.br/turismo/pirenopolis/)
+**Cuidado com a estação.** O palco fica perto da Consolação, mas essa estação fecha às 10h do dia 31. A Trianon-Masp fecha às 15h. Use **Brigadeiro ou Paraíso**, que ficam abertas a madrugada toda para entrar e sair. Nas outras, dá para embarcar até as 2h. Depois disso, elas abrem só para quem desembarca. [Horários do metrô no Réveillon](https://www.metrocptm.com.br/linhas-do-metro-terao-operacao-especial-para-o-final-de-ano-confira-o-que-muda)
 
-## Fortaleza para combinar só o show
+Se for encontrar alguém, marque na Brigadeiro e não "na frente do Masp".
 
-A prefeitura anunciou shows gratuitos em três locais. Quem vai pela primeira vez pode combinar o encontro no Aterro da Praia de Iracema e escolher hospedagem a partir dele. Antes de sair, confirmem o palco, um ponto de encontro fora da multidão e até onde cada uma vai na volta. Se precisar de carro, pergunte à hospedagem onde será possível embarcar com os bloqueios do dia. [Programação da Prefeitura de Fortaleza](https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-anuncia-atracoes-do-reveillon-2027-e-projeta-movimentacao-economica-de-r-6-8-bilhoes-para-o-periodo)
+## 2. Recife: ônibus direto do shopping para a praia
 
-## Três jeitos de tirar a viagem de fim de ano do papel
+Na Praia do Pina, os shows começam às 17h do dia 31 e vão até as 6h30. [Guia do Réveillon do Recife, no g1](https://g1.globo.com/pe/pernambuco/noticia/2026/12/22/virada-recife-2027-tera-onibus-expresso-bloqueios-no-transito-e-plantao-de-saude-confira-servicos-e-programacao-do-reveillon.ghtml)
 
-Antes de abrir abas de passagem, escolha qual formato faz mais sentido para o seu bolso e para a sua energia neste verão.
+O que ajuda quem está sozinha é o Expresso Réveillon. Ele sai dos shoppings RioMar, Recife, Tacaruna e Plaza, das 17h às 6h, e a pulseira de ida e volta custa R$ 25. Você embarca no shopping e não precisa disputar carro na madrugada. [Operação da Virada Recife, no Diário Oficial](https://dome-backend.app.emprel.gov.br/api/publico/edicoes/4036/pdf?baixar=true&v=6a237992f4d5)
 
-<ul class="story-cards">
-<li class="story-card"><span class="story-tag">1 · Autonomia com companhia pontual</span><h3>Cada uma na sua reserva, juntas no passeio</h3><dl><dt>Como funciona</dt><dd>Você escolhe seu voo e sua pousada sozinha, e combina um café, praia ou jantar com outra viajadora que já estará na mesma cidade.</dd><dt>Vantagem</dt><dd>Se alguém desistir ou mudar de horário, sua viagem continua intacta.</dd></dl></li>
-<li class="story-card"><span class="story-tag">2 · Grupo pequeno desde a saída</span><h3>Duas a quatro mulheres alinhadas antes</h3><dl><dt>Como funciona</dt><dd>Vocês definem destino, teto de gasto e tipo de hospedagem juntas antes de fechar reserva.</dd><dt>Atenção</dt><dd>No verão, preços sobem rápido; defina um prazo curto para confirmar quem vai de verdade.</dd></dl></li>
-<li class="story-card"><span class="story-tag">3 · Fora do tumulto da praia</span><h3>Serra, cidade histórica ou destino diurno</h3><dl><dt>Como funciona</dt><dd>Em vez de disputar areia cheia na virada, você escolhe museus, parques ou cidades menores, onde o ritmo diurno domina.</dd><dt>Vantagem</dt><dd>Menos fila, deslocamento mais previsível e restaurantes mais tranquilos.</dd></dl></li>
-</ul>
+## 3. Rio de Janeiro: compre a volta antes da ida
 
-Vai ficar perto do mar? Veja [como ir à praia sozinha](/blog/como-ir-a-praia-sozinha/) e onde deixar o celular.
+Copacabana é a virada clássica, com fogos no mar e muita gente. Para chegar e sair de metrô entre 19h do dia 31 e 5h do dia 1º, só vale o **Passaporte Réveillon 2027**. Cartão comum e pagamento por aproximação não funcionam nesse período. Ele é vendido por faixa de horário, até 31 de dezembro, e pode esgotar. [Regras do MetrôRio](https://www.metrorio.com.br/reveillon/)
 
-Se você tende ao primeiro formato, o guia sobre [como encontrar outras viajadoras no destino](/blog/como-conhecer-viajantes-no-destino/) traz exemplos práticos para combinar um passeio sem abrir mão do seu roteiro. Se prefere dividir a viagem desde o embarque, passe antes pelo [checklist para alinhar expectativas com outra mulher](/blog/checklist-antes-de-viajar-com-outra-mulher/).
+O metrô sugere a estação Siqueira Campos para a ida e para a volta. Se não conseguir o passaporte, uma saída é ficar em Copacabana, Ipanema ou Leme e voltar andando. Não achou hospedagem que caiba no bolso? Veja os fogos de outro bairro e deixe a praia para o dia 1º. O guia do [Rio sozinha](/blog/rio-de-janeiro-sozinha-mulher/) ajuda com o resto da viagem.
 
-## Quanto posso gastar se a outra viajadora desistir?
+## 4. Salvador: cinco noites para escolher a sua
 
-Faça a conta primeiro para você, com a ajuda da [calculadora de viagem](/blog/quanto-custa-viajar-sozinha/). Some a passagem de ida e volta, o quarto que conseguiria pagar sozinha, a alimentação e a volta da festa. O que sobrar do seu limite é o que cabe nos passeios. Compare duas datas com a mesma conta: uma diária mais barata pode perder a vantagem se o ônibus de volta custar mais naquele dia.
+O Festival Virada vai de 30 de dezembro a 3 de janeiro, de graça, na Boca do Rio. No dia 31 tem Parangolé, Jorge e Mateus, Ivete Sangalo, Dennis e Bell Marques. No dia 3, Daniela Mercury e BaianaSystem. [Programação da Prefeitura de Salvador](https://secult.salvador.ba.gov.br/festival-virada-salvador-2027-tera-mais-de-100-horas-de-musica-entre-30-de-dezembro-e-3-de-janeiro-confira-programacao)
 
-Imagine que sobrem R$ 120 do seu orçamento. Um passeio de R$ 80 por pessoa ainda cabe se a outra mulher desistir. Já um traslado de R$ 180 pelo carro cabe dividido entre duas, mas passa do seu limite se você tiver de pagar sozinha. Antes de reservar, perguntem ao prestador quem pode cancelar, até quando e quanto cada uma recupera. Se as duas confirmarem, a [calculadora de gastos entre amigas](/blog/como-dividir-gastos-viagem-entre-amigas/#ferramenta) ajuda a anotar quem pagou o quê.
+Se a noite do dia 31 parece demais para ir sozinha, vá no dia 2 ou 3 e passe a virada em um lugar menor. A Boca do Rio fica longe da Barra e do Pelourinho, então escolha a hospedagem pensando em qual dos dois lados você vai ficar mais tempo. Para os outros dias, veja [Salvador sozinha](/blog/salvador-sozinha/).
 
-## E a noite do dia 31 sozinha?
+## 5. Fortaleza: hospedagem e show no mesmo bairro
 
-Na prática, o desconforto maior costuma estar nas três horas da virada, não na viagem inteira. Três decisões deixam essa noite bem mais leve:
+A festa gratuita acontece nos dias 30 e 31, no Aterro da Praia de Iracema. No dia 30 há palcos também em outros dois pontos da cidade. [Programação da Prefeitura de Fortaleza](https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-anuncia-atracoes-do-reveillon-2027-e-projeta-movimentacao-economica-de-r-6-8-bilhoes-para-o-periodo)
 
-1. **Resolva a volta antes da ida.** Em noite de Réveillon, ruas fecham para carros, o sinal de celular oscila perto da praia e corridas por aplicativo ficam caras ou demoradas. Priorize fazer a noite a pé perto da sua hospedagem ou com traslado já contratado na ida e na volta.
-2. **Prefira lugares com mesa ou ingresso nominal.** Ceia da própria pousada, restaurante com reserva antecipada ou quiosque com área delimitada evitam que você fique procurando lugar de última hora na rua cheia. Confirme direto com o estabelecimento o que está incluído e até que horas vai.
-3. **Guarde o melhor para a manhã do dia 1º.** Acordar cedo enquanto a cidade ainda dorme, caminhar pela orla ou fazer um passeio com guia logo pela manhã transforma o feriado a seu favor.
+Quem fica em Iracema ou no Meireles pode ir a pé. Antes de reservar, abra o mapa e conte quantos minutos de caminhada são até o Aterro. Se for de carro, pergunte à hospedagem onde dá para embarcar com as ruas fechadas.
 
-## Antes do Pix: 7 checagens contra falsa reserva de verão
+## 6. Florianópolis: troque o palco grande pela Lagoa
 
-Entre novembro e janeiro aumentam os anúncios falsos de casas de temporada e pousadas nas redes sociais: o perfil copia fotos reais de um local que existe, oferece desconto abaixo da média para fechar "só hoje" pelo WhatsApp e pede Pix para conta de pessoa física. Antes de transferir qualquer sinal, passe por esta lista:
+A Beira-Mar Norte tem Ana Castela e a cascata de fogos na ponte. Mas quem está sozinha pode gostar mais da **Lagoa da Conceição**, que terá DJ às 20h, samba às 21h30 e fogos à meia-noite. É a mesma cidade, em um bairro cheio de bar e restaurante. [Programação dos quatro pontos](https://ocp.news/entretenimento/show-de-fogos-cascata-na-ponte-e-ana-castela-saiba-como-sera-o-reveillon-de-florianopolis)
+
+Fique hospedada no bairro onde vai virar o ano. Atravessar a ilha de madrugada, na alta temporada, é o que costuma estragar a noite.
+
+## 7. Balneário Camboriú: fogos e ônibus gratuito
+
+São 15 minutos de fogos, disparados de nove balsas na Praia Central. [Prefeitura de Balneário Camboriú](https://www.bc.sc.gov.br/noticia/45291) O ônibus da cidade é gratuito e roda com quatro linhas a partir das 8h do dia 31. Os acessos à Avenida Brasil, perto da orla, fecham para carros. [Trânsito e transporte na virada](https://www.bc.sc.gov.br/noticia/45197)
+
+Atenção se você comprou a viagem por causa da Shakira: [o show foi cancelado](https://www.bc.sc.gov.br/noticia/45330), segundo nota da prefeitura de 19 de dezembro.
+
+## 8. Belo Horizonte: festa de praça, sem virar a noite
+
+Duas festas gratuitas para quem quer sair, brindar e dormir. Na **Praça da Liberdade**, começa às 19h, com o bloco Então, Brilha! às 22h e fogos silenciosos. Na **Pampulha**, começa às 18h, tem Exaltasamba às 22h e deve terminar à 1h. [Réveillon em BH, no g1](https://g1.globo.com/mg/minas-gerais/noticia/2026/12/17/reveillon-2027-na-grande-bh-veja-programacao-gratuita-e-festas-pagas.ghtml)
+
+A Praça da Liberdade fica em uma região com hotel, bar e restaurante em volta. É a mais prática das duas para quem não conhece a cidade.
+
+## 9. Pirenópolis: ceia, silêncio e café da manhã
+
+Se você quer descansar, jante onde vai dormir. Pergunte se a pousada serve ceia para uma pessoa, quanto cobra além da diária e se tem música até tarde. No dia 1º, ande pelo centro histórico de manhã, quando a cidade ainda está vazia. [Guia de Pirenópolis da Goiás Turismo](https://goias.gov.br/turismo/pirenopolis/) · [O que fazer por lá](/blog/pirenopolis-e-bate-voltas-perto-de-goiania/)
+
+## Vai passar a virada em casa? Faça ter cara de festa
+
+Não é plano de consolação. É uma noite sem fila, sem Pix de última hora e com banheiro limpo. Só não deixe para decidir às dez da noite.
+
+1. **Escolha um prato que você adora** e compre até o dia 30.
+2. **Marque uma chamada curta.** "Te ligo 23h50" funciona melhor do que esperar alguém lembrar.
+3. **Tenha um motivo para acordar no dia 1º.** Um café fora, uma caminhada ou uma praia cedo.
+
+E se quiser gente por perto, chame uma mulher que também ficou na cidade:
+
+> Vou passar a virada por aqui e queria brindar em um lugar tranquilo. Pensei em jantar às 21h e ver os fogos ali perto. Alguém anima?
+
+## Ainda dá tempo de viajar?
+
+Dá, se você aceitar trocar o destino famoso pelo possível. Faltando poucos dias:
+
+- **Procure por ônibus antes de avião.** Uma cidade a três ou quatro horas de você costuma ter mais vaga.
+- **Ligue para a pousada.** Desistência de última hora nem sempre aparece nos sites.
+- **Pergunte o mínimo de noites.** Muitas pedem três ou quatro diárias no feriado.
+- **Pense em sair no dia 1º.** A virada caiu de quinta para sexta. Dá para brindar em casa e viajar até domingo.
+
+Se nada couber, olhe [onde viajar sozinha em janeiro](/blog/onde-viajar-sozinha-em-janeiro/) ou o [Carnaval sozinha em 2027](/blog/carnaval-2027-sozinha/), que cai de 6 a 9 de fevereiro.
+
+## Como passar a noite do dia 31 sozinha sem ficar deslocada
+
+O desconforto costuma se concentrar em três horas, das dez da noite à uma da manhã. Dê um rumo a elas.
+
+- **Reserve uma mesa ou um ingresso.** Ter um lugar seu evita ficar rodando em rua cheia.
+- **Chegue cedo.** Entre 20h e 21h ainda dá para conversar com quem está ao lado.
+- **Leve dinheiro trocado e bateria cheia.** Perto da praia, o sinal do celular falha.
+- **Escolha a hora de ir embora antes de sair.** Se estiver bom, você fica. Se não, já tem um plano.
+- **Avise alguém.** Mande onde vai estar e uma mensagem quando chegar.
+
+## Quanto separar se a outra viajadora desistir?
+
+Faça a conta como se fosse pagar tudo sozinha: ida e volta, quarto, comida e transporte da festa. Imagine que sobrem R$ 120. Um passeio de R$ 80 por pessoa ainda cabe se ela desistir. Um traslado de R$ 180 pelo carro só cabe se forem duas. A [calculadora de viagem](/blog/quanto-custa-viajar-sozinha/) mostra a diferença, e a [calculadora de gastos entre amigas](/blog/como-dividir-gastos-viagem-entre-amigas/#ferramenta) anota quem pagou o quê.
+
+## Antes do Pix: 7 checagens contra golpe de hospedagem
+
+Em dezembro aparecem perfis que copiam a foto de uma pousada real, dão desconto "só hoje" e pedem Pix. Antes de pagar:
 
 <ul class="story-checklist">
-<li><strong>Confira o nome e o CNPJ na tela final do Pix.</strong> Antes de digitar a senha, o banco mostra quem vai receber. Desconfie se o anúncio usa nome de pousada ou imobiliária, mas a chave aponta para o CPF de um desconhecido.</li>
-<li><strong>Consulte o prestador no Cadastur.</strong> Meios de hospedagem e agências de turismo têm cadastro obrigatório no Ministério do Turismo (<a href="https://www.gov.br/pt-br/servicos/cadastrar-prestadora-de-servico-turistico">Portal Gov.br</a>). A consulta pública é gratuita no <a href="https://cadastur.turismo.gov.br/">site do Cadastur</a>.</li>
-<li><strong>Ligue para o telefone que está fora do anúncio.</strong> Procure a pousada no mapa ou no site próprio dela — nunca apenas pelo link da bio do perfil que abordou você — e confirme se aquela tarifa e aquela reserva realmente existem.</li>
-<li><strong>Pesquise as fotos da acomodação.</strong> Use a busca por imagem para ver se a mesma piscina ou fachada aparece anunciada em outra cidade ou com outro nome.</li>
-<li><strong>Estranhe desconto alto somado a pressa.</strong> Frases como "última vaga com 40% se pagar em meia hora" existem para impedir você de checar.</li>
-<li><strong>Dê preferência a meios com contestação.</strong> Reservas feitas dentro de plataformas conhecidas ou no cartão de crédito oferecem registro e disputa; transferência direta para desconhecido fora de plataforma não garante estorno comercial.</li>
-<li><strong>Guarde comprovantes, conversas e telas do anúncio.</strong> Se for viagem comprada em excursão aberta, vale revisar também os cuidados de <a href="/blog/grupos-de-viagem-para-quem-vai-sozinha/">grupos de viagem para quem vai sozinha</a>.</li>
+<li><strong>Leia o nome na tela final do Pix.</strong> Desconfie se o anúncio é de pousada e quem recebe é um CPF desconhecido.</li>
+<li><strong>Consulte o Cadastur.</strong> Hospedagens e agências precisam do cadastro, e a consulta é gratuita no <a href="https://cadastur.turismo.gov.br/">site do Ministério do Turismo</a>.</li>
+<li><strong>Ligue para um telefone que não esteja no anúncio.</strong> Procure no mapa ou no site da pousada e pergunte se a sua reserva existe.</li>
+<li><strong>Pesquise as fotos.</strong> A mesma piscina pode aparecer com outro nome em outra cidade.</li>
+<li><strong>Estranhe pressa com desconto.</strong> "Última vaga se pagar em meia hora" existe para você não checar.</li>
+<li><strong>Prefira pagar com contestação.</strong> Cartão e plataformas conhecidas deixam registro e permitem disputa.</li>
+<li><strong>Guarde tudo.</strong> Comprovante, conversa e tela do anúncio. Se for excursão, veja também como escolher <a href="/blog/grupos-de-viagem-para-quem-vai-sozinha/">grupos de viagem para quem vai sozinha</a>.</li>
 </ul>
 
-<div class="story-callout story-callout--alert"><strong>Caiu em golpe com Pix? Acione o MED rápido</strong><p>Segundo o <a href="https://www.bcb.gov.br/meubc/faqs/p/o-que-e-e-como-funciona-o-mecanismo-especial-de-devolucao-med">Banco Central do Brasil</a>, vítimas de fraude ou golpe podem pedir pelo próprio banco o Mecanismo Especial de Devolução (MED) em até 80 dias corridos após o Pix. Porém, o bloqueio depende de ainda existir saldo na conta recebedora: avise seu banco imediatamente, registre boletim de ocorrência e denuncie o perfil. O Banco Central lembra que o MED vale para fraude ou erro operacional, não para simples desacordo comercial.</p></div>
+<div class="story-callout story-callout--alert"><strong>Caiu em golpe com Pix? Avise o banco na hora</strong><p>Peça o Mecanismo Especial de Devolução (MED). Segundo o <a href="https://www.bcb.gov.br/meubc/faqs/p/o-que-e-e-como-funciona-o-mecanismo-especial-de-devolucao-med">Banco Central</a>, o pedido pode ser feito em até 80 dias, mas o dinheiro só é bloqueado se ainda estiver na conta de quem recebeu. Registre também o boletim de ocorrência.</p></div>
 
-## Como procurar companhia para as férias pelo Viajadoras
+## Como achar companhia para o Réveillon
 
-No Viajadoras, o acesso é gratuito e exclusivo para mulheres, com selfie verificada pela equipe na entrada. Você pode publicar um plano de viagem com destino e período aproximado — como janeiro no Nordeste, alguns dias no [Rio de Janeiro](/blog/rio-de-janeiro-sozinha-mulher/) ou um feriado perto da sua cidade — e conversar nos grupos antes de decidir.
+Não precisa ser alguém para a viagem inteira. Pode ser só para a ceia, para os fogos ou para a praia do dia 1º. No Viajadoras, registre o destino na aba Viagens e escreva no grupo com data, lugar e o que você quer fazer:
 
-Para facilitar respostas reais, evite convites vagos. Adapte um texto curto como este:
+> Vou estar em [cidade] de [dia] a [dia] e já tenho onde ficar. Queria companhia para [a ceia, os fogos ou a praia no dia 1º]. Alguém vai estar por lá?
 
-> Estou planejando ir para [cidade] entre [datas aproximadas] e já tenho minha hospedagem encaminhada. Quero companhia para [praia pela manhã / passeio com guia / jantar da virada em local público]. Alguém vai estar por lá nesses dias e quer conversar antes para ver se os planos batem?
-
-Lembre do básico de cuidado: não publique número de quarto, código de reserva nem documentos no grupo, faça uma chamada de vídeo antes se quiserem alinhar melhor o perfil e marque o primeiro encontro sempre em local público e movimentado, mantendo sua ida e sua volta independentes. A verificação de selfie filtra a entrada no aplicativo, mas não substitui esses cuidados nem garante que haverá outra viajadora disponível exatamente na sua data. Quando forem rachar um passeio, táxi ou jantar, a [calculadora para dividir gastos de viagem](/blog/como-dividir-gastos-viagem-entre-amigas/) resolve a conta na hora.
-
-Ainda está escolhendo o lugar? Veja ideias de [companhia para viajar](/companhia-para-viajar/) ou, se mora em Goiás e quer testar um bate-volta antes das férias longas, confira [Pirenópolis e viagens curtas saindo de Goiânia](/blog/pirenopolis-e-bate-voltas-perto-de-goiania/) e os [rolês com data e lugar em Goiânia](/companhia-para-sair-goiania/).
+Converse antes, marque em lugar público e mantenha a sua ida e a sua volta independentes. Não publique o nome da hospedagem nem o número do quarto. O grupo do seu destino pode ainda não ter ninguém na mesma data, por isso feche um plano que funcione sozinha. O guia de [como conhecer viajadoras no destino](/blog/como-conhecer-viajantes-no-destino/) traz mais ideias. Vai ficar perto do mar? Veja [como ir à praia sozinha](/blog/como-ir-a-praia-sozinha/) e onde deixar o celular.

@@ -103,22 +103,29 @@ export async function recordStoreClick(click: {
   }
 }
 
-// O Play Console soma instalações por campanha. São poucas campanhas porque ele oculta grupos pequenos.
-export function playCampaignUrl(
+// As lojas somam instalações por campanha. São poucas campanhas porque elas ocultam grupos pequenos.
+export function storeCampaignUrl(
   href: string,
   pathname: string,
   homeVariant?: string,
 ): string | null {
-  if (
-    storeClick(href, new URL('https://viajadoras.com'))?.platform !== 'android'
-  )
-    return null;
+  const store = storeClick(href, new URL('https://viajadoras.com'));
+  if (!store) return null;
   const campaign = homeVariant
     ? `home_${homeVariant}`
     : pathname.startsWith('/blog/')
       ? 'blog'
       : 'paginas';
   const url = new URL(href);
+  if (store.platform === 'ios') {
+    // pt identifica a conta no App Store Connect, em Análise, Campanhas.
+    url.search = new URLSearchParams({
+      pt: '128327531',
+      ct: campaign,
+      mt: '8',
+    }).toString();
+    return url.href;
+  }
   url.searchParams.delete('pcampaignid');
   url.searchParams.set(
     'referrer',

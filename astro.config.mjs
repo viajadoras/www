@@ -37,16 +37,24 @@ export default defineConfig({
         if (postDates[path]) {
           item.lastmod = new Date(`${postDates[path]}T00:00:00-03:00`);
         } else if (path === '/blog/') {
-          item.lastmod = new Date('2026-12-22T00:00:00-03:00');
+          item.lastmod = new Date('2026-12-24T00:00:00-03:00');
         } else if (path === '/') {
           item.lastmod = new Date('2026-12-17T00:00:00-03:00');
         } else if (path === '/companhia-para-viajar/') {
           item.lastmod = new Date('2026-12-23T00:00:00-03:00');
-        } else if (['/ajuda/', '/grupo-para-viajar/', '/viagens-para-mulheres/'].includes(path)) {
+        } else if (
+          [
+            '/ajuda/',
+            '/grupo-para-viajar/',
+            '/viagens-para-mulheres/',
+          ].includes(path)
+        ) {
           item.lastmod = new Date('2026-12-16T00:00:00-03:00');
-        } else if (['/parcerias/', '/sobre/'].includes(path)) {
+        } else if (path === '/parcerias/') {
           item.lastmod = new Date('2026-12-14T00:00:00-03:00');
-        } else if (path === '/companhia-para-sair-goiania/') {
+        } else if (
+          ['/companhia-para-sair-goiania/', '/sobre/'].includes(path)
+        ) {
           item.lastmod = new Date('2026-12-24T00:00:00-03:00');
         } else if (
           [

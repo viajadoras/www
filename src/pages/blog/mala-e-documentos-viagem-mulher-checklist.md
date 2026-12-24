@@ -1,19 +1,35 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: 'Checklist de mala de viagem feminina para 3, 5 ou 7 dias'
-description: 'Escolha a duração da viagem e marque o que já separou. A lista ajusta as quantidades de roupa e inclui documentos, higiene e bagagem de mão.'
+title: 'O que levar na mala de viagem: checklist feminino para 3, 5 ou 7 dias'
+description: 'Quantas blusas levar para 3, 5 ou 7 dias? Veja a conta pronta e marque na lista o que já separou, de documento a carregador. Sem mala pesada.'
 category: Viajar sozinha
 date: '2026-10-09'
-updated: '2026-12-16'
-seoTitle: 'Checklist de mala de viagem feminina para 3, 5 ou 7 dias'
+updated: '2026-12-24'
+seoTitle: 'O que levar na mala de viagem feminina: 3, 5 ou 7 dias'
 image: '/images/blog/cenas/mala-e-documentos-viagem-mulher-checklist.jpg'
 tool: packing
 imageAlt: 'Uma viajadora organiza uma mala aberta e coloca uma carteira de documentos no bolso de mão.'
 ---
 
-Mala boa é a que você consegue carregar sozinha, abrir no escuro e fechar sem sentar em cima. Documento bem guardado é o que você acha em dois minutos e que não depende de uma única bolsa. Este checklist é sobre isso: bagagem e papelada, para qualquer viagem.
+Para não errar na quantidade: **uma blusa por dia, uma parte de baixo para cada dois dias e uma roupa íntima a mais**. O que você vai usar na ida já entra na conta.
 
-Ele não substitui o [checklist para combinar antes de viajar com outra mulher](/blog/checklist-antes-de-viajar-com-outra-mulher/), que trata de conversa, dinheiro e convivência. Aqui o assunto é objeto: o que levar, onde guardar e o que conferir antes de sair de casa. Ajuste ao destino, ao clima e ao meio de transporte, e confirme regras de companhias e países nos canais oficiais.
+| Viagem | Blusas | Calças, shorts ou saias | Roupa íntima | Calçados |
+| --- | ---: | ---: | ---: | ---: |
+| 3 dias | 3 | 2 | 4 | 2 |
+| 5 dias | 5 | 3 | 6 | 2 |
+| 7 dias | 7 | 4 | 8 | 2 |
+
+Passou de sete dias? Leve para sete e lave no caminho. Mala boa é a que você consegue carregar sozinha, inclusive na escada da rodoviária.
+
+## O que mudar conforme a viagem
+
+- **Praia:** troque uma blusa por dia por saída de praia e leve dois biquínis ou maiôs, para um secar enquanto você usa o outro.
+- **Frio:** leve camadas finas em vez de vários casacos, e vista a peça mais pesada no caminho.
+- **Trilha ou cachoeira:** tênis já usado, roupa que seca rápido, repelente e um saco para a roupa molhada.
+- **Carnaval ou festa:** fantasia que dobra, pochete e uma muda de roupa para o dia seguinte. Veja [onde passar o Carnaval sozinha](/blog/carnaval-2027-sozinha/).
+- **Trabalho:** monte os dias a partir de um sapato só. O guia de [viagem a trabalho sozinha](/blog/viagem-a-trabalho-sozinha-dicas/) ajuda com o resto.
+
+Vai com outra mulher? Separem também [o que combinar antes de reservar](/blog/checklist-antes-de-viajar-com-outra-mulher/).
 
 ## Comece pelo documento, não pela roupa
 

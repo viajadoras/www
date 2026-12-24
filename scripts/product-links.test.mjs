@@ -3,8 +3,8 @@ import { readdirSync } from 'node:fs';
 import {
   deviceStoreUrl,
   inviteAppLink,
-  playCampaignUrl,
   recordStoreClick,
+  storeCampaignUrl,
   storeClick,
 } from '../src/scripts/product-links.ts';
 
@@ -161,7 +161,7 @@ test('baixar abre a loja do aparelho e mantém as opções no computador', () =>
   expect(deviceStoreUrl(mac)).toBeNull();
 });
 
-test('link do Google Play leva a campanha e continua medido', () => {
+test('links das lojas levam a campanha e continuam medidos', () => {
   const play =
     'https://play.google.com/store/apps/details?id=com.viajadoras.app&pcampaignid=web_share';
   for (const [path, variant, campaign] of [
@@ -170,17 +170,21 @@ test('link do Google Play leva a campanha e continua medido', () => {
     ['/blog/salvador-sozinha/', undefined, 'blog'],
     ['/companhia-para-viajar/', undefined, 'paginas'],
   ]) {
-    const url = playCampaignUrl(play, path, variant);
+    const url = storeCampaignUrl(play, path, variant);
     expect(new URL(url).searchParams.get('referrer')).toBe(
       `utm_source=site&utm_medium=web&utm_campaign=${campaign}`,
     );
     expect(new URL(url).searchParams.has('pcampaignid')).toBe(false);
     expect(storeClick(url, page(path))?.platform).toBe('android');
-  }
-  expect(
-    playCampaignUrl(
+    const apple = storeCampaignUrl(
       'https://apps.apple.com/br/app/viajadoras/id6755790482',
-      '/',
-    ),
-  ).toBeNull();
+      path,
+      variant,
+    );
+    expect(apple).toBe(
+      `https://apps.apple.com/br/app/viajadoras/id6755790482?pt=128327531&ct=${campaign}&mt=8`,
+    );
+    expect(storeClick(apple, page(path))?.platform).toBe('ios');
+  }
+  expect(storeCampaignUrl('https://example.com/', '/')).toBeNull();
 });

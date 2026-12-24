@@ -2,14 +2,14 @@
 import { coverSrcset } from '../../data/covers';
 import ArticleCards from '../../components/ArticleCards.astro';
 import Base from '../../layouts/Base.astro';
-import { frontmatter as amigas } from './o-que-fazer-com-as-amigas-gastando-pouco.md';
-import { frontmatter as viagem } from './quanto-custa-viajar-sozinha.md';
-import { frontmatter as aniversario } from './o-que-fazer-no-aniversario-sozinha.md';
+import { frontmatter as reveillon } from './viajar-sozinha-no-reveillon-e-verao.md';
+import { frontmatter as janeiro } from './onde-viajar-sozinha-em-janeiro.md';
+import { frontmatter as carnaval } from './carnaval-2027-sozinha.md';
 
 const destaques = [
-  { guia: amigas, href: '/blog/o-que-fazer-com-as-amigas-gastando-pouco/', titulo: '9 ideias para curtir com as amigas gastando pouco' },
-  { guia: viagem, href: '/blog/quanto-custa-viajar-sozinha/', titulo: 'Quanto custa viajar sozinha? Faça a conta' },
-  { guia: aniversario, href: '/blog/o-que-fazer-no-aniversario-sozinha/', titulo: 'Um aniversário só seu' },
+  { guia: reveillon, href: '/blog/viajar-sozinha-no-reveillon-e-verao/', titulo: 'Réveillon sozinha: 9 lugares e como voltar depois da meia-noite' },
+  { guia: janeiro, href: '/blog/onde-viajar-sozinha-em-janeiro/', titulo: '10 lugares para viajar sozinha em janeiro' },
+  { guia: carnaval, href: '/blog/carnaval-2027-sozinha/', titulo: 'Carnaval sozinha: escolha a sua cidade' },
 ];
 const temas = [...new Set(Object.values(import.meta.glob<{frontmatter:{category:string}}>('./*.md',{ eager:true })).map(p => p.frontmatter.category))].sort();
 ---
@@ -25,15 +25,16 @@ const temas = [...new Set(Object.values(import.meta.glob<{frontmatter:{category:
     </div>
     <nav aria-label="Mais ideias para sair" class="mt-4 flex flex-wrap items-center gap-x-5 text-sm font-semibold text-teal-900 underline underline-offset-4">
       {[
-        ['onde-viajar-sozinha-em-janeiro','Viajar em janeiro'],
+        ['quanto-custa-viajar-sozinha','Quanto custa viajar'],
+        ['o-que-fazer-com-as-amigas-gastando-pouco','Amigas gastando pouco'],
+        ['o-que-fazer-no-aniversario-sozinha','Aniversário só seu'],
         ['nao-tenho-amigas','Não tenho amigas'],
-        ['hobbies-femininos','Hobbies'],
+        ['hobbies-femininos','40 hobbies'],
         ['ir-ao-cinema-sozinha','Cinema sozinha'],
         ['comer-sozinha-em-restaurante','Mesa para uma'],
         ['como-ir-a-praia-sozinha','Dia de praia'],
         ['como-montar-clube-do-livro','Clube do livro'],
         ['grupo-de-corrida-para-iniciantes','Turma de caminhada'],
-        ['carnaval-2027-sozinha','Carnaval 2027'],
       ].map(([slug,label])=><a class="py-3" href={'/blog/'+slug+'/'}>{label}</a>)}
     </nav>
     <section aria-labelledby="explorar" class="mt-8">
