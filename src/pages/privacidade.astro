@@ -182,13 +182,15 @@ const contactHref = `mailto:${contactEmail}`;
               <ul class="mt-4 ml-6 list-disc space-y-2">
                 <li>
                   <strong>OpenAI</strong>, para a conversa com a Vivi: o que você escreve para ela e o histórico da conversa;
-                  primeiro nome, cidade, estado, interesses, estilo de viagem, o que você procura e suas viagens; o que ela consulta
+                  primeiro nome, cidade, estado, apresentação, interesses, estilo de viagem, o que você procura, suas viagens e o que a Vivi lembra de você; o que ela consulta
                   no app para te ajudar, como grupos, encontros, planos e perfis; e, quando ela te procura por causa de uma
                   mensagem sua em um grupo, o texto que você escreveu ali;
                 </li>
                 <li>
-                  <strong>TypeSafe</strong>, para analisar as mensagens dos grupos e ver quem a Vivi pode ajudar. Ela recebe
-                  o texto, com números no lugar dos nomes de quem escreveu. Nomes citados dentro das mensagens continuam no texto.
+                  <strong>TypeSafe</strong>, para analisar as mensagens dos grupos, ver quem a Vivi pode ajudar e avisar nossa
+                  equipe sobre possíveis golpes. Ela recebe o texto, com números no lugar dos nomes de quem escreveu. Nomes
+                  citados dentro das mensagens continuam no texto. Também compara perfis para sugerir quem combina com você:
+                  recebe cidade, estado, apresentação e preferências do perfil, sem o nome, só de quem ativou a Vivi.
                 </li>
               </ul>
               <p class="mt-4">
@@ -196,6 +198,10 @@ const contactHref = `mailto:${contactEmail}`;
                 Não enviamos nome civil, data de nascimento, e-mail, selfie, documentos nem localização precisa do seu cadastro.
                 Mesmo com a Vivi desligada, o que você mostra no perfil pode aparecer nas sugestões dela a outras viajadoras e,
                 para isso, ser enviado à OpenAI.
+              </p>
+              <p class="mt-4">
+                A Vivi pode lembrar de gostos e planos que você contou, como preferir viajar de trem. Pergunte a ela o que
+                lembra ou peça para esquecer. Ao desligar a Vivi, apagamos todas essas lembranças.
               </p>
               <p class="mt-4">
                 Você pode apagar uma conversa na própria tela da Vivi. Em versões anteriores do app, essas opções aparecem como{' '}
