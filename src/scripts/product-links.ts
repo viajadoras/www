@@ -103,6 +103,30 @@ export async function recordStoreClick(click: {
   }
 }
 
+// O Play Console soma instalações por campanha. São poucas campanhas porque ele oculta grupos pequenos.
+export function playCampaignUrl(
+  href: string,
+  pathname: string,
+  homeVariant?: string,
+): string | null {
+  if (
+    storeClick(href, new URL('https://viajadoras.com'))?.platform !== 'android'
+  )
+    return null;
+  const campaign = homeVariant
+    ? `home_${homeVariant}`
+    : pathname.startsWith('/blog/')
+      ? 'blog'
+      : 'paginas';
+  const url = new URL(href);
+  url.searchParams.delete('pcampaignid');
+  url.searchParams.set(
+    'referrer',
+    `utm_source=site&utm_medium=web&utm_campaign=${campaign}`,
+  );
+  return url.href;
+}
+
 // "Baixar" vai direto à loja do aparelho; em computador continua nas opções da página.
 export function deviceStoreUrl(
   userAgent: string,

@@ -267,7 +267,7 @@ const homeTest = isHomepage && !noTracking && Astro.slots.has('home-d') && proce
       </Fragment>
     )}
     <script>
-      import { deviceStoreUrl } from '../scripts/product-links';
+      import { deviceStoreUrl, playCampaignUrl } from '../scripts/product-links';
       import { trackDownloads } from '../scripts/site-metrics';
 
       if (location.pathname === '/') {
@@ -288,6 +288,13 @@ const homeTest = isHomepage && !noTracking && Astro.slots.has('home-d') && proce
       if (storeUrl) {
         document.querySelectorAll<HTMLAnchorElement>('a[data-download]').forEach((link) => {
           link.href = storeUrl;
+        });
+      }
+
+      const { homePreview, homeVariant } = document.documentElement.dataset;
+      if (!homePreview) {
+        document.querySelectorAll<HTMLAnchorElement>('a[href*="play.google.com"]').forEach((link) => {
+          link.href = playCampaignUrl(link.href, location.pathname, homeVariant) ?? link.href;
         });
       }
 

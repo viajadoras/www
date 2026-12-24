@@ -47,7 +47,7 @@ export default defineConfig({
         } else if (['/parcerias/', '/sobre/'].includes(path)) {
           item.lastmod = new Date('2026-12-14T00:00:00-03:00');
         } else if (path === '/companhia-para-sair-goiania/') {
-          item.lastmod = new Date('2026-12-17T00:00:00-03:00');
+          item.lastmod = new Date('2026-12-24T00:00:00-03:00');
         } else if (
           [
             '/viajar-sozinha-mulher/',

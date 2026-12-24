@@ -3,6 +3,7 @@ import { readdirSync } from 'node:fs';
 import {
   deviceStoreUrl,
   inviteAppLink,
+  playCampaignUrl,
   recordStoreClick,
   storeClick,
 } from '../src/scripts/product-links.ts';
@@ -158,4 +159,28 @@ test('baixar abre a loja do aparelho e mantém as opções no computador', () =>
   expect(deviceStoreUrl(iphone)).toContain('apps.apple.com');
   expect(deviceStoreUrl(mac, 5)).toContain('apps.apple.com');
   expect(deviceStoreUrl(mac)).toBeNull();
+});
+
+test('link do Google Play leva a campanha e continua medido', () => {
+  const play =
+    'https://play.google.com/store/apps/details?id=com.viajadoras.app&pcampaignid=web_share';
+  for (const [path, variant, campaign] of [
+    ['/', 'd', 'home_d'],
+    ['/', 'controle', 'home_controle'],
+    ['/blog/salvador-sozinha/', undefined, 'blog'],
+    ['/companhia-para-viajar/', undefined, 'paginas'],
+  ]) {
+    const url = playCampaignUrl(play, path, variant);
+    expect(new URL(url).searchParams.get('referrer')).toBe(
+      `utm_source=site&utm_medium=web&utm_campaign=${campaign}`,
+    );
+    expect(new URL(url).searchParams.has('pcampaignid')).toBe(false);
+    expect(storeClick(url, page(path))?.platform).toBe('android');
+  }
+  expect(
+    playCampaignUrl(
+      'https://apps.apple.com/br/app/viajadoras/id6755790482',
+      '/',
+    ),
+  ).toBeNull();
 });
