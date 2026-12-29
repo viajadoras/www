@@ -2,7 +2,7 @@
 import { company, contactEmail } from '../data/site';
 import Base from '../layouts/Base.astro';
 
-const updatedAt = '24 de dezembro de 2026';
+const updatedAt = '29 de dezembro de 2026';
 const contactHref = `mailto:${contactEmail}`;
 ---
 <Base
@@ -100,6 +100,11 @@ const contactHref = `mailto:${contactEmail}`;
                 A Stream processa esses conteúdos, seu identificador de conta, nome e foto de perfil para operar o chat do Viajadoras.
                 O acesso ao microfone e o envio de anexos dependem da sua escolha.
               </p>
+              <p class="mt-4">
+                Se você não abrir uma mensagem privada, podemos avisar por notificação e, um dia depois, por e-mail. O aviso diz
+                só quem escreveu, nunca o que escreveu: para isso usamos o horário da mensagem e se ela foi aberta. O e-mail traz
+                um link para você parar de receber.
+              </p>
             </div>
 
             <div class="rounded-2xl border border-neutral-200 bg-white p-6">
@@ -190,9 +195,14 @@ const contactHref = `mailto:${contactEmail}`;
                   <strong>TypeSafe</strong>, para analisar as mensagens dos grupos, ver quem a Vivi pode ajudar e avisar nossa
                   equipe sobre possíveis golpes. Ela recebe o texto, com números no lugar dos nomes de quem escreveu. Nomes
                   citados dentro das mensagens continuam no texto. Também compara perfis para sugerir quem combina com você:
-                  recebe cidade, estado, apresentação e preferências do perfil, sem o nome, só de quem ativou a Vivi.
+                  recebe cidade, estado, apresentação, preferências do perfil e o destino e o mês de uma viagem que as duas têm em comum,
+                  sem o nome, só de quem ativou a Vivi. Também compara pedidos feitos nos grupos, sem os nomes, para achar quem procura a mesma coisa.
                 </li>
               </ul>
+              <p class="mt-4">
+                Quando duas viajadoras procuram a mesma coisa, a Vivi pode oferecer apresentar uma à outra. Se um pedido seu em um grupo
+                ficar sem resposta, ela pode responder a ele ali mesmo para as outras verem.
+              </p>
               <p class="mt-4">
                 Dos grupos, só enviamos o texto de quem autorizou a leitura. O texto guardado para essa análise é apagado em até 48 horas.
                 Não enviamos nome civil, data de nascimento, e-mail, selfie, documentos nem localização precisa do seu cadastro.
@@ -259,6 +269,8 @@ const contactHref = `mailto:${contactEmail}`;
             <li>dados públicos do perfil, como nome de exibição, avatar, cidade, estado e bio, conforme o funcionamento da plataforma;</li>
             <li>sua foto de perfil, também nos cartões do app que convidam amigas, sempre dentro do aplicativo e só para usuárias verificadas, com a autorização prevista nos Termos de Uso e que você pode retirar removendo a foto;</li>
             <li>conteúdos que você publicar em comunidades, comentários, eventos, viagens ou outras áreas sociais do app;</li>
+            <li>se você usou o app nos últimos sete dias, sem dia nem horário;</li>
+            <li>seu destino e suas datas, para quem está em um grupo de viagem do mesmo destino em datas parecidas. Podemos avisar as duas, com ou sem a Vivi ativa;</li>
             <li>dados necessários para interação entre usuárias dentro do produto.</li>
           </ul>
           <p class="mt-4">
